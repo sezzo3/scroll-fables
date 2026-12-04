@@ -1,0 +1,425 @@
+{
+  "meta": {
+    "source": "Adapted from public-domain translations of Aesop's Fables, incl. 'The Aesop for Children' (Rand McNally, 1919), illustrations by Milo Winter (public domain, USA).",
+    "note": "Extended bedtime-length retellings (v1.1). Public-domain source material; study facts human-verified 2026-11-22."
+  },
+  "fables": [
+    {
+      "id": "fox-grapes",
+      "title": "Le Renard et les Raisins",
+      "moral": "On méprise ce qu'on ne peut pas obtenir.",
+      "coverEmoji": "🍇",
+      "coverColors": [
+        "#4A154B",
+        "#6B2D5C"
+      ],
+      "coverImage": "fox-grapes",
+      "body": [
+        "C'était un beau matin d'automne, ensoleillé et doux, qu'un vieux renard malin se promenait le long d'un magnifique vignoble. L'air sentait bon la terre fraîche et les fruits mûrs.",
+        "Le renard n'avait rien mangé depuis des heures, et son estomac gargouillait doucement. Il regarda à gauche, il regarda à droite, et soudain il les vit : accrochées à un haut treillage, de superbes grappes de raisin.",
+        "Elles étaient grosses, violettes, et brillaient au soleil comme de petits bijoux précieux.",
+        "« Miam », pensa le renard en se léchant les babines. « Exactement ce qu'il me faut pour un petit déjeuner. Elles ont l'air si sucrées et juteuses. »",
+        "Il s'approcha du mur, tendit le cou et fit un grand bond vers le ciel. Mais ses pattes attrapèrent le vide. Les raisins étaient suspendus bien plus haut qu'il ne l'avait pensé.",
+        "Le renard retomba souplement sur ses coussinets, secoua sa fourrure et prit de l'élan. Cette fois, il courut, sauta de toutes ses forces et étendit ses pattes autant qu'il le pouvait.",
+        "Patatras ! Ses griffes frôlèrent une grande feuille, mais les grappes restèrent intactes. Il retomba dans l'herbe, essoufflé, le front légèrement plissé.",
+        "« Attends un peu », gronda-t-il en reculant de quelques pas. Il inspira profondément, contracta ses muscles et s'élança de nouveau – plus haut, plus vite, avec tout son courage.",
+        "Il rata les fruits délicieux de l'épaisseur d'un cheveu. Il s'assit sur ses arrière-trains pour reprendre son souffle, la langue pendante.",
+        "Le renard se redressa, pencha la tête et regarda les raisins tout en haut du mur. Ils étaient vraiment très hauts, inaccessibles pour un renard fatigué.",
+        "Il se releva, secoua quelques brin d'herbe de son pelage et fit demi-tour d'un air digne.",
+        "« Après tout, je suis bien content de ne pas les avoir », cria-t-il bien fort pour que tout le monde l'entende. « Ces machins-là sont sûrement verts et acides. Qui voudrait manger des raisins immatures ? »",
+        "Et tout en poursuivant son chemin, il sourit un peu. Car il est parfois bien plus facile de dire qu'on ne veut pas de quelque chose que d'admettre qu'on n'a pas pu l'atteindre.",
+        "Le vent d'automne bruissait doucement dans la cime des arbres de la forêt tandis que le soleil descendait lentement, colorant le ciel de teintes cuivrées.",
+        "Le malin renard repensa souvent à cet après-midi et à la tentation de dénigrer ce que l'on ne peut posséder.",
+        "Le renard poursuivit sa route en profitant du vent frais du soir, satisfait de sa petite philosophie.",
+        "Dans les contes de la forêt, cette aventure fut longtemps racontée avec le sourire."
+      ],
+      "study": {
+        "moralExplained": "Quand nous voulons quelque chose sans pouvoir l'obtenir, il est tentant de faire semblant que cela n'en vaut pas la peine. C'est une façon de nous consoler.",
+        "origin": "Cette célèbre fable vient de la Grèce antique et a été racontée par Ésope il y a plus de 2 500 ans.",
+        "didYouKnow": "Les fables d'Ésope ont été transmises oralement pendant des siècles avant d'être enfin couchées par écrit.",
+        "discussionQuestions": [
+          "T'est-il déjà arrivé de te dire qu'une chose ne t'intéressait pas alors que tu en avais très envie ?",
+          "Pourquoi est-il parfois si difficile d'avouer qu'une chose était trop difficile pour nous ?",
+          "Comment se sent-on lorsqu'on accepte qu'on ne peut pas tout réussir du premier coup ?"
+        ]
+      }
+    },
+    {
+      "id": "boy-wolf",
+      "title": "Le Petit Berger et le Loup",
+      "moral": "On ne croit pas le menteur, pas même lorsqu'il dit la vérité.",
+      "coverEmoji": "🐺",
+      "coverColors": [
+        "#1C2833",
+        "#2C3E50"
+      ],
+      "coverImage": "boy-wolf",
+      "body": [
+        "Il était une fois un jeune berger nommé Ben qui gardait ses moutons sur les collines verdoyantes d'un paisible village. Chaque jour, il menait son troupeau et veillait à ce que rien ne s'égare.",
+        "Mais Ben s'ennuyait terriblement. Rester assis toute la journée à regarder les bêtes brouter lui semblait bien trop monotone.",
+        "Un après-midi, alors que le soleil brillait chaudement et que les villageois travaillaient dans les champs en bas, Ben eut une idée qu'il croyait amusante. Il décida de faire une farce.",
+        "Il prit une grande inspiration et cria de toutes ses forces : « Au secours ! Au secours ! Un loup ! Le loup attaque les moutons ! »",
+        "En bas au village, les paysans entendirent l'appel. Sans hésiter, ils lâchèrent leurs houes et leurs charrues, saisirent des bâtons et coururent gravir la colline pour protéger le garçon.",
+        "Arrivés en haut essoufflés, ils découvrirent une scène bien différente. Pas le moindre loup. Les moutons broutaient paisiblement, et Ben s'appuyait contre un tronc en riant.",
+        "« C'était juste une blague ! », s'exclama Ben en gloussant. « Vous auriez dû voir vos têtes ! Vous avez couru comme des lapins ! »",
+        "Les villageois secouèrent la tête avec colère, grondèrent le garçon pour cette mauvaise plaisanterie et retournèrent à leur travail. Ben, lui, trouvait cela tordant.",
+        "Quelques jours plus tard, Ben décida qu'il était temps de s'amuser à nouveau. Il courut au bord du pré et cria à pleins poumons : « Le loup ! Le loup est là ! Il mange les bêtes ! »",
+        "De nouveau, les paysans accoururent du village, certains courant encore plus vite que la première fois. Mais en arrivant, Ben se moqua d'eux : « Haha ! Bien piégés ! Aucun loup en vue ! »",
+        "Cette fois, les paysans se mirent dans une vraie colère. Ils avertirent sévèrement le garçon : « Si tu cries au loup pour rire, Ben, personne ne te croira le jour où ce sera vrai. » Ben haussa les épaules.",
+        "Peu de temps après, alors que le soleil plongeait derrière les montagnes et que le vent frais du soir caressait l'herbe, cela se produisit pour de vrai. Un grand loup gris aux yeux brillants sortit du bois sombre.",
+        "Le loup s'approcha du troupeau d'un air affamé. Les moutons bêlèrent de panique et se mirent à courir dans tous les sens. Ben eut une peur bleue. Son cœur battait la chamade.",
+        "Il grimpa sur un rocher, leva les bras et cria de toutes ses forces : « Au secours ! Le loup ! Un vrai loup ! S'il vous plaît, aidez-moi ! »",
+        "En bas au village, les paysans entendirent les cris. Ils se regardèrent et haussèrent les épaules. « Bah, encore ce garçon et ses farces », dit l'un d'eux. « On ne s'y fera plus prendre. »",
+        "Personne ne vint. Personne ne monta la colline. Le loup dispersa le troupeau, et Ben dut regarder ses moutons s'enfuir, complètement livré à lui-même.",
+        "Triste et les yeux pleins de larmes, Ben s'assit sur la pierre le soir venu. Il avait appris la leçon à ses dépens : celui qui ment perd la confiance de tous, même quand il dit enfin la vérité."
+      ],
+      "study": {
+        "moralExplained": "Quand on prend l'habitude de mentir, plus personne ne vous croit, même lorsque vous dites la stricte vérité.",
+        "origin": "L'une des fables les plus célèbres au monde, qui a donné l'expression « crier au loup ».",
+        "didYouKnow": "Dans les versions anciennes, les bergers risquaient vraiment leur vie face aux prédateurs, faisant de l'honnêteté une question de survie.",
+        "discussionQuestions": [
+          "Pourquoi est-il si difficile de regagner la confiance des autres après un mensonge ?",
+          "Y a-t-il une différence entre une farce et un mensonge ?",
+          "Comment se sent-on quand on dit la vérité et que personne ne nous écoute ?"
+        ]
+      }
+    },
+    {
+      "id": "tortoise-hare",
+      "title": "Le Lièvre et la Tortue",
+      "moral": "Rien ne sert de courir ; il faut partir à point.",
+      "coverEmoji": "🐢",
+      "coverColors": [
+        "#1E8449",
+        "#27AE60"
+      ],
+      "coverImage": "tortoise-hare",
+      "body": [
+        "Il était une fois un lièvre qui était incroyablement fier de sa vitesse. Toute la journée, il sautillait dans les prés et se vantait auprès de tous les animaux qu'il croisait.",
+        "« Personne au monde n'est aussi rapide que moi ! », criait-il aux oiseaux dans les arbres. « Nul ne peut me battre à la course ! Qui veut me défier ? »",
+        "Les animaux secouaient le plus souvent la tête avec lassitude, sachant qu'il était inutile de rivaliser avec le lièvre agile. Mais un jour, une petite tortue s'avança.",
+        "Elle sortit lentement sa tête de sa carapace, regarda le grand lièvre de ses yeux calmes et dit doucement : « J'accepte ton défi, lièvre. »",
+        "Le lièvre faillit s'étouffer de rire. Il se roula dans l'herbe en s'exclamant : « Toi ? Contre moi ? C'est une blague ! Il te faut une heure rien que pour faire un pas ! »",
+        "« Nous verrons bien », répondit la tortue sans se démonter. « Fixons le parcours : du grand chêne jusqu'au vieux ruisseau en bas. »",
+        "Le lendemain matin, tous les animaux de la forêt se rassemblèrent sur la ligne de départ pour observer ce spectacle insolite. Le renard donna le signal avec un petit drapeau.",
+        "D'un bond prodigieux, le lièvre s'élança comme une flèche tirée d'un arc. En quelques secondes, il n'était plus qu'un petit point brun à l'horizon.",
+        "La tortue, quant à elle, commença tout tranquillement. Elle posa un pied devant l'autre – lentement, régulièrement, sans hâte ni pause. Centimètre par centimètre, elle avança.",
+        "Après un moment, le lièvre s'arrêta et se retourna. Pas la moindre trace de la tortue à l'horizon. Il bâilla en se disant : « La pauvre est si lente qu'il lui faudra des heures pour arriver ici. »",
+        "Comme il y avait un endroit ombragé et frais sous un grand buisson au bord du chemin, le lièvre pensa : « J'ai tout le temps du monde. Je vais faire une petite sieste, et quand elle approchera, je courrai tranquillement vers la ligne. »",
+        "Il s'allongea dans la mousse douce, ferma les yeux et s'endormit profondément.",
+        "Pendant ce temps, la tortue avançait sans s'arrêter. Pas à pas, régulièrement. Elle ne remarqua même pas le lièvre endormi, concentrée uniquement sur son chemin.",
+        "Heure après heure, le soleil bougea dans le ciel. La tortue se rapprochait de l'arrivée. Pas à pas, elle trottait sans s'arrêter une seule fois.",
+        "Soudain, le lièvre sursauta de son sommeil profond. Il cligna des yeux et se mit debout. « Oulala, quelle heure est-il ? », s'écria-t-il affolé.",
+        "Il regarda vers l'arrivée – et n'en crut pas ses yeux. C'était la tortue ! Elle n'était plus qu'à quelques centimètres de la ligne d'arrivée au bord du ruisseau.",
+        "D'un bond paniqué, le lièvre courut aussi vite que ses pattes le lui permettaient. Il fila sur le sol comme le vent.",
+        "Mais il était trop tard. D'un dernier pas calme, la tortue franchit la ligne au moment précis où le lièvre arrivait en trombe.",
+        "Tous les animaux acclamèrent la gagnante en applaudissant. La tortue sourit, fatiguée mais heureuse. Le lièvre, lui, haletait, comprenant qu'être rapide ne sert à rien si l'on s'endort en route."
+      ],
+      "study": {
+        "moralExplained": "La régularité, la persévérance et la patience nous mènent souvent plus loin que le simple talent lorsqu'on se repose sur ses acquis.",
+        "origin": "L'une des plus célèbres fables d'Ésope, racontée dans le monde entier.",
+        "didYouKnow": "En réalité, certaines tortues peuvent se déplacer plus vite qu'on ne le pense, mais celle-ci a gagné grâce à sa constance !",
+        "discussionQuestions": [
+          "Quand la persévérance t'a-t-elle aidé plus que la vitesse ?",
+          "Pourquoi est-il dangereux de se reposer sur ses facilités ?",
+          "Comment se sent-on lorsqu'on avance pas à pas vers un grand objectif ?"
+        ]
+      }
+    },
+    {
+      "id": "ant-grasshopper",
+      "title": "La Fourmi et la Cigale",
+      "moral": "Travailler aujourd'hui, c'est s'assurer du lendemain.",
+      "coverEmoji": "🐜",
+      "coverColors": [
+        "#7D6608",
+        "#B7950B"
+      ],
+      "coverImage": "ant-grasshopper",
+      "body": [
+        "C'était un été merveilleusement chaud. Les prés sentaient le thym sauvage et le soleil réchauffait l'herbe. La petite fourmi Mila était sur pied du matin au soir.",
+        "Elle transportait de lourds grains de blé, équilibrait de minuscules brins et courait sans relâche pour remplir sa demeure souterraine en vue de l'hiver prochain.",
+        "Non loin de là, sur un brin d'herbe verte, la cigale Finn chantait gaiement. Elle jouait de son violon, dansait au rythme du vent et profitait de chaque rayon de soleil.",
+        "« Hé, petite fourmi ! », s'exclama Finn en riant alors que Mila passait, essoufflée sous un lourd grain. « Pourquoi ne te reposeras-tu pas un peu ? L'été est si beau pour chanter et danser ! »",
+        "Mila s'essuya le front et répondit : « Je fais mes réserves, Finn. Quand le froid viendra, il n'y aura plus rien à manger. Tu devrais faire de même. »",
+        "Finn haussa les épaules en riant. « Oh, l'hiver est si loin ! Pourquoi s'en soucier maintenant ? Regarde cette magnifique journée ! » Et il joua un air joyeux sur son violon.",
+        "Jour après jour, les choses continuèrent ainsi. Mila travaillait dur et rentrait grain après grain dans son nid douillet. Finn chantait et profitait de la vie à pleine dents.",
+        "Les semaines passèrent, et les feuilles des arbres devinrent rouges et dorées. Les nuits se firent fraîches, et un vent glacial balaya les champs. L'automne était là, et l'hiver frappait à la porte.",
+        "Un matin, la cigale Finn se réveilla les pieds gelés. Du givre couvrait l'herbe. Les fleurs étaient fanées, et pas une seule graine n'était en vue.",
+        "Finn grelottait. Son estomac gargouillait de faim, et son violon ne produisait plus aucun son dans le froid. Il tremblait de tous ses membres.",
+        "Il se souvint de la fourmi travailleuse et se traîna jusqu'à sa butte. Il frappa timidement à l'entrée.",
+        "Mila ouvrit la petite porte. Elle portait un pull chaud et était bien installée dans son abri. « Ah, bonjour Finn », dit-elle calmement.",
+        "« S'te plaît, chère Mila », implora la cigale d'une voix faible. « J'ai tellement faim et froid. N'aurais-tu pas un petit grain à partager ? »",
+        "Mila regarda la cigale pensivement. Elle apporta un bol de bons grains et lui offrit à manger. Puis elle dit doucement :",
+        "« Cet été, pendant que je travaillais, tu chantais. Si tu apprends à prévoir à l'avance, tu ne souffriras plus de la faim l'hiver prochain. »",
+        "Finn hocha la tête avec reconnaissance, se réchauffa avec la soupe et comprit qu'il faut toujours préparer les jours difficiles quand il fait encore beau.",
+        "L'hiver serait long et rude, mais dans la chambre douillette de Mila, il y avait de quoi se nourrir pour de nombreuses semaines.",
+        "La petite cigale avait compris qu'il est encore plus doux de chanter et de jouer une fois les tâches accomplies.",
+        "L'hiver arriva en force, mais Mila était bien nourrie et heureuse dans son abri souterrain."
+      ],
+      "study": {
+        "moralExplained": "Travailler et anticiper pendant les bons moments permet de ne pas se retrouver démuni quand les difficultés arrivent.",
+        "origin": "Une fable indémodable d'Ésope qui rappelle l'importance de la prévoyance.",
+        "didYouKnow": "Les vraies fourmis stockent effectivement d'immenses provisions dans leurs galeries pour passer la saison froide.",
+        "discussionQuestions": [
+          "Quand est-il important de penser à l'avance dans ta vie de tous les jours ?",
+          "Comment se sent-on quand on a fini son travail à l'avance ?",
+          "Comment peut-on équilibrer le jeu et le travail ?"
+        ]
+      }
+    },
+    {
+      "id": "lion-mouse",
+      "title": "Le Lion et la Souris",
+      "moral": "On a souvent besoin d'un plus petit que soi.",
+      "coverEmoji": "🦁",
+      "coverColors": [
+        "#B9770E",
+        "#D4AC0D"
+      ],
+      "coverImage": "lion-mouse",
+      "body": [
+        "C'était un après-midi très chaud dans la savane africaine. Un puissant lion dormait paisiblement à l'ombre fraîche d'un grand acacia.",
+        "Ses yeux étaient fermés, et sa lourde cage thoracique se soulevait régulièrement. Les animaux de la jungle faisaient un grand détour pour ne pas le réveiller, car il était le roi.",
+        "Soudain, une minuscule souris nommée Pips détala sur le sol. Elle était si pressée qu'elle ne fit pas attention et courut directement sur la patte du lion endormi.",
+        "Le lion sursauta, ouvrit les yeux avec un grondement sourd. D'un mouvement fulgurant, il posa sa gigantesque patte sur la petite bête.",
+        "Pips tremblait de tous ses membres de peur. Elle leva les yeux et vit les prunelles dorées du grand lion juste au-dessus d'elle.",
+        "« O-s'il vous plaît, puissant lion », couina-t-elle d'une voix minuscule. « Ne me mangez pas ! Je suis bien trop petite pour un dîner. Si vous m'épargnez, je vous rendrai service un jour... enfin, je l'espère ! »",
+        "Le lion éclata de rire en entendant ces mots. Un être si minuscule voulant aider le roi des animaux ? C'était la chose la plus drôle qu'il eût entendue.",
+        "Mais le lion était repu et de bonne humeur. Il leva généreusement sa patte et laissa la souris filer. « Bon, d'accord », gronda-t-il gentiment. « Va-t'en, petite, tu ne fais pas le poids. »",
+        "Pips poussa un « merci ! » rapide et fila aussi vite qu'elle le put.",
+        "Quelques semaines plus tard, le lion se promenait dans la même région. Il ne regardait pas où il mettait les pieds, marcha sur une corde cachée et – zack ! – un piège lourd se referma.",
+        "Avant qu'il n'ait pu comprendre, le fier lion se retrouva suspendu la tête en bas dans un filet de chanvre accroché à une branche.",
+        "Il rugit de rage et de désespoir, mordant et griffant les cordes. Mais le filet était très solide, et plus il tirait, plus il se serrait.",
+        "Ses rugissements résonnèrent à des kilomètres à la ronde. C'est alors que la petite Pips entendit les cris de détresse.",
+        "Elle accourut aussitôt et vit le grand lion prisonnier dans les airs. « Ne craignez rien, roi des animaux ! », cria Pips. « Je vais vous aider ! »",
+        "Le lion soupira en la regardant du haut de sa prison. « Toi, petite souris ? Comment pourrais-tu m'aider ? Ces cordes sont bien trop épaisses pour toi. »",
+        "Mais Pips nehésita pas une seconde. Elle grimpa lestement le long du tronc d'arbre, atteignit la corde principale et commença à ronger.",
+        "De ses petites dents acérées, elle coupa brin après brin. Grignote, grignote, grignote ! Elle travailla sans relâche.",
+        "Au bout d'un moment, la grosse corde céda. Elle se rompit, et le puissant lion retomba lourdement sur le sol de la savane.",
+        "Il était libre ! Le lion secoua sa crinière, regarda la minuscule souris et lui sourit avec reconnaissance.",
+        "À partir de ce jour, le grand lion et la petite souris devinrent les meilleurs amis du monde. Car ils avaient compris : personne n'est jamais trop petit pour aider autrui."
+      ],
+      "study": {
+        "moralExplained": "Il ne faut jamais mépriser quelqu'un sous prétexte qu'il est plus petit ou plus faible. Chacun possède des talents uniques.",
+        "origin": "L'une des fables les plus touchantes d'Ésope, démontrant que la véritable amitié ignore les différences de taille.",
+        "didYouKnow": "Les dents des rongeurs ne cessent jamais de pousser, ce qui leur permet de ronger des matériaux très durs !",
+        "discussionQuestions": [
+          "Quand quelqu'un de plus jeune ou de plus petit t'a-t-il déjà aidé ?",
+          "Pourquoi est-il important de respecter tout le monde ?",
+          "Comment se sent-on lorsqu'on aide quelqu'un de plus fort ?"
+        ]
+      }
+    },
+    {
+      "id": "crow-pitcher",
+      "title": "La Corneille et la Cruche",
+      "moral": "Patience et longueur de temps font plus que force ni que rage.",
+      "coverEmoji": "🐦‍⬛",
+      "coverColors": [
+        "#273746",
+        "#5D6D7E"
+      ],
+      "coverImage": "crow-pitcher",
+      "body": [
+        "C'était un jour d'été brûlant. Une vieille corneille intelligente nommée Kora ressentait une soif terrible après un long vol.",
+        "Sa gorge était sèche comme du parchemin et sa langue lui brûlait. Elle chercha de l'eau partout – dans les arbres, au-dessus des champs, dans les petites mares –, mais tout était totalement desséché.",
+        "« Si je ne trouve pas à boire bientôt, je n'y survivrai pas », croassa Kora doucement en battant des ailes avec fatigue.",
+        "Soudain, elle découvrit en bas, dans une ferme abandonnée, une vieille cruche en terre cuite posée sur le sol. Pleine d'espoir, elle se posa sur le bord du récipient.",
+        "Elle regarda à l'intérieur et se réjouit : il y avait bel et bien de l'eau au fond ! De l'eau fraîche et magnifique.",
+        "Mais sa joie fut de courte durée. La cruche était longue et son goulot était très étroit. En y plongeant le bec, Kora réalisa avec effroi que l'eau était beaucoup trop bas.",
+        "Elle ne pouvait pas l'atteindre avec le bout de son bec. Elle eut beau s'étirer et se tendre, rien n'y fit.",
+        "« Oh non », pensa la corneille désespérée. « Comment vais-je faire pour boire ? » Elle essaya de renverser la cruche, mais elle était beaucoup trop lourde.",
+        "Elle pensa à la briser, mais la terre cuite était trop dure. Elle se posa sur le bord, ferma les yeux un instant et réfléchit intensément.",
+        "C'est alors qu'elle remarqua quelque chose. À côté de la cruche gisait un tas de petits cailloux ronds sur le sol poussiéreux.",
+        "Une idée lumineuse traversa l'esprit de Kora. « Voyons si cela fonctionne », croassa-t-elle pleine d'espoir.",
+        "Elle attrapa un petit caillou avec son bec, le souleva délicatement, vola au-dessus de l'ouverture et le lâcha à l'intérieur.",
+        "Plouf ! La pierre tomba au fond, et le niveau de l'eau monta d'un tout petit millimètre.",
+        "Cela redonna du courage à Kora. Elle alla chercher un deuxième caillou, puis un troisième.",
+        "Pierre après pierre, elle travailla sans relâche. Tic, tac, plouf !",
+        "À chaque caillou qui touchait le fond, l'eau montait un peu plus haut. La corneille intelligente continua patiemment jusqu'à ce que l'eau atteigne enfin le bord.",
+        "Elle pencha la tête et put enfin se désaltérer à sa faim.",
+        "D'un croassement satisfait, Kora s'envola dans le ciel bleu. Elle avait compris : avec de la réflexion et de la patience, on arrive à bout des plus grands obstacles.",
+        "Chaque petit caillou rapprochait un peu plus l'eau du bord, et Kora ne s'arrêta pas avant d'avoir atteint son but.",
+        "La sagesse du petit oiseau se répandit dans toute la forêt, prouvant que l'intelligence l'emporte sur la force brute.",
+        "La corneille s'envola le cœur léger, sachant que la patience vient à bout de tous les obstacles."
+      ],
+      "study": {
+        "moralExplained": "Quand un problème semble impossible, la patience, la réflexion et de petits efforts répétés permettent de réussir.",
+        "origin": "Une fable antique d'Ésope, dont la science a prouvé qu'elle était tout à fait réaliste chez les corvidés.",
+        "didYouKnow": "Les corbeaux savent compter et comprennent le niveau de l'eau mieux que certains jeunes enfants !",
+        "discussionQuestions": [
+          "Comment as-tu résolu un problème en faisant preuve de patience ?",
+          "Pourquoi est-ce utile de réfléchir au lieu de s'énerver ?",
+          "As-tu déjà trouvé une astuce rigolote pour te sortir d'un souci ?"
+        ]
+      }
+    },
+    {
+      "id": "wind-sun",
+      "title": "La Bise et le Soleil",
+      "moral": "La douceur obtient plus que la violence.",
+      "coverEmoji": "☀️",
+      "coverColors": [
+        "#D35400",
+        "#F39C12"
+      ],
+      "coverImage": "wind-sun",
+      "body": [
+        "Un jour, le vent du Nord et le soleil se disputaient pour savoir qui était le plus fort des deux. Ils discutèrent longuement jusqu'à apercevoir un voyageur marchant sur un chemin en contrebas.",
+        "Le voyageur portait un manteau épais et lourd, car l'air était frais.",
+        "« Regarde cet homme », dit le vent du Nord d'une voix de tempête. « Je parie que je peux lui arracher son manteau des épaules bien plus vite que toi. »",
+        "Le soleil sourit avec douceur. « D'accord », répondit-il calmement. « Voyons qui de nous deux réussira. »",
+        "Le vent du Nord prit une grande inspiration et commença à souffler. Il déchaîna une bourrasque glaciale si violente que les arbres pliaient et perdaient leurs feuilles.",
+        "Il tira de toutes ses forces sur le manteau du voyageur en hurlant : « Enlève-le ! Donne-moi ce manteau ! »",
+        "Mais plus le vent soufflait fort, plus l'homme serrait son manteau autour de lui. Il grelottait de froid, croisait les bras et boutonnait son col jusqu'en haut.",
+        "« Brrr, quel temps affreux ! », s'écria l'homme en maintenant son manteau bien fermé.",
+        "Au bout d'un moment, le vent du Nord dut s'avouer vaincu. Il s'arrêta en soufflant : « Pfiou... je n'y arrive pas. Il le tient trop fort. »",
+        "Ce fut alors au tour du soleil. Il sortit de derrière un nuage et envoya ses premiers rayons doux sur la terre.",
+        "Il réchauffa l'air peu à peu, diffusant une chaleur agréable. Les oiseaux se remirent à chanter.",
+        "Le voyageur sentit cette douce tiédeur sur sa peau. Il respira profondément, détendit ses épaules et dit : « Ah, ça fait du bien. La tempête s'est enfin calmée. »",
+        "Le soleil brilla un peu plus chaudement et amicalement dans le ciel bleu.",
+        "L'homme ouvrit les boutons du haut de son manteau. Quelques pas plus loin, il faisait si bon qu'il ôta complètement son manteau, le passa sur son bras et continua son chemin en souriant.",
+        "Le soleil regarda le vent du Nord et sourit. Il avait gagné – non pas par la force, mais par la chaleur et la douceur.",
+        "Le voyageur reprit sa route en profitant de cette douce chaleur, tandis que le vent du Nord s'éloignait en silence.",
+        "Le soleil continua de réchauffer le monde de ses rayons bienveillants, rappelant à tous que la douceur triomphe toujours.",
+        "Le soleil radieux et le voyageur montrèrent au monde que la bienveillance l'emporte toujours sur la rudesse.",
+        "Un sourire chaleureux ouvre les cœurs et les portes les plus fermées en un instant."
+      ],
+      "study": {
+        "moralExplained": "La contrainte et la violence braquent les gens. La gentillesse et la bienveillance obtiennent bien plus.",
+        "origin": "Une fable d'Ésope qui enseigne que la persuasion et la douceur sont plus efficaces que la force brute.",
+        "didYouKnow": "Dans les contes, le vent symbolise l'agressivité et le soleil la bienveillance rayonnante.",
+        "discussionQuestions": [
+          "Quand la gentillesse t'a-t-elle aidé à résoudre un désaccord ?",
+          "Pourquoi la colère fait-elle souvent l'effet inverse de ce qu'on souhaite ?",
+          "Comment te sens-tu quand on te parle avec douceur ?"
+        ]
+      }
+    },
+    {
+      "id": "belling-cat",
+      "title": "Attacher le Clou au Chat",
+      "moral": "Il est plus aisée de proposer une idée que de l'exécuter.",
+      "coverEmoji": "🐈",
+      "coverColors": [
+        "#566573",
+        "#808B96"
+      ],
+      "coverImage": "belling-cat",
+      "body": [
+        "Une grande communauté de souris vivait autrefois dans un vieux grenier à grains. Elles y avaient de quoi manger en abondance, entre céréales et restes de fromage.",
+        "Leur seul véritable problème était un gros chat gris nommé Rodolfo.",
+        "Rodolfo était un chasseur redoutable. Il avançait sur des coussinets silencieux, sans faire le moindre bruit, et surprenait les souris au moment où elles s'y attendaient le moins.",
+        "Beaucoup de souris avaient déjà dû fuir à cause de lui. La situation était devenue si dangereuse qu'elles n'osaient plus sortir de leurs trous.",
+        "Pour trouver une solution, le vieux doyen des souris convoqua un grand conseil. Toutes les souris du grenier se rassemblèrent dans un coin sûr derrière les tonneaux.",
+        "« Il faut agir », dit le doyen d'un air grave. « Nous ne pouvons plus vivre ainsi. Avez-vous une idée pour nous protéger de Rodolfo ? »",
+        "Une jeune souris s'avança en s'écriant : « J'ai le plan parfait ! Le chat s'approche toujours sans bruit. Si nous lui attachons une clochette au cou, elle sonnera à chaque fois qu'il bougera. Nous aurons le temps de nous enfuir ! »",
+        "Toutes les souris applaudirent. C'était une idée géniale ! Elles dansèrent en cercle en criant : « Quel merveilleux plan ! C'est la solution idéale ! »",
+        "Elles fêtaient déjà leur victoire lorsque le vieux doyen se leva, leva une patte et demanda calmement :",
+        "« C'est une excellente suggestion. Mais dites-moi : qui d'entre nous ira attacher la clochette au cou du chat ? »",
+        "Soudain, un silence de mort s'installa dans la pièce. Personne ne souffla mot. Toutes les souris baissèrent les yeux.",
+        "La jeune souris qui avait proposé le plan toussota : « Euh... moi je ne peux pas, je suis bien trop petite. »",
+        "Une autre secoua la tête : « Je n'ai pas le temps aujourd'hui. » Et une troisième se cacha derrière un épi de maïs.",
+        "Pas une seule souris ne fut prête à s'approcher du dangereux félin.",
+        "Le conseil se sépara donc sans rien résoudre – car proposer une idée est facile, mais la mettre en pratique demande du courage.",
+        "Le grand chat Rodolfo continua de rôder silencieusement dans le grenier, tandis que les souris apprirent la valeur de l'action véritable.",
+        "Les belles paroles sont faciles à prononcer, mais seuls les actes comptent vraiment.",
+        "Les souris restèrent dans leurs abris, comprenant que les beaux projets sans action ne valent rien.",
+        "Celui qui prend des responsabilités doit aussi avoir le courage d'agir par lui-même."
+      ],
+      "study": {
+        "moralExplained": "Il est facile d'imaginer des solutions tant qu'on n'a pas à faire le travail difficile soi-même.",
+        "origin": "Une fable d'Ésope qui a popularisé l'expression « attacher le grelot au chat ».",
+        "didYouKnow": "Les chats domestiques sont des chasseurs nés qui se déplacent sur la pointe des pattes.",
+        "discussionQuestions": [
+          "Quand est-il plus facile de donner des conseils que d'agir ?",
+          "Pourquoi faut-il du courage pour accomplir certaines tâches ?",
+          "Comment savoir si une bonne idée est réaliste ?"
+        ]
+      }
+    },
+    {
+      "id": "wolf-crane",
+      "title": "Le Loup et la Grue",
+      "moral": "À malfaisant, point de récompense.",
+      "coverEmoji": "🦢",
+      "coverColors": [
+        "#2E4053",
+        "#5D6D7E"
+      ],
+      "coverImage": "wolf-crane",
+      "body": [
+        "Il était une fois un loup très glouton qui, un jour, avala son repas si vite qu'un os pointu lui resta traversé au fond de la gorge.",
+        "L'os le faisait souffrir le martyre. Il ne pouvait ni avaler, ni respirer, ni même hurler. Il courait le long de la rivière en gémissant de douleur.",
+        "« Oh lala ! », gémissait le loup. « Quiconque m'enlèvera cet os de la gorge recevra une belle récompense ! »",
+        "Une grue au long cou élégant et au bec pointu passait par là. Elle entendit les plaintes du loup et eut pitié de lui, malgré sa réputation.",
+        "« Je peux t'aider », dit la grue calmement. « Mon cou est assez long, et mon bec est pointu. Je peux retirer cet os. »",
+        "Le loup hocha la tête avec empressement et ouvrit sa gueule le plus grand possible. « Oui, s'il te plaît ! Aide-moi vite ! »",
+        "La grue plongea prudemment son long cou et son bec au fond du gosier du loup. Elle chercha l'os, l'attrapa fermement et le retira d'un coup sec.",
+        "Le loup reprit souffle et réalisa aussitôt que la douleur avait disparu. Il était guéri !",
+        "Soulagé, il referma sa gueule et se lécha les babines.",
+        "La grue, posée sur un rocher, regarda le loup en souriant : « Et bien, loup... tu m'avais promis une récompense. »",
+        "Le loup sourit méchamment, montra ses dents acérées et éclata de rire.",
+        "« Une récompense ? », se moqua le loup. « N'est-ce pas déjà une récompense d'avoir retiré ta tête saine et sauve de ma gueule ? Tu as mis ton bec dans la gueule d'un loup et tu n'as pas été mangée – estime-toi heureuse et va-t'en ! »",
+        "La grue soupira et s'envola. Elle avait compris la leçon : aider un ingrat ne rapporte jamais de gratitude.",
+        "Le loup s'éloigna d'un air narquois tandis que la grue s'envolait vers la liberté, jurant de ne plus jamais aider les ingrats.",
+        "La prudence est la meilleure des gardiennes face aux caractères égoïstes.",
+        "Le loup hurla seul dans les bois tandis que la grue volait en paix au-dessus de la rivière.",
+        "Il faut toujours veiller à qui l'on offre son aide afin d'éviter les déceptions amères."
+      ],
+      "study": {
+        "moralExplained": "Il faut se méfier de ceux qui n'ont aucune reconnaissance et qui profitent de la gentillesse des autres.",
+        "origin": "Une fable d'Ésope qui enseigne la prudence envers les personnes mal intentionnées.",
+        "didYouKnow": "Les grues utilisent leur long cou pour attraper des poissons et des petits animaux dans l'eau.",
+        "discussionQuestions": [
+          "Pourquoi est-il parfois imprudent d'aider n'importe qui ?",
+          "Comment ressens-tu l'ingratitude chez les autres ?",
+          "Comment choisir à qui offrir ton aide ?"
+        ]
+      }
+    },
+    {
+      "id": "town-country-mouse",
+      "title": "Le Rat de Ville et le Rat des Champs",
+      "moral": "Mieux vaut un repas frugal en paix qu'un festin dans la crainte.",
+      "coverEmoji": "🏙️",
+      "coverColors": [
+        "#212F3D",
+        "#34495E"
+      ],
+      "coverImage": "town-country-mouse",
+      "body": [
+        "Il était une fois une petite souris des champs qui vivait dans un terrier douillet au cœur de la campagne. Elle y avait tout ce dont elle avait besoin : un lit de mousse douce, du trèfle et de bons grains.",
+        "Un jour, sa cousine de la grande ville vint lui rendre visite. La souris des champs l'accueillit chaleureusement et lui servit un repas simple mais savoureux de pois secs et de morceaux de pomme.",
+        "La souris de ville fit la grimace, mordilla un grain avec mépris et dit : « Ma chère cousine, comment peux-tu manger cette nourriture grossière ? Viens avec moi à la ville, je te montrerai la vraie vie. »",
+        "Curieuse, la souris des champs fit ses bagages et suivit sa cousine dans la grande ville étincelante et bruyante.",
+        "Tard le soir, elles arrivèrent dans un manoir somptueux. Sur une immense table se trouvaient des plats de fromage fin, de jambon, de gâteaux et de fruits délicieux. Les deux souris grimpèrent sur la table et commencèrent à festoyer.",
+        "« N'est-ce pas merveilleux ? », s'écria la souris de ville en mordant dans un gâteau. « Ici, nous faisons des festins tous les jours ! »",
+        "La souris des champs admirait ce luxe et goûtait aux douceurs. Mais au milieu du repas, la lourde porte s'ouvrit avec fracas.",
+        "Deux énormes chats entrèrent en trombe, les yeux brillants et les griffes acérées !",
+        "« Sauve-qui-peut ! », cria la souris de ville. Les deux compagnes sautèrent de la table et coururent pour sauver leur vie, se réfugiant dans une minuscule fente de la plinthe.",
+        "Là, elles retinrent leur souffle tandis que les chats rôdaient dehors. La souris des champs tremblait de tous ses membres.",
+        "Après une éternité, les chats s'en allèrent. « Ouf, c'était moins une », murmura la souris de ville. « Viens, retournons sur la table, il reste tant de choses. »",
+        "Mais la souris des champs secoua la tête tristement. Elle se leva, secoua son pelage et dit d'une voix ferme :",
+        "« Non, ma cousine. Je te remercie pour ce festin, mais je rentre chez moi à la campagne. »",
+        "« Pourquoi donc ? », s'étonna la souris de ville. « Là-bas, il n'y a que de simples grains ! »",
+        "« C'est vrai », répondit la souris des champs en souriant. « Mais là-bas, je dors en paix et sans peur. Mieux vaut un simple repas en sécurité qu'un festin dans l'angoisse. »",
+        "La souris des champs retourna dans son terrier paisible et y dormit chaque nuit en toute sécurité.",
+        "Une paix simple et assurée vaut mille fois plus que les richesses les plus fastueuses.",
+        "La petite souris des champs s'endormit paisiblement dans son lit de mousse, heureuse de sa vie simple et sûre.",
+        "C'est chez soi que l'on dort le plus tranquillement, loin du faste trompeur du monde."
+      ],
+      "study": {
+        "moralExplained": "La richesse et le luxe ne valent rien si l'on vit dans la peur constante. La tranquillité et la sécurité n'ont pas de prix.",
+        "origin": "Une célèbre fable d'Ésope qui célèbre la paix de l'esprit par rapport au faste stressant.",
+        "didYouKnow": "Les souris sauvages préfèrent naturellement les endroits cachés et sécurisés où elles ne risquent rien.",
+        "discussionQuestions": [
+          "Quand préfères-tu le calme au tumulte ?",
+          "Pourquoi la sécurité et la paix sont-elles si importantes ?",
+          "Qu'est-ce qui te fait te sentir totalement en sécurité ?"
+        ]
+      }
+    }
+  ]
+}

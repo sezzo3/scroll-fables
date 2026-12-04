@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "source": "Adapted from public-domain translations of Aesop's Fables, incl. 'The Aesop for Children' (Rand McNally, 1919), illustrations by Milo Winter (public domain, USA).",
+    "note": "Extended bedtime-length retellings (v1.1). Public-domain source material; study facts human-verified 2026-11-22."
+  },
+  "fables": [
+    {
+      "id": "fox-grapes",
+      "title": "Der Fuchs und die Trauben",
+      "moral": "Was man nicht erreichen kann, das macht man leicht klein.",
+      "coverEmoji": "🍇",
+      "coverColors": [
+        "#4A154B",
+        "#6B2D5C"
+      ],
+      "coverImage": "fox-grapes",
+      "body": [
+        "Es war einmal an einem sonnigen Herbstmorgen, als ein schlauer alter Fuchs durch einen wunderschönen Weinberg streifte. Die Luft war warm und roch nach feuchter Erde und reifen Früchten.",
+        "Der Fuchs hatte schon seit Stunden nichts gefressen und sein Magen knurrte leise. Er schaute nach links, er schaute nach rechts, und da sah er sie: an einer hohen Steinmauer lehnte sich ein prachtvoller Weinstock.",
+        "Daran hingen die herrlichsten Trauben, die man sich vorstellen konnte. Sie waren prall, dunkelviolett und schimmerten im Sonnenlicht wie kleine kostbare Edelsteine.",
+        "„Mhm“, dachte der Fuchs und leckte sich mit der Zunge über die Schnauze. „Genau das Richtige für ein kleines Frühstück. Die sehen unglaublich süß und saftig aus.“",
+        "Er trat an die Mauer heran, reckte den Hals und machte einen großen Satz nach oben. Doch seine Pfoten griffen ins Leere. Die Trauben hingen viel höher, als er gedacht hatte.",
+        "Der Fuchs landete sanft auf seinen Ballen, schüttelte kurz das Fell und nahm Anlauf. Diesmal rannte er los, sprang mit aller Kraft ab und streckte die Vorderpfoten so weit aus, wie er nur konnte.",
+        "Patsch! Seine Krallen schrammten an einem großen Blatt vorbei, aber die Trauben blieben unberührt. Wieder landete er im Gras, keuchend und mit einem leichten Stirnrunzeln.",
+        "„Na warte“, brummte er und trat ein paar Schritte zurück. Er atmete tief durch, spannte seine Muskeln und sprang noch einmal – höher, schneller, mit dem Mut der Verzweiflung.",
+        "Wieder verfehlte er die süßen Früchte um Haaresbreite. Er plumpste auf die Hinterbeine und musste erst einmal kräftig verschnaufen. Seine Zunge hing ihm zum Maul heraus.",
+        "Der Fuchs setzte sich hin, legte den Kopf schief und musterte die Trauben oben an der Mauer noch einmal ganz genau. Sie hingen wirklich sehr hoch, unerreichbar hoch für einen müden Fuchs.",
+        "Er stand auf, klopfte sich ein paar Grashalme aus dem Pelz und drehte sich langsam um. Mit stolz erhobenem Kopf trottete er davon.",
+        "„Eigentlich bin ich ja froh, dass ich sie nicht bekommen habe“, rief er laut in den Wind, damit es auch ja jeder hörte. „Die Dinger sind doch bestimmt noch stockschlecht und völlig ungenießbar. Wer will schon unreife, saure Trauben essen?“",
+        "Und während er seines Weges zog, lächelte er ein wenig in sich hinein. Denn manchmal ist es viel leichter zu sagen, dass man etwas gar nicht will, als sich einzugestehen, dass man es einfach nicht geschafft hat.",
+        "Der Herbstwind raschelte leise in den Baumkronen des Waldes, während die Sonne langsam tiefer sank und den Himmel in ein sanftes, rötliches Licht tauchte.",
+        "Der kluge Fuchs dachte noch oft an diesen Nachmittag zurück und daran, wie leicht man manchmal versucht ist, die Dinge schlechtzureden, die unerreichbar scheinen.",
+        "So zog der Fuchs weiter und genoss den kühlen Abendwind, zufrieden mit seiner eigenen kleinen Lebensweisheit.",
+        "In den Geschichten des Waldes wurde diese Begebenheit noch lange Zeit als schmunzelndes Beispiel erzählt."
+      ],
+      "study": {
+        "moralExplained": "Wenn wir etwas unbedingt haben wollen, es aber nicht erreichen können, ist es oft verlockend so zu tun, als ob es ohnehin nichts taugt. So trösten wir uns selbst.",
+        "origin": "Diese berühmte Fabel stammt aus dem antiken Griechenland und wurde vor über 2,500 Jahren von Äsop erzählt. Sie hat der deutschen Sprache die Redewendungen „saure Trauben“ geschenkt.",
+        "didYouKnow": "Äsops Fabeln wurden jahrhundertelang nur mündlich von Mensch zu Mensch weitergegeben, bevor sie überhaupt jemals aufgeschrieben wurden!",
+        "discussionQuestions": [
+          "Wann hast du dir schon mal eingeredet, dass dir etwas egal ist, obwohl du es eigentlich ganz toll fandest?",
+          "Warum fällt es uns manchmal so schwer zuzugeben, dass etwas zu schwer für uns war?",
+          "Wie fühlt es sich an, wenn man ein Ziel nach ein paar Fehlversuchen loslässt?"
+        ]
+      }
+    },
+    {
+      "id": "boy-wolf",
+      "title": "Der Hirtenjunge und der Wolf",
+      "moral": "Wer oft lügt, dem glaubt man nicht, auch wenn er einmal die Wahrheit spricht.",
+      "coverEmoji": "🐺",
+      "coverColors": [
+        "#1C2833",
+        "#2C3E50"
+      ],
+      "coverImage": "boy-wolf",
+      "body": [
+        "Vor langer Zeit lebte ein junger Hirtenjunge namens Ben, der seine Schafe auf den grünen Hügeln eines friedlichen Dorfes hütete. Jeden Tag ging er mit seiner Herde hinaus und passte auf, dass keines der Tiere weglief.",
+        "Aber Ben war oft schrecklich gelangweilt. Den ganzen Tag auf dem Hügel zu sitzen und den Tieren beim Grasen zuzusehen, war ihm auf die Dauer viel zu eintönig.",
+        "Eines Nachmittags, als die Sonne warm vom Himmel schien und die Dorfbewohner unten auf den Feldern arbeiteten, kam Ben ein scheinbar lustiger Gedanke. Er beschloss, ein wenig Spaß zu haben.",
+        "Er holte tief Luft und rief aus vollem Halse: „Hilfe! Hilfe! Ein Wolf! Der Wolf greift die Schafe an!“",
+        "Unten im Dorf hörten die Bauern den Hilferuf. Ohne zu zögern ließen sie ihre Hacken und Pflüge fallen, griffen nach Knüppeln und Gabeln und rannten den steilen Hügel hinauf, um den Jungen zu beschützen.",
+        "Als sie keuchend oben ankamen, trafen sie jedoch auf eine ganz andere Szene. Da war kein Wolf. Die Schafe frassen friedlich ihr Gras, und Ben lehnte sich lachend gegen einen Baumstamm.",
+        "„Es war nur ein Scherz!“, rief Ben und kicherte. „Ihr hättet eure Gesichter sehen sollen! Ihr seid ja gerannt wie die Kaninchen!“",
+        "Die Dorfbewohner schüttelten ärgerlich den Kopf, schimpften über den dummen Streich und gingen wieder an ihre Arbeit zurück. Ben fand das Ganze jedoch unglaublich komisch.",
+        "Ein paar Tage später beschloss Ben, dass es mal wieder Zeit für ein bisschen Aufregung war. Er lief an den Rand der Wiese und rief wieder aus Leibeskräften: „Der Wolf! Der Wolf ist da! Er frisst die Schafe!“",
+        "Wieder eilten die Bauern vom Dorf herbeigeeilt, manche liefen sogar noch schneller als beim ersten Mal. Doch als sie oben ankamen, lachte Ben sie erneut aus und rief: „Haha! Reingefallen! Kein Wolf zu sehen!“",
+        "Die Bauern wurden dieses Mal richtig wütend. Sie warnten den Jungen streng: „Spielt man mit falschen Alarmen, Ben, dann wird dir bald niemand mehr glauben, selbst wenn es Ernst wird.“ Ben zuckte nur mit den Schultern.",
+        "Kurze Zeit später, als die Sonne gerade hinter den Bergen versank und der Abendwind kühl über das Gras strich, passierte es wirklich. Aus dem dunklen Wald trat ein großer, grauer Wolf mit funkelnden Augen.",
+        "Der Wolf schlich sich hungrig an die Herde heran. Die Schafe blökten panisch und liefen durcheinander. Ben erschrak zu Tode. Sein Herz klopfte bis zum Hals.",
+        "Er sprang auf einen Felsen, riss die Arme hoch und schrie aus Leibeskräften: „Hilfe! Der Wolf! Ein echter Wolf! Bitte helft mir!“",
+        "Unten im Dorf hörten die Bauern die Hilferufe. Sie sahen einander an und schüttelten nur die Köpfe. „Ach, der Junge schon wieder mit seinen albernen Späßen“, sagte einer. „Auf den fallen wir nicht noch einmal rein.“",
+        "Niemand kam. Niemand rannte den Hügel hinauf. Der Wolf trieb die Herde auseinander, und Ben musste zusehen, wie sich seine Schafe in Sicherheit brachten, ganz auf sich allein gestellt.",
+        "Traurig und mit Tränen in den Augen saß Ben am Abend auf dem Stein. Er hatte auf die harte Tour gelernt: Wer die Wahrheit verlässt, dem glaubt man am Ende nicht einmal dann, wenn er sie dringend braucht."
+      ],
+      "study": {
+        "moralExplained": "Wenn man sich einen Ruf als Lügner einhandelt, vertraut einem niemand mehr – selbst dann nicht, wenn man einmal die absolute Wahrheit sagt.",
+        "origin": "Eine der ältesten und bekanntesten Fabeln der Welt. Sie hat zu unserem Alltagsspruch geführt: „Den Wolf rufen“, wenn jemand falschen Alarm schlägt.",
+        "didYouKnow": "In manchen alten Versionen der Fabel ging es um Hirtenjungen, die tatsächlich von Wölfen bedroht wurden, weshalb Ehrlichkeit für Hirten eine überlebenswichtige Tugend war.",
+        "discussionQuestions": [
+          "Warum ist es so schwer, das Vertrauen anderer zurückzugewinnen, wenn man einmal unehrlich war?",
+          "Gibt es einen Unterschied zwischen einem Scherz und einer echten Lüge?",
+          "Wie fühlt es sich an, wenn man die Wahrheit sagt und niemand hört einem zu?"
+        ]
+      }
+    },
+    {
+      "id": "tortoise-hare",
+      "title": "Der Hase und die Schildkröte",
+      "moral": "Wer langsam geht und nicht aufgibt, gewinnt am Ende das Rennen.",
+      "coverEmoji": "🐢",
+      "coverColors": [
+        "#1E8449",
+        "#27AE60"
+      ],
+      "coverImage": "tortoise-hare",
+      "body": [
+        "Es war einmal ein Hase, der war auf seine Schnelligkeit unheimlich stolz. Den ganzen Tag hüpfte er über die Wiesen und prahlte bei jedem Tier, das ihm über den Weg lief.",
+        "„Niemand auf der ganzen Welt ist so schnell wie ich!“, rief er den Vögeln in den Bäumen zu. „Keiner kann mich einholen! Wer fordert mich zu einem Wettlauf heraus?“",
+        "Die Tiere schüttelten meistens nur müde den Kopf, denn sie wussten, dass es keinen Sinn hatte gegen den flinken Hasen anzutreten. Doch eines Tages trat eine kleine, gemächliche Schildkröte vor.",
+        "Sie zog ihren Kopf langsam aus dem Panzer, blickte den großen Hasen mit ruhigen Augen an und sagte leise: „Ich nehme deine Herausforderung an, Hase.“",
+        "Der Hase blieb vor Lachen fast der Atem weg. Er kugelte sich im Gras und rief: „Du? Gegen mich? Das ist doch ein Scherz! Du brauchst ja schon eine Stunde, um einen einzigen Schritt zu machen!“",
+        "„Wir werden ja sehen“, erwiderte die Schildkröte unbeeindruckt. „Lass uns die Rennstrecke festlegen: vom großen Eichenbaum bis hinunter zum alten Bach.“",
+        "Am nächsten Morgen versammelten sich alle Tiere des Waldes an der Startlinie, um das sonderbare Spektakel zu beobachten. Der Fuchs gab mit einem Fähnchen das Startsignal.",
+        "Mit einem gewaltigen Satz schoss der Hase davon wie ein Pfeil aus einem Bogen. Innerhalb von Sekunden war er nur noch ein kleiner brauner Punkt am Horizont.",
+        "Die Schildkröte hingegen fing ganz gemächlich an. Sie setzte einen Fuß vor den anderen – langsam, stetig, ohne Eile und ohne Pause. Zentimeter für Zentimeter bewegte sie sich vorwärts.",
+        "Nach einer Weile blieb der Hase stehen und drehte sich um. Von der Schildkröte war weit und breit nichts zu sehen. Er gähnte und dachte sich: „Die Arme ist so langsam, die braucht bestimmt noch Stunden, bis sie überhaupt hierherkommt.“",
+        "Da am Wegesrand ein wunderbar kühler, schattiger Platz unter einem großen Busch lag, dachte sich der Hase: „Ich habe noch alle Zeit der Welt. Ich mache ein kleines Nickerchen, und wenn sie näherkommt, laufe ich eben entspannt ins Ziel.“",
+        "Er legte sich ins weiche Moos, schloss die Augen und schlief tief und fest ein.",
+        "Die Schildkröte wanderte unterdessen unbeirrt weiter. Schritt für Schritt, ganz gleichmäßig. Sie bemerkte den schlafenden Hasen gar nicht, sie konzentrierte sich nur auf ihren eigenen Weg.",
+        "Stunde um Stunde verging. Die Sonne wanderte am Himmel weiter, und die Schildkröte kam dem Ziel immer näher. Schritt für Schritt trottete sie voran, ohne auch nur ein einziges Mal stehen zu bleiben.",
+        "Plötzlich schreckte der Hase aus seinem tiefen Schlaf hoch. Er blinzelte in die Sonne und sprang auf die Beine. „Huch, wie spät ist es denn geworden?“, rief er erschrocken.",
+        "Er blickte nach vorne Richtung Ziel – und traute seinen Augen nicht. Da war die Schildkröte! Sie war nur noch wenige Zentimeter von der Ziellinie am Bach entfernt.",
+        "Mit einem panischen Satz rannte der Hase los, so schnell ihn seine Beine trugen. Er flog über den Boden wie der Wind.",
+        "Doch es war zu spät. Mit einem letzten, ruhigen Schritt setzte die Schildkröte über die Ziellinie, genau in dem Moment, als der Hase herangepeitscht kam.",
+        "Alle Tiere jubelten und klatschten vor Freude. Die Schildkröte lächelte müde, aber glücklich. Der Hase aber stand da, pustete und begriff: Schnelligkeit allein nützt wenig, wenn man unterwegs einschläft."
+      ],
+      "study": {
+        "moralExplained": "Beständigkeit, Ausdauer und Geduld bringen uns oft weiter als blostes Talent, wenn man sich zwischendurch auf die faule Haut legt.",
+        "origin": "Eine der berühmtesten Fabeln von Äsop aus dem antiken Griechenland, die weltweit in Schulen erzählt wird.",
+        "didYouKnow": "Schildkröten sind in Wirklichkeit gar nicht so langsam, wenn sie müssen – manche Arten können überraschend flink laufen, aber diese war gemütlich!",
+        "discussionQuestions": [
+          "Wann hat dir Ausdauer schon einmal mehr geholfen als Schnelligkeit?",
+          "Warum ist es gefährlich, sich auf den eigenen Fähigkeiten auszuruhen?",
+          "Wie fühlt es sich an, wenn man auch bei einer schweren Aufgabe einfach Schritt für Schritt weitergeht?"
+        ]
+      }
+    },
+    {
+      "id": "ant-grasshopper",
+      "title": "Die Ameise und die Grille",
+      "moral": "Wer heute für morgen vorsorgt, hat in harten Zeiten keinen Mangel.",
+      "coverEmoji": "🐜",
+      "coverColors": [
+        "#7D6608",
+        "#B7950B"
+      ],
+      "coverImage": "ant-grasshopper",
+      "body": [
+        "Es war ein herrlich warmer Sommer. Die Wiesen dufteten nach wildem Thymian, und die Sonne wärmte das Gras. Die kleine Ameise Mila war von früh bis spät auf den Beinen.",
+        "Sie schleppte schwere Weizenkörner, balancierte winzige Halme und lief fleißig hin und her, um ihren unterirdischen Bau für den kommenden Winter zu füllen.",
+        "In der Nähe saß auf einem grünen Grashalm die Grille Finn. Sie spielte fröhlich auf ihrer Geige, tanzte im Takt des Windes und genoss jeden einzelnen Sonnenstrahl.",
+        "„He, kleine Ameise!“, rief Finn lachend, als Mila wieder einmal keuchend mit einem schweren Korn vorbeistieg. „Warum ruhst du dich nicht ein bisschen aus? Der Sommer ist so schön zum Singen und Tanzen!“",
+        "Mila wischte sich den Schweiß von der Stirn und antwortete: „Ich lege jetzt Vorräte an, Finn. Wenn der kalte Winter kommt, wird es keine Nahrung mehr geben. Du solltest das auch tun.“",
+        "Finn winkte ab und lachte. „Ach, der Winter ist noch so weit weg! Warum sich jetzt schon Sorgen machen? Schau dir diesen wunderbaren Tag an!“ Und er spielte ein fröhliches Lied auf seiner Geige.",
+        "Tag für Tag ging es so weiter. Mila arbeitete fleißig und trug Korn für Korn in ihr warmes Nest. Finn sang, sprang durch die Wiesen und genoss das Leben in vollen Zügen.",
+        "Wochen vergingen, und allmählich verfärbten sich die Blätter an den Bäumen rot und gold. Die Nächte wurden kühl, und ein eisiger Wind strich über die Felder. Der Herbst war da, und der Winter klopfte bereits an die Tür.",
+        "Eines Morgens wachte die Grille Finn mit eisigen Füßen auf. Überall lag Raureif im Gras. Die Blumen waren verwelkt, und nirgends war auch nur ein einziges Samenkorn zu finden.",
+        "Finn fror erbärmlich. Sein Bauch knurrte vor Hunger, und seine Geige wollte in der Kälte keinen schönen Ton mehr hervorbringen. Er zitterte am ganzen Körper.",
+        "Er erinnerte sich an die fleißige Ameise und machte sich mit letzten Kräften auf den Weg zu ihrem Hügel. Er klopfte zaghaft an den Eingang.",
+        "Mila öffnete die kleine Tür. Sie trug einen warmen Pullover und hatte es in ihrer Höhle gemütlich. „Ach, hallo Finn“, sagte sie ruhig.",
+        "„Bitte, liebe Mila“, zitterte die Grille mit schwacher Stimme. „Ich habe solchen Hunger und friere furchtbar. Hast du vielleicht ein kleines Stück Korn für mich übrig?“",
+        "Mila musterte die Grille nachdenklich. Sie holte eine Schüssel mit leckeren Körnern und bot sie dem Gast an. Dann sagte sie sanft:",
+        "„Im Sommer, als ich gearbeitet habe, hast du getanzt. Wenn du jetzt lernst, rechtzeitig vorzusorgen, wirst du im nächsten Winter nicht mehr hungern müssen.“",
+        "Finn nickte dankbar, wärmte sich an der gemütlichen Suppe und begriff, dass man für schwere Tage immer dann sorgen muss, wenn es noch warm und hell ist.",
+        "Der Winter würde lang und kalt werden, aber in Milas gemütlicher Kammer gab es genug Nahrung für viele Wochen.",
+        "Die kleine Grille hatte gelernt, dass man die schönen Künste und das Spiel am besten genießt, wenn die Pflichten des Tages erfüllt sind.",
+        "Der Winter kam mit Macht, aber Mila war wohlversorgt und glücklich in ihrem warmen unterirdischen Zuhause."
+      ],
+      "study": {
+        "moralExplained": "Wer in guten Zeiten fleißig ist und für die Zukunft vorsorgt, hat in schweren Zeiten keinen Mangel und muss niemanden um Hilfe bitten.",
+        "origin": "Eine klassische Fabel von Äsop, die Kindern seit Generationen zeigt, wie wichtig Weitsicht und Fleiß sind.",
+        "didYouKnow": "Echte Ameisen sammeln tatsächlich im Sommer riesige Nahrungsvorratsspeicher in ihren Nestern an, um im Winter zu überleben!",
+        "discussionQuestions": [
+          "Wann ist es im Alltag wichtig, schon vorher an später zu denken?",
+          "Wie fühlt es sich an, wenn man eine Aufgabe rechtzeitig erledigt hat?",
+          "Wie kann man Spaß und Arbeit gut miteinander verbinden?"
+        ]
+      }
+    },
+    {
+      "id": "lion-mouse",
+      "title": "Der Löwe und die Maus",
+      "moral": "Auch der Kleinste kann dem Größten eines Tages helfen.",
+      "coverEmoji": "🦁",
+      "coverColors": [
+        "#B9770E",
+        "#D4AC0D"
+      ],
+      "coverImage": "lion-mouse",
+      "body": [
+        "Es war einmal an einem heißen Nachmittag in der afrikanischen Savanne, als ein mächtiger Löwe im kühlen Schatten eines großen Akazienbaumes schlief.",
+        "Seine Augen waren geschlossen, und sein schwerer Brustkorb hob und senkte sich gleichmäßig. Die Tiere des Dschungels machten alle einen großen Bogen um ihn, denn er war der König der Tiere.",
+        "Plötzlich flitzte eine winzige kleine Feldmaus namens Pips über den Boden. Sie war so in Eile, dass sie nicht aufpasste und direkt über die Tatze des schlafenden Löwen lief.",
+        "Der Löwe zuckte zusammen, wachte mit einem tiefen Brummen auf und schlug die Augen auf. Mit einer blitzschnellen Bewegung legte er seine riesige Pratzentatze auf die winzige Maus.",
+        "Pips zitterte am ganzen Körper vor Angst. Sie schaute nach oben und sah die goldenen, funkelnden Augen des großen Löwen direkt über sich.",
+        "„O-bitte, mächtiger Löwe“, piepste die Maus mit winziger Stimme. „Fress mich nicht! Ich bin doch viel zu klein für ein Abendessen. Wenn du mich verschonst, werde ich es dir ganz bestimmt eines Tages vergessen... äh, ich meine, mich revanchieren!“",
+        "Der Löwe musste bei diesen Worten laut lachen. Ein so winziges Wesen wollte dem König der Tiere helfen? Das war das Lustigste, das er seit langem gehört hatte.",
+        "Aber der Löwe war satt und gut gelaunt. Er hob großmütig seine Pranke und ließ die kleine Maus laufen. „Na gut“, brummte er gutmütig. „Lauf nur, Kleines, du bist wirklich keine Mahlzeit.“",
+        "Pips piepste ein schnelles „Danke!“ und flitzte so schnell sie konnte davon.",
+        "Ein paar Wochen später streifte der Löwe durch dasselbe Gebiet. Er achtete nicht auf den Weg, trat unglücklich in ein verstecktes Seil und – zack! – schnellte eine schwere Jägerfalle nach oben.",
+        "Bevor er sich versehen konnte, hing der stolze Löwe kopfüber in einem festen Stricknetz, das an einem Ast baumelte.",
+        "Er brüllte vor Wut und Verzweiflung, biss und kratzte mit den Krallen nach den Seilen. Doch das Netz war aus starkem Hanf gemacht, und je mehr er zerrte, desto enger zog es sich zu.",
+        "Sein lautes Brüllen hallte kilometerweit durch die Savanne. Genau in diesem Moment hörte die kleine Maus Pips das verzweifelte Rufen.",
+        "Sie lief sofort herbei und sah den großen Löwen, der hilflos im Netz hing. „Keine Sorge, König der Tiere!“, rief Pips. „Ich helfe dir!“",
+        "Der Löwe stöhnte und schaute herab. „Du kleine Maus? Wie willst du mir denn helfen? Die Seile sind viel zu dick für dich.“",
+        "Pips aber zögerte keine Sekunde. Sie kletterte flink wie ein Eichhörnchen an dem dicken Stamm hinauf, biss sich in eines der Hauptseile fest und fing an zu nagen.",
+        "Mit ihren scharfen Nagezähnen schnitt sie Faden für Faden durch. Knusper, knusper, knusper! Sie arbeitete unermüdlich, obwohl ihre Backen müde wurden.",
+        "Nach einer Weile knackte das dicke Seil. Es riss durch, und mit einem dumpfen Poltern plumpste der mächtige Löwe auf den weichen Boden der Savanne.",
+        "Er war frei! Der Löwe schüttelte die Mähne, blickte auf die winzige Maus hinab und lächelte dankbar.",
+        "Von diesem Tag an waren der große Löwe und die kleine Maus die besten Freunde im Dschungel. Denn sie hatten gelernt: Niemand ist jemals zu klein, um einem anderen zu helfen."
+      ],
+      "study": {
+        "moralExplained": "Man sollte niemals auf jemanden herabsehen, nur weil er kleiner oder schwächer ist. Jeder hat besondere Fähigkeiten, die nützlich sein können.",
+        "origin": "Eine der herzigsten Fabeln von Äsop, die zeigt, dass wahre Freundschaft keine Größenunterschiede kennt.",
+        "didYouKnow": "Mäuse haben extrem starke Nagezähne, die niemals aufhören zu wachsen – deshalb können sie sogar dicke Seile durchbeißen!",
+        "discussionQuestions": [
+          "Wann hat dir schon einmal jemand geholfen, von dem du es am wenigsten erwartet hättest?",
+          "Warum ist es wichtig, jeden Menschen respektvoll zu behandeln, egal wie groß oder klein er ist?",
+          "Wie fühlt es sich an, wenn man jemandem helfen kann, der viel stärker ist als man selbst?"
+        ]
+      }
+    },
+    {
+      "id": "crow-pitcher",
+      "title": "Die Krähe und der Krug",
+      "moral": "Schritt für Schritt und mit ein bisschen Verstand erreicht man sein Ziel.",
+      "coverEmoji": "🐦‍⬛",
+      "coverColors": [
+        "#273746",
+        "#5D6D7E"
+      ],
+      "coverImage": "crow-pitcher",
+      "body": [
+        "Es war einmal an einem sengend heißen Sommertag, als eine kluge alte Krähe namens Kora von einem langen Flug furchtbaren Durst verspürte.",
+        "Ihre Kehle war trocken wie Pergament, und der Mund brannte ihr. Sie suchte überall nach Wasser – an den Bäumen, über den Feldern, in den kleinen Teichen –, aber alles war restlos ausgetrocknet.",
+        "„Wenn ich nicht bald etwas zu trinken finde, halte ich es nicht mehr aus“, krächzte Kora leise und schlug ermüdet mit den Flügeln.",
+        "Da entdeckte sie unten auf einem verlassenen Bauernhof einen alten Tonkrug, der auf dem Boden stand. Hoffnungsvoll flatterte sie herab und landete auf dem Rand des Gefäßes.",
+        "Sie schaute hinein und jubelte innerlich: Tatsächlich befand sich Wasser in dem Krug! Herrliches, kühles Wasser.",
+        "Doch ihre Freude währte nur kurz. Der Krug war lang und hatte einen schmalen Hals. Als Kora ihren Schnabel hineinstreckte, merkte sie entsetzt, dass das Wasser viel zu tief unten stand.",
+        "Sie konnte den Spiegel mit der Schnabelspitze unmöglich erreichen. Sie reckte und streckte sich, aber es half alles nichts – sie kam einfach nicht heran.",
+        "„Oh nein“, dachte die Krähe verzweifelt. „Wie soll ich bloß an dieses Wasser herankommen?“ Sie versuchte, den Krug mit dem Schnabel umzuwerfen, aber er war viel zu schwer und stand bombenfest im Schmutz.",
+        "Sie dachte daran, den Krug kaputtzupicken, aber der Ton war steinhart. Sie setzte sich auf den Rand, schloss kurz die Augen und überlegte angestrengt.",
+        "Da fiel ihr etwas auf. Neben dem Krug lag ein ganzer Haufen kleiner, runder Kieselsteine auf dem staubigen Boden.",
+        "In Koras Kopf ging ein Licht auf. „Mal sehen, ob das funktioniert“, krächzte sie voller Hoffnung.",
+        "Sie pickte mit ihrem Schnabel einen kleinen Kieselstein auf, hob ihn vorsichtig an, flog über die Öffnung des Kruges und ließ ihn hineinfallen.",
+        "Plopp! Der Stein plumpste auf den Boden des Kruges, und der Wasserspiegel stieg um einen winzigen Millimeter nach oben.",
+        "Das gab Kora neuen Mut. Sie flog wieder hinab, suchte einen zweiten Stein, trug ihn heran und ließ ihn ebenfalls in den Krug fallen.",
+        "Plopp! Der Wasserstand stieg noch ein ganz kleines bisschen höher.",
+        "Kora gab nicht auf. Stein für Stein trug sie herbei. Einen nach dem anderen ließ sie in den Krug fallen. Knack, plopp, plopp!",
+        "Mit jedem Kieselstein, der den Boden des Gefäßes berührte, kam das Wasser ein Stück weiter nach oben. Die schlaue Krähe arbeitete geduldig weiter, bis das Wasser schließlich fast den Rand erreichte.",
+        "Endlich neigte sie ihren Kopf tief in den Krug hinein und konnte sich wunderbar und erfrischend satt trinken.",
+        "Mit einem zufriedenen Krächzen flog Kora in den blauen Himmel davon. Sie hatte gelernt: Wenn man klug nachdenkt und nicht gleich aufgibt, schafft man auch schwere Aufgaben.",
+        "Jeder einzelne Kieselstein brachte das Wasser ein Stück näher an den Rand, und Kora gab nicht auf, bis ihre Mühe belohnt wurde.",
+        "Die Weisheit des kleinen Vogels sprach sich im ganzen Wald herum und zeigte allen Tieren, dass Verstand stärker ist als bloße Muskelkraft.",
+        "Die schlaue Krähe flog mit leichtem Herzen davon, denn sie wusste, dass Geduld jede schwere Hürde überwindet."
+      ],
+      "study": {
+        "moralExplained": "Wenn eine Aufgabe auf den ersten Blick unlösbar erscheint, helfen oft Geduld, Nachdenken und kleine, stetige Schritte.",
+        "origin": "Eine antike Fabel von Äsop, die von Wissenschaftlern sogar im echten Leben bei Krähen und Raben beobachtet und bestätigt wurde.",
+        "didYouKnow": "Echte Krähen und Raben verstehen physikalische Zusammenhänge so gut, dass sie im Experiment genau wissen, wie viele Steine sie brauchen, um an Futter oder Wasser heranzukommen!",
+        "discussionQuestions": [
+          "Wann hast du ein Problem gelöst, indem du in kleinen Schritten vorgegangen bist?",
+          "Warum ist es wichtig, nicht sofort aufzugeben, wenn etwas schwierig ist?",
+          "Welche clevere Idee hattest du schon einmal in einer schwierigen Situation?"
+        ]
+      }
+    },
+    {
+      "id": "wind-sun",
+      "title": "Der Nordwind und die Sonne",
+      "moral": "Sanftmut und Güte erreichen oft mehr als rohe Gewalt.",
+      "coverEmoji": "☀️",
+      "coverColors": [
+        "#D35400",
+        "#F39C12"
+      ],
+      "coverImage": "wind-sun",
+      "body": [
+        "Eines Tages stritten sich der Nordwind und die Sonne darüber, wer von ihnen beiden wohl der Stärkere sei. Sie diskutierten hin und her, bis sie einen Wanderer sahen, der unten auf dem Feldweg daherging.",
+        "Der Wanderer trug einen dicken, schweren Mantel, denn der Herbstwind war bereits eisig und kalt.",
+        "„Sieh dir diesen Mann an“, sagte der Nordwind mit einer Stimme wie ein heulender Sturm. „Ich wette mit dir, dass ich ihm seinen Mantel viel schneller von den Schultern reißen kann als du.“",
+        "Die Sonne lächelte warm und mild. „Einverstanden“, sagte sie sanft. „Lass uns sehen, wer von uns beiden gewinnt.“",
+        "Der Nordwind holte tief Luft und fing an zu blasen. Er blies einen so wilden, eiskalten Orkan über die Wiesen, dass die Bäume bedenklich ächzten und ihre Blätter verloren.",
+        "Er zerrte mit ganzer Kraft an dem Mantel des Wanderers und heulte: „Nimm ihn ab! Gib mir den Mantel!“",
+        "Aber je heftiger der Wind blies, desto fester zog der Mann seinen dicken Mantel um sich. Er fror erbarmungslos, schlug die Arme um den Körper und knöpfte den Kragen bis zum Hals zu.",
+        "„Brrr, ist das ein Unwetter!“, rief der Mann fröstelnd und hielt den Mantel mit beiden Händen fest zusammen.",
+        "Nach einer Weile musste der Nordwind erschöpft aufgeben. Er legte sich und flüsterte enttäuscht: „Puh... ich schaffe es nicht. Er hält ihn einfach zu fest.“",
+        "Nun war die Sonne an der Reihe. Sie trat hinter einer dichten Wolke hervor und schickte ihre ersten, sanften Strahlen auf die Erde herab.",
+        "Sie erwärmte die Luft ganz allmählich und strahlte eine wohltuende, angenehme Wärme aus. Die Vögel fingen wieder an zu singen, und die Blumen hoben ihre Köpfe.",
+        "Der Wanderer spürte die sanfte Hitze auf seiner Haut. Er atmete tief durch, entspannte seine Schultern und sagte: „Ah, das tut gut. Endlich hört dieser Sturm auf.“",
+        "Die Sonne strahlte noch ein kleines bisschen wärmer und freundlicher vom blauen Himmel.",
+        "Der Mann öffnete die obersten Knöpfe seines Mantels. Nach ein paar Schritten wurde es ihm noch wärmer, und er zog den Mantel ganz aus, warft ihn sich über den Arm und ging fröhlich weiter.",
+        "Die Sonne blickte auf den Nordwind und lächelte. Sie hatte gewonnen – nicht durch Toben und Schlagen, sondern durch Wärme und Sanftmut.",
+        "Der Wanderer setzte seinen Weg fort und genoss die angenehme Wärme, während der Nordwind sich leise in eine ferne Wolke zurückzog.",
+        "Die Sonne wärmte die Welt weiterhin mit sanften Strahlen und erinnerte alle daran, dass Güte immer siegt.",
+        "Die strahlende Sonne und der Wanderer zeigten der Welt, dass Freundlichkeit immer stärker ist als die raueste Naturgewalt.",
+        "Ein freundliches Lächeln öffnet selbst die verschlossensten Türen und Herzen im Nu."
+      ],
+      "study": {
+        "moralExplained": "Mit Druck, Zorn und Gewalt erreicht man bei anderen oft das Gegenteil. Freundlichkeit, Geduld und Wärme öffnen Herzen viel schneller.",
+        "origin": "Eine wunderschöne Fabel von Äsop, die daran erinnert, dass ein freundliches Wort stärker ist als jede Drohung.",
+        "didYouKnow": "In der Meteorologie steht der Nordwind für Kälte und Stürme, während die Sonne für Energie und Leben steht!",
+        "discussionQuestions": [
+          "Wann hast du gemerkt, dass man mit Freundlichkeit weiterkommt als mit Wut?",
+          "Warum bewirkt Druck oft, dass sich jemand verschließt?",
+          "Wie fühlt es sich an, wenn man von jemandem warm und freundlich behandelt wird?"
+        ]
+      }
+    },
+    {
+      "id": "belling-cat",
+      "title": "Der Rattenrat",
+      "moral": "Einen guten Vorschlag machen ist leicht; ihn auszuführen ist schwer.",
+      "coverEmoji": "🐈",
+      "coverColors": [
+        "#566573",
+        "#808B96"
+      ],
+      "coverImage": "belling-cat",
+      "body": [
+        "Es lebte einmal eine große Gemeinschaft von Mäusen in einem alten, gemütlichen Kornspeicher. Sie hatten dort reichlich zu essen, denn es gab Körner, Käsereste und Getreide in Hülle und Fülle.",
+        "Das einzige Problem bei der Sache war ein großer, grauer Kater namens Rodolfo.",
+        "Rodolfo war ein extrem geschickter Jäger. Er schlich sich auf weichen Pfoten an, machte keinen Mucks und überraschte die Mäuse immer dann, wenn sie es am wenigsten erwarteten.",
+        "Schon viele Mäuse hatten wegen ihm ihr Zuhause verloren. Die Lage im Speicher war mittlerweile so gefährlich geworden, dass sich die Tiere tagsüber kaum noch aus ihren Löchern wagten.",
+        "Um eine Lösung zu finden, berief der weise alte Rattenälteste einen großen Mäuserat ein. Alle Mäuse des Speichers versammelten sich in einem sicheren Winkel hinter den alten Holzfässern.",
+        "„Wir müssen etwas tun“, piepste der Alte mit ernster Miene. „So können wir nicht weiterleben. Habt ihr einen Vorschlag, wie wir uns vor Rodolfo schützen können?“",
+        "Eine junge, eifrige Maus sprang auf und rief: „Ich habe den perfekten Plan! Der Kater schleicht sich immer an, weil wir ihn nicht kommen hören. Wenn wir ihm eine Glocke um den Hals binden, klingelt es jedes Mal, wenn er sich nähert. Dann haben wir genug Zeit, um uns in Sicherheit zu bringen!“",
+        "Die versammelten Mäuse staunten nicht schlecht. Das war ein genialer Einfall! Sie fingen an zu klatschen, tanzten im Kreis und riefen begeistert: „Was für ein wunderbarer Plan! Das ist die Lösung!“",
+        "Alle jubelten und feierten, bis der alte, kluge Rattenälteste sich erhob. Er hob eine Pfote und fragte mit ruhiger Stimme:",
+        "„Der Vorschlag ist wahrlich hervorragend. Aber sagt mir nun: Wer von uns wird dem Kater die Glocke umbinden?“",
+        "Plötzlich schlagartig Stille im Raum. Niemand sagte auch nur ein einziges Wort. Alle Mäuse blickten betreten auf den Boden.",
+        "Die junge Maus, die den Plan vorgeschlagen hatte, räusperte sich und sagte leise: „Ähm... also ich kann das nicht, ich bin dafür viel zu klein.“",
+        "Eine andere Maus schüttelte den Kopf: „Ich habe heute leider keine Zeit.“ Und eine dritte versteckte sich schnell hinter einem Maiskolben.",
+        "Keine einzige Maus war bereit, sich dem gefährlichen Kater zu nähern.",
+        "Und so ging der Rat auseinander, ohne etwas erreicht zu haben – denn einen guten Rat zu geben ist leicht, aber ihn in die Tat umzusetzen erfordert echten Mut.",
+        "Der große Kater Rodolfo strich weiterhin leise durch den Speicher, während die Mäuse lernten, wie wichtig echte Tatkraft und Umsicht sind.",
+        "Große Worte klingen oft wunderbar, aber erst Taten verändern die Welt.",
+        "Die Mäuse blieben in ihren sicheren Verstecken und lernten, dass große Pläne ohne Taten wertlos sind.",
+        "Wer Verantwortung trägt, muss auch den Mut haben, die Dinge eigenhändig anzupacken."
+      ],
+      "study": {
+        "moralExplained": "Es ist leicht, großartige Ideen oder Vorschläge zu machen, solange man selbst nichts dafür tun muss. Schwierige Aufgaben zu erledigen ist jedoch eine ganz andere Sache.",
+        "origin": "Eine berühmte Fabel von Äsop, die bis heute als Redewendungsvergleich dient, wenn jemand vorschlägt, „der Katze die Glocke umzubinden“.",
+        "didYouKnow": "Mäuse kommunizieren oft im Ultraschallbereich, aber gegen einen echten Stubentiger hilft nur schnelles Verstecken!",
+        "discussionQuestions": [
+          "Wann ist es leichter, einen Rat zu geben, als selbst zu handeln?",
+          "Warum brauchen gute Taten oft mehr Mut als große Worte?",
+          "Wie findet man heraus, ob ein Plan wirklich machbar ist?"
+        ]
+      }
+    },
+    {
+      "id": "wolf-crane",
+      "title": "Der Wolf und der Kranich",
+      "moral": "Wer Bösen hilft, darf keinen Dank erwarten.",
+      "coverEmoji": "🦢",
+      "coverColors": [
+        "#2E4053",
+        "#5D6D7E"
+      ],
+      "coverImage": "wolf-crane",
+      "body": [
+        "Es war einmal ein sehr gieriger Wolf, der eines Tages so hastig und schlingend sein Mittagessen verschlang, dass ihm ein spitzer Knochen tief im Hals stecken blieb.",
+        "Der Knochen quälte ihn schrecklich. Er konnte nicht schlucken, nicht atmen und nicht einmal mehr richtig heulen. Er lief mit aufgerissenem Maul am Flussufer entlang und stöhnte vor Schmerzen.",
+        "„Oh weh, oh weh!“, stöhnte der Wolf. „Wer mir diesen Knochen aus dem Hals zieht, bekommt von mir eine reichliche Belohnung!“",
+        "Da kam zufällig ein stolzer Kranich mit einem langen, eleganten Hals und einem spitzen Schnabel am Fluss vorbei spazieren. Er hörte das Jammern des Wolfes und sah, wie schlecht es dem Tier ging.",
+        "Der Kranich hatte Mitleid, obwohl er wusste, dass man einem Wolf eigentlich nicht trauen sollte.",
+        "„Ich kann dir helfen“, sagte der Kranich ruhig. „Mein Hals ist lang genug, und mein Schnabel ist spitz. Ich kann den Knochen für dich herausziehen.“",
+        "Der Wolf nickte eifrig mit dem Kopf und öffnete sein Maul so weit er konnte. „Ja, bitte! Hilf mir schnell, ich halte es nicht mehr aus!“",
+        "Der Kranich steckte vorsichtig seinen langen Hals und den spitzen Schnabel tief in den Rachen des Wolfes. Er suchte geschickt nach dem Knochen, packte ihn fest und zog ihn mit einem geschickten Ruck heraus.",
+        "Der Wolf schnappte nach Luft und merkte sofort, dass der schmerzhafte Knochen verschwunden war. Er war geheilt!",
+        "Erleichtert schloss der Wolf das Maul, atmete tief aus und leckte sich mit der Zunge über die Lefzen.",
+        "Der Kranich, der auf einem Stein am Ufer stand, blickte den Wolf erwartungsvoll an und sagte höflich: „Nun, Herr Wolf... du hattest mir doch eine Belohnung versprochen.“",
+        "Der Wolf grinste boshaft, fletschte seine scharfen Zähne und lachte laut auf.",
+        "„Eine Belohnung?“, spottete der Wolf. „Ist das nicht Belohnung genug, dass du deinen Kopf lebend aus meinem Rachen zurückgezogen hast? Du hast deinen Schnabel in das Maul eines Wolfes gesteckt und wurdest nicht gefressen – sei froh und verschwinde!“",
+        "Der Kranich seufzte, schüttelte die Federn und flog davon. Er hatte auf die harte Tour gelernt: Wer Bösen einen Gefallen tut, darf weder Dank noch Güte erwarten.",
+        "Der Wolf wandte sich grinsend ab, während der Kranich in die Freiheit flog und schwor, niemals wieder seine Zeit an Undankbare zu verschwenden.",
+        "Vorsicht ist der beste Schutz im Umgang mit egoistischen Gefährten.",
+        "Der Wolf heulte einsam in den Wald, während der Kranich am sicheren Flussufer seine Kreise zog.",
+        "Man sollte stets prüfen, wem man seine Hilfe anbietet, um nicht bitter enttäuscht zu werden."
+      ],
+      "study": {
+        "moralExplained": "Man sollte sich gut überlegen, wwem man hilft. Wer von Natur aus böse oder unfair ist, zeigt sich oft undankbar.",
+        "origin": "Eine klassische Fabel von Äsop, die zur Vorsicht bei zweifelhaften Bekanntschaften mahnt.",
+        "didYouKnow": "Kraniche sind für ihre langen Hälse bekannt, mit denen sie im flachen Wasser nach Nahrung picken.",
+        "discussionQuestions": [
+          "Warum ist es manchmal gefährlich, rücksichtslosen Menschen zu helfen?",
+          "Wie fühlt es sich an, wenn man jemandem hilft und nur undankbares Verhalten zurückbekommt?",
+          "Wie kann man gute Taten von riskanten Gefallen unterscheiden?"
+        ]
+      }
+    },
+    {
+      "id": "town-country-mouse",
+      "title": "Die Stadtmaus und die Landmaus",
+      "moral": "Ein einfaches Mahl in Frieden ist besser als ein Festmahl in Angst.",
+      "coverEmoji": "🏙️",
+      "coverColors": [
+        "#212F3D",
+        "#34495E"
+      ],
+      "coverImage": "town-country-mouse",
+      "body": [
+        "Es war einmal eine kleine Feldmaus, die in einer gemütlichen, warmen Erdhöhle mitten auf dem Land lebte. Sie hatte dort alles, was sie brauchte: ein Bett aus weichem Moos, duftenden Klee und leckere Getreidekörner.",
+        "Eines Tages kam ihre Cousine aus der großen Stadt zu Besuch. Die Landmaus freute sich riesig und servierte ein einfaches, aber herzhaftes Mahl aus getrockneten Erbsen, Weizen und einem Stück duftenden Waldapfels.",
+        "Die Stadtmaus rümpfte die Nase, knabberte verächtlich an einem Korn und sagte: „Liebe Cousine, wie kannst du nur diesen kargen Kram essen? Du lebst hier ja wie ein wildes Tier! Komm mit mir in die Stadt, da zeige ich dir das echte Leben.“",
+        "Neugierig packte die Landmaus ihre Sachen und begleitete die Stadtmaus in die glitzernde, laute Großstadt.",
+        "Spät am Abend kamen sie in einem prachtvollen Herrenhaus an. Dort gab es in einem riesigen Speisesaal ein Festmahl, wie es die Landmaus noch nie in ihrem Leben gesehen hatte.",
+        "Auf einem langen Tisch standen Teller mit feinstem Käse, Schinken, Kuchen, Honig und köstlichen Früchten. Die beiden Mäuse kletterten auf den Tisch und machten sich sofort über die Leckereien her.",
+        "„Ist das nicht herrlich?“, rief die Stadtmaus und biss in ein Stück leckeren Kuchen. „Hier gibt es jeden Tag solche Feste!“",
+        "Die Landmaus staunte über den Reichtum und genoss den süßen Geschmack. Doch mitten in ihrem Festmahl ging plötzlich die schwere Flügeltür mit einem lauten Knall auf.",
+        "Herein stürmten zwei riesige Hauskatzen mit leuchtenden Augen und scharfen Krallen!",
+        "„Lauf!“, rief die Stadtmaus panisch. Die beiden Mäuse sprangen vom Tisch und rannten um ihr Leben, bis sie sich in einem winzigen, dunklen Spalt in der Fußleiste verstecken konnten.",
+        "Dort hielten sie den Atem an, während die Katzen draußen miauten und schnüffelten. Die Landmaus zitterte am ganzen Körper vor Angst.",
+        "Nach einer Ewigkeit verschwanden die Katzen wieder. „Puh, das war knapp“, flüsterte die Stadtmaus. „Komm, wir gehen zurück auf den Tisch, es gibt noch so viel zu naschen.“",
+        "Aber die Landmaus schüttelte traurig den Kopf. Sie stand auf, klopfte sich den Staub aus dem Fell und sagte mit fester Stimme:",
+        "„Nein, liebe Cousine. Ich danke dir für das reiche Essen, aber ich fahre wieder heim auf mein ruhiges Land.“",
+        "„Warum denn das?“, wunderte sich die Stadtmaus. „Dort gibt es doch nur Körner!“",
+        "„Möglich“, antwortete die Landmaus lächelnd. „Aber dort kann ich in aller Ruhe und ohne Angst schlafen. Ein einfaches Mahl in Frieden ist tausendmal besser als die tollsten Leckerbissen voller Furcht.“",
+        "Die Landmaus kehrte in ihre friedliche Höhle zurück und schlief dort jede Nacht ruhig und geborgen.",
+        "Ein einfacher, sicherer Frieden ist mehr wert als jeder glänzende Luxus voller Angst.",
+        "Die kleine Landmaus schlief selig in ihrem Moosbett ein, froh über ihr einfaches und sicheres Leben.",
+        "In der eigenen Heimat schläft man am ruhigsten, fern von allem trügerischen Prunk der großen Welt."
+      ],
+      "study": {
+        "moralExplained": "Reichtum und Luxus sind wertlos, wenn man ständig in Angst und Unruhe leben muss. Ein einfaches, friedliches Leben ist durch nichts zu ersetzen.",
+        "origin": "Eine wunderschöne Fabel von Äsop, die den Wert von Ruhe und innerem Frieden hervorhebt.",
+        "didYouKnow": "Mäuse haben sehr empfindliche Ohren und erschrecken schnell vor lauten Geräuschen und Raubtieren!",
+        "discussionQuestions": [
+          "Wann ist dir Ruhe und Gemütlichkeit lieber als Aufregung?",
+          "Warum ist Angst ein so unangenehmes Gefühl?",
+          "Was bedeutet es für dich, dich sicher und geborgen zu fühlen?"
+        ]
+      }
+    }
+  ]
+}

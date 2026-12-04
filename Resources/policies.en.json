@@ -1,0 +1,146 @@
+{
+ "privacy-policy": {
+  "title": "Privacy Policy",
+  "updated": "24 November 2026",
+  "intro_note": "Informative translation — the English version is authoritative.",
+  "sections": [
+   {
+    "title": "Who we are",
+    "body": "Scroll the Fables is an iOS app for reading and listening to Aesop’s fables. It is operated by Sezgin Baktiaya (The Curtain)."
+   },
+   {
+    "title": "What we collect",
+    "body": "We collect nothing through the app. You can read and listen offline without signing up. If you email us, we receive your email address and whatever you choose to include in your message."
+   },
+   {
+    "title": "What we do not collect",
+    "body": "We do not collect personal details such as names, ages or locations through the app. This includes data about children.\nWe do not track what you read or listen to, and we do not collect usage analytics.\nThe app does not contain ads or third-party trackers."
+   },
+   {
+    "title": "How we use your data",
+    "body": "If you email us, we use the information in your message to reply.\n\nRead-aloud plays ElevenLabs recordings included with the app. If a recording is missing or cannot play, the app uses your device’s built-in voice. The app does not send story text or audio to ElevenLabs or any other service during playback.\n\nApple processes and restores subscriptions and lifetime purchases through the App Store. We do not receive your payment details. Apple’s Privacy Policy covers Apple’s handling of purchase data.\n\nIf you email us, we process your email address and the content of your message because it is in our legitimate interests to read and answer support requests. You can ask us to stop at any time and we will not contact you further.\n\nWhen the app checks for new fables, it requests the public catalogue for the selected language from Apple’s iCloud service (CloudKit). This does not require a Scroll the Fables account. The app does not send reading history, children’s profiles or purchase information in this request. Apple operates iCloud and handles the connection under its own privacy policy. Bundled fables remain available offline."
+   },
+   {
+    "title": "Data storage & security",
+    "body": "Stories and bundled recordings are stored in the app. The app stores the last fable you opened, your narrator and language preferences and your playback position for bundled recordings on your device without sending these details to us. We do not store personal data from app use on our servers.\n\nThe app also saves completed fable IDs for reading badges, bedtime reminder settings and downloaded fable catalogues on your device. These are not sent to us."
+   },
+   {
+    "title": "Data retention",
+    "body": "We do not keep records of your app use, so there is no in-app personal data for us to retain or delete. If you email us, we keep your message for up to 12 months after our correspondence ends so we can handle follow-up questions, and then delete it."
+   },
+   {
+    "title": "Your rights",
+    "body": "You can ask to access, correct or delete personal data we hold about you, where those rights apply. You can also raise a concern with the UK Information Commissioner’s Office (ICO)."
+   },
+   {
+    "title": "Contact",
+    "body": "For privacy questions or requests, email legal@thecurtain.online. We will respond to privacy rights requests within one month."
+   }
+  ]
+ },
+ "terms-of-use": {
+  "title": "Terms of Use",
+  "updated": "24 November 2026",
+  "intro_note": "Informative translation — the English version is authoritative.",
+  "sections": [
+   {
+    "title": "The app",
+    "body": "Scroll the Fables is an iOS app for reading and listening to Aesop’s fables. Sezgin Baktiaya (The Curtain) operates it. The App Store age rating is 4+. Children should use the app with a parent or guardian supervising."
+   },
+   {
+    "title": "Free access and paid options",
+    "body": "You can access three fables for free. Each paid option gives you access to the full collection of fables.\n\nMonthly subscription: $2.99 per month.\nYearly subscription: $19.99 per year.\nLifetime access: $29.99 as a one-time purchase. It does not renew."
+   },
+   {
+    "title": "Billing, cancellation and restoration",
+    "body": "Check the price Apple shows before you confirm a purchase. Apple charges your Apple Account when you confirm. Subscriptions renew automatically unless you cancel at least 24 hours before the current period ends. Apple charges for renewal within the 24 hours before the period ends.\n\nTo manage or cancel a subscription, open Settings, tap your Apple Account, then tap Subscriptions. Deleting the app does not cancel a subscription. Purchases can be restored through Apple using the Apple Account used for the original purchase."
+   },
+   {
+    "title": "Apple’s standard licence",
+    "body": "Apple’s standard End User Licence Agreement (EULA) applies to the app. The purchase screen links to these terms and the Privacy Policy. Both links open in Safari."
+   },
+   {
+    "title": "Stories and content",
+    "body": "The fables are adapted from public-domain sources, including The Aesop for Children (Rand McNally, 1919).\n\nWhen the app checks for new fables, it requests the public catalogue for the selected language from Apple’s iCloud service (CloudKit). This does not require a Scroll the Fables account. The app does not send reading history, children’s profiles or purchase information in this request. Apple operates iCloud and handles the connection under its own privacy policy. Bundled fables remain available offline."
+   },
+   {
+    "title": "Using the app",
+    "body": "You may use the app for personal or household reading and listening. Do not repackage, resell or redistribute the app or its original study guides and design as your own. This does not restrict your use of the underlying public-domain sources."
+   },
+   {
+    "title": "Your consumer rights",
+    "body": "Nothing in these terms limits your legal rights as a consumer."
+   },
+   {
+    "title": "Contact",
+    "body": "For questions about these terms, email legal@thecurtain.online."
+   }
+  ]
+ },
+ "gdpr-compliance": {
+  "title": "GDPR Compliance",
+  "updated": "24 November 2026",
+  "intro_note": "Informative translation — the English version is authoritative.",
+  "sections": [
+   {
+    "title": "UK GDPR compliance",
+    "body": "The UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018 set out how personal data must be handled where those laws apply. Scroll the Fables does not collect personal data through the app."
+   },
+   {
+    "title": "Lawful basis for processing",
+    "body": "Reading and listening: not applicable. These features work offline and do not involve collecting personal data.\nAccounts and tracking: not applicable. The app has neither.\nPayments and purchase restoration: Apple handles them through the App Store. Apple’s Privacy Policy explains how Apple handles personal data.\n\nIf you email us, we receive your email address and the information you choose to send. We use it to respond to your message. This is separate from using the app.\n\nSupport emails: when you email us, we process your email address and the content of your message under legitimate interests (UK GDPR Article 6(1)(f)) — reading and answering support requests. This is what you would expect when you contact us, and it does not affect any rights or freedoms you have. You can object to this processing at any time by emailing us.\n\nWe keep support emails for up to 12 months after our correspondence ends, then delete them.\n\nWhen the app checks for new fables, it requests the public catalogue for the selected language from Apple’s iCloud service (CloudKit). This does not require a Scroll the Fables account. The app does not send reading history, children’s profiles or purchase information in this request. Apple operates iCloud and handles the connection under its own privacy policy. Bundled fables remain available offline."
+   },
+   {
+    "title": "Your GDPR rights",
+    "body": "Where these rights apply, you can ask us to:\n\nGive you a copy of the personal data we hold about you.\nCorrect inaccurate data or complete missing information.\nDelete your personal data.\nRestrict how we use your data.\nGive you your data in a format you can reuse or transfer.\nStop processing your data if you object and the right applies.\n\nIf processing relies on consent, you can withdraw it. You can also complain to the UK Information Commissioner’s Office (ICO)."
+   },
+   {
+    "title": "How to exercise your rights",
+    "body": "Email legal@thecurtain.online with your request. There is no app account or registered email to provide. We will respond within one month."
+   },
+   {
+    "title": "Account deletion",
+    "body": "There is no Scroll the Fables account to delete. You can remove the app from your device at any time. Deleting the app does not cancel an Apple subscription. To manage or cancel it, open Settings, tap your Apple Account, then tap Subscriptions."
+   },
+   {
+    "title": "Data controller",
+    "body": "Sezgin Baktiaya (The Curtain)\n\nlegal@thecurtain.online"
+   }
+  ]
+ },
+ "family-children-policy": {
+  "title": "Family & Children Policy",
+  "updated": "24 November 2026",
+  "intro_note": "Informative translation — the English version is authoritative.",
+  "sections": [
+   {
+    "title": "Age rating and parental supervision",
+    "body": "Scroll the Fables is an iOS app for reading and listening to Aesop’s fables. Its App Store age rating is 4+. Children should use it under the supervision of a parent or guardian."
+   },
+   {
+    "title": "Child safety commitments",
+    "body": "The app is ad-free for everyone and does not track children’s activity.\nChildren cannot chat, post content or interact with other users in the app.\nReading and listening work offline."
+   },
+   {
+    "title": "Parents and purchases",
+    "body": "Three fables are free. A parent or guardian should decide whether to buy access to the rest. Apple handles purchases, subscription management and purchase restoration."
+   },
+   {
+    "title": "Content safety",
+    "body": "The app adapts Aesop’s fables from public-domain sources for young readers. We recommend reading or listening together so you can choose the stories that suit your child."
+   },
+   {
+    "title": "Screen time",
+    "body": "Choose a story together and use the end of the story as a natural place to stop. Set a reading or listening routine that suits your child."
+   },
+   {
+    "title": "Children’s privacy",
+    "body": "We do not collect personal data from children or adults through the app. Children can read and listen without an account. See our Privacy Policy for details.\n\nWhen the app checks for new fables, it requests the public catalogue for the selected language from Apple’s iCloud service (CloudKit). This does not require a Scroll the Fables account. The app does not send reading history, children’s profiles or purchase information in this request. Apple operates iCloud and handles the connection under its own privacy policy. Bundled fables remain available offline."
+   },
+   {
+    "title": "Contact",
+    "body": "For questions about family safety or children’s privacy, email legal@thecurtain.online."
+   }
+  ]
+ }
+}

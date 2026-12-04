@@ -1,0 +1,15 @@
+build/
+*.p12
+*.key
+*.p8
+art/*.jpg
+.env*
+*.pem
+*.cer
+__pycache__/
+*.bak.*
+*.audit-lock
+
+.build/
+
+DerivedData/

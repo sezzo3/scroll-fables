@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "source": "Adapted from public-domain translations of Aesop's Fables, incl. 'The Aesop for Children' (Rand McNally, 1919), illustrations by Milo Winter (public domain, USA).",
+    "note": "Spanish translation (neutral Latin-friendly informal bedtime prose)."
+  },
+  "fables": [
+    {
+      "id": "fox-grapes",
+      "title": "La zorra y las uvas",
+      "moral": "Es fácil despreciar lo que no se puede alcanzar.",
+      "body": [
+        "Una hermosa tarde dorada, una joven zorra con el estómago vacío y mucha confianza en sí misma caminaba tiritando por el sendero al borde de un viñedo.",
+        "Llevaba caminando desde la mañana, y su barriga rugía tan fuerte que los conejos más adelante la escucharon llegar.",
+        "Las vides se extendían en ordenadas filas verdes, y colgando de la estructura de madera en lo alto —grandes, moradas y brillantes bajo el sol— estaba el racimo de uvas más grande que jamás había visto en toda su vida.",
+        "La zorra se detuvo. Olfateó. Su boca comenzó a salivar tanto que tuvo que tragar saliva dos veces. «Vaya, vaya», se dijo a sí misma.",
+        "«El almuerzo se ha acomodado amablemente sobre mi cabeza. Qué considerado por parte del mundo». Se lamió los labios y comenzó a planear, porque una zorra astuta siempre planea primero.",
+        "O eso se decía a sí misma. También tenía preparado un discurso completo, por si alguien le preguntaba cómo había encontrado un banquete así.",
+        "Dio un paso atrás, tomó impulso y saltó con toda la fuerza de sus patas traseras.",
+        "¡Whooooosh! Voló alto en el aire fresco, con las patas extendidas hacia adelante para atrapar los jugosos racimos.",
+        "Pero sus patas solo atraparon una ráfaga de viento. ¡Pluff! Aterrizó suavemente en la hierba blanda, con un trébol detrás de la oreja.",
+        "«Mh», murmuró, sacudiéndose el polvo con una pata. «Un pequeño cálculo erróneo en la fuerza del viento, nada más».",
+        "Se dio la vuelta, tomó más carrerilla, saltó aún más alto y estiró las patas con la mayor gracia posible.",
+        "¡Splash! Esta vez falló los racimos por un palmo entero, aterrizando de tripa en un manchón de margaritas.",
+        "Se puso de pie, se alisó el pelaje rojo y fingió que no pasaba nada, mirando a su alrededor por si alguien la había visto.",
+        "No había nadie, solo un viejo gorrión somnoliento en una rama que la miraba con un solo ojo.",
+        "La zorra hizo un tercer intento, luego un cuarto, luego un quinto. Corrió, saltó y planeó hasta que sus patas pesaban como piedras y el aliento le salía del hocico en nubecitas blancas.",
+        "Los racimos seguían meciéndose allí arriba, fuera de su alcance, dulces y perfectos, como si se rieran en silencio.",
+        "Al final, la zorra se detuvo bajo el emparrado. Se sentó sobre sus patas traseras, se alisó la cola y miró las uvas con un aire repentinamente muy frío y distante.",
+        "Alzó el hocico al cielo, entornó los ojos y soltó un bufido.",
+        "«Qué tonta soy», dijo en voz alta para que el gorrión pudiera escuchar bien. «¿Por qué me he esforzado tanto? Viéndolas mejor, esas uvas todavía están verdes».",
+        "El gorrión inclinó la cabeza hacia un lado, intrigado.",
+        "«Sí, verdes y llenas de acidez», continuó la zorra, alejándose con la cola en alto y muy orgullosa. «No las tocaría ni aunque me las regalaran en una bandeja de plata. ¿A quién le gusta la uva agria, después de todo? Qué sabor tan amargo».",
+        "Mientras se alejaba por el sendero, su barriga seguía tarareando una melodía muy clara.",
+        "Pero la zorra caminaba con la cabeza bien alta, diciéndose a sí misma que acababa de evitar una pésima comida.",
+        "En el bosque, las zorras sabias saben que saltar requiere esfuerzo, pero admitir una derrota requiere aún más valor.",
+        "Y los racimos se quedaron allí arriba, brillando bajo el sol de la tarde, esperando a alguien que supiera reírse de sus propios saltos en vano."
+      ],
+      "coverEmoji": "🦊",
+      "coverColors": [
+        "#3E2A5C",
+        "#7A4A8F"
+      ],
+      "study": {
+        "moralExplained": "Cuando no logramos conseguir algo que deseamos mucho, a veces fingimos que no nos importa en absoluto o decimos que no era para tanto. Es una forma fácil de proteger nuestro orgullo, pero la verdad es que nos encantaría tenerlo.",
+        "origin": "Una de las fábulas más célebres de Esopo, transmitida desde la antigua Grecia. Dio origen a la expresión «uvas verdes» (o sour grapes) para referirse a quien devalúa lo que no puede alcanzar.",
+        "didYouKnow": "Los zorros son excelentes saltadores y pueden impulsarse más de metro y medio hacia arriba, especialmente cuando cazan pequeños roedores en la hierba alta.",
+        "discussionQuestions": [
+          "¿Alguna vez te ha pasado que dices que no te gusta algo solo porque no podías tenerlo?",
+          "¿Por qué es tan difícil admitir cuando no nos sale algo al primer intento?",
+          "¿Cómo podemos hacer las paces con nosotros mismos cuando fallamos en un juego o en una tarea?"
+        ]
+      },
+      "coverImage": "fox-grapes"
+    },
+    {
+      "id": "boy-wolf",
+      "title": "El pastorcito y el lobo",
+      "moral": "Nadie cree a un mentiroso, ni siquiera cuando dice la verdad.",
+      "body": [
+        "Había una vez, en una colina verde que olía a tomillo silvestre, un joven pastor llamado Tito.",
+        "Tito tenía la tarea de cuidar el rebaño del pueblo: cien ovejas suaves como nubes que pacían la hierba tierna desde el alba hasta el atardecer.",
+        "El trabajo no era difícil, pero con el paso de las horas se volvía increíblemente aburrido.",
+        "Las ovejas solo hacían dos cosas: balar y comer hierba. Comer y balar. Durante horas y horas.",
+        "Una tarde, mientras estaba sentado en una roca plana tallando un trocito de madera con una navaja, a Tito se le ocurrió una idea que le pareció divertidísima.",
+        "Sabía que los campesinos estaban trabajando en los campos a los pies de la colina, listos para correr en su ayuda si hubiera peligro.",
+        "Tomó aire profundamente y gritó con todas sus fuerzas hacia el valle: «¡Al lobo! ¡Al lobo! ¡El lobo está atacando a las ovejas!»",
+        "A los pies de la colina, los campesinos soltaron azadas y palas. Agarraron bastones robustos y horcas y corrieron sendero arriba como búfalos furiosos.",
+        "Al llegar a la cima sin aliento, encontraron a Tito tumbado en la hierba riendo tan fuerte que se sostenía la panza.",
+        "«¡Tendríais que ver vuestras caras!» gritaba Tito entre risas. «¡No hay ningún lobo! ¡Os he tomado el pelo!»",
+        "Los campesinos se intercambiaron miradas sombrías. Se secaron el sudor de la frente con las mangas y regresaron a sus campos refunfuñando.",
+        "Unos días después, a Tito el aburrimiento volvió a picarle los dedos. Trepó a la roca más alta y volvió a gritar: «¡Al lobo! ¡Al lobo! ¡El lobo se está llevando un cordero!»",
+        "Una vez más, los campesinos soltaron el trabajo y corrieron colina arriba, sofocados y preocupados.",
+        "Y una vez más, encontraron a Tito risueño apoyado en un tronco, divertido con su propia broma.",
+        "«No vuelvas a hacer eso, Tito», le amonestó un viejo campesino de barba gris, sacudiendo la cabeza con severidad. «El lobo no es una broma y la confianza se gana gota a gota pero se pierde en un segundo».",
+        "Tito se encogió de hombros y se rio. No había escuchado ni una sola palabra.",
+        "Pero la semana siguiente, mientras el sol se ocultaba y las sombras se hacían largas y azules, ocurrió algo real.",
+        "De la maleza oscura del bosque emergió una forma gris, grande y silenciosa. Tenía ojos amarillos como ascuas y uñas afiladas.",
+        "Era un lobo de verdad, hambriento y salido en busca de su cena.",
+        "El lobo se abalanzó sobre el rebaño. Las ovejas huyeron en todas direcciones balando aterrorizadas.",
+        "Tito, petrificado de miedo, saltó de la roca y gritó con toda la voz que tenía en los pulmones: «¡Al lobo! ¡Al lobo! Por favor, ayúdenme. ¡Es el de verdad!»",
+        "Desde el valle allá abajo, los campesinos escucharon sus gritos. Se miraron los unos a los otros, sacudieron la cabeza y volvieron a sus ocupaciones.",
+        "«En esa trampa ha vuelto a caer ese bribón», dijo uno de ellos. «Esta vez no vamos a caer».",
+        "Nadie se movió. Nadie subió a la colina. Y cuando la noche cayó densa y oscura, el rebaño estaba disperso y Tito lloró solo en la oscuridad, comprendiendo demasiado tarde que la mayor mentira es la que nos aísla cuando más necesitamos a los demás."
+      ],
+      "coverEmoji": "🐺",
+      "coverColors": [
+        "#1E3A4C",
+        "#3E7A8C"
+      ],
+      "study": {
+        "moralExplained": "Cuando decimos mentiras por juego o por llamar la atención, la gente deja de creernos. Aunque luego digamos la verdad, nadie nos escuchará porque pensarán que es otra broma.",
+        "origin": "Una de las fábulas más antiguas y universales de Esopo, conocida en casi todos los idiomas del mundo para enseñar el valor de la sinceridad.",
+        "didYouKnow": "En la antigüedad, los lobos vivían cerca de los pueblos de toda Europa y representaban un peligro real para los rebaños, haciendo que el trabajo de los pastores fuera muy arriesgado.",
+        "discussionQuestions": [
+          "¿Por qué a veces decimos mentiras? ¿Nos hacen sentir más seguros o más solos?",
+          "¿Cuánto tiempo se tarda en reconstruir la confianza después de perderla?",
+          "¿Alguna vez te ha pasado que no te creyeran cuando decías la verdad?"
+        ]
+      },
+      "coverImage": "boy-wolf"
+    },
+    {
+      "id": "tortoise-hare",
+      "title": "La liebre y la tortuga",
+      "moral": "Con constancia y paciencia se llega lejos.",
+      "body": [
+        "Había una vez una liebre que tenía las patas largas como resortes y una velocidad digna del viento.",
+        "Cuando corría por el prado, las briznas de hierba se inclinaban a su paso y las margaritas perdían los pétalos por el desplazamiento de aire.",
+        "La liebre lo sabía muy bien, y pasaba sus días presumiendo de ello con cualquiera que quisiera escucharla, y también con quien no.",
+        "«Nadie en este bosque puede ganarme», decía dando saltitos en círculo. «¡Soy el viento que sopla, soy el rayo que brilla!»",
+        "Un día, cansada de escuchar siempre las mismas presunciones, una tortuga que estaba masticando una hoja de lechuga levantó lentamente la cabeza.",
+        "La tortuga tenía patas cortas, un pesado caparazón abovedado en el dorso y un paso cadencioso que medía el tiempo con infinita paciencia.",
+        "«Te reto a una carrera», dijo la tortuga con voz tranquila y serena.",
+        "La liebre se detuvo en seco, abrió los ojos de par en par y luego estalló en una carcajada tan fuerte que casi cae hacia atrás.",
+        "«¿Tú? ¿Retarme a mí? ¡Este es el chiste del siglo!», gritaba la liebre sosteniéndose la panza. «¡Caminas tan despacio que podrías dormirte entre paso y paso!»",
+        "«¿Aceptas o no?», preguntó la tortuga, sin inmutarse ni un milímetro.",
+        "«¡Acepto, acepto!», reía la liebre. «Va a ser el paseo más divertido de mi vida».",
+        "La vieja zorra del bosque fue elegida como jueza. Dibujó una línea de salida en el sendero de tierra y marcó la meta al pie del gran roble centenario, a un kilómetro entero de distancia.",
+        "«Listos... preparados... ¡Ya!», gritó la zorra agitando la cola.",
+        "La liebre salió como un cohete, desapareciendo en una nube de polvo en menos de tres segundos. Ya estaba lejísimos.",
+        "La tortuga, en cambio, puso adelante su primera pata. Luego la segunda. Luego arrastró el caparazón con un suspiro constante y regular.",
+        "Tras unos pocos cientos de metros, la liebre se dio la vuelta y vio que la tortuga ni siquiera se veía en el horizonte.",
+        "«Pobrecita», bostezó la liebre. «Da muchísima pena. Hay tanto sol y la hierba aquí es tan fresca... Echaré una cabezadita rápida y luego la esperaré en la meta».",
+        "Se tumbó a la sombra de un arbusto perfumado de menta, cerró los ojos y se durmió profundamente.",
+        "El tiempo pasaba. El sol giraba en el cielo. Y la tortuga seguía caminando.",
+        "Un paso tras otro. Sin detenerse jamás. Un ritmo constante, como el latido de un corazón o el fluir de un arroyo.",
+        "Pasó junto a la liebre que roncaba dulcemente bajo el arbusto, sin siquiera volverse a mirarla.",
+        "Cuando la liebre por fin se despertó, bostezando y estirando sus largas patas, el sol ya estaba bajo en el horizonte.",
+        "Abrió los ojos con desmesura, miró hacia la meta y vio una mancha verde y marrón que cruzaba la línea de llegada entre los aplausos de todos los animales del bosque.",
+        "La tortuga había ganado. Y la liebre aprendió que la constancia vale más que el talento cuando uno se olvida de llegar hasta el final."
+      ],
+      "coverEmoji": "🐢",
+      "coverColors": [
+        "#234C2A",
+        "#5C8F4A"
+      ],
+      "study": {
+        "moralExplained": "No hace falta ser el más rápido ni el más fuerte para ganar. El esfuerzo constante, el trabajo diario y no rendirse nunca nos llevan siempre lejos.",
+        "origin": "Una de las fábulas más famosas del mundo, citada en innumerables libros infantiles y pruebas deportivas para recordar que la constancia vence al talento descuidado.",
+        "didYouKnow": "Las tortugas terrestres pueden parecer muy lentas, pero en realidad caminan sin descanso durante horas en busca de comida, cubriendo mucha más distancia de lo que se piensa.",
+        "discussionQuestions": [
+          "¿Alguna vez has querido dejar un trabajo difícil porque parecía demasiado largo?",
+          "¿En qué momentos del día o de la escuela ser constante es más importante que hacer las cosas deprisa?",
+          "¿Has visto alguna vez a alguien que trabaja con calma superar a quien corre demasiado?"
+        ]
+      },
+      "coverImage": "tortoise-hare"
+    },
+    {
+      "id": "ant-grasshopper",
+      "title": "La hormiga y la cigarra",
+      "moral": "Prepara hoy lo que necesitarás mañana.",
+      "body": [
+        "Mientras el verano bañaba los campos de luz dorada y el trigo semecía feliz al viento, una cigarra pasaba los días cantando a todo pulmón.",
+        "En una rama alta de un olivo, cantaba alegres canciones para el sol, para las nubes y para la belleza de la vida.",
+        "No tenía preocupaciones, ni deudas, ni un techo que reparar. ¿Para qué preocuparse por el mañana cuando hoy hay tanto sol?",
+        "Mientras tanto, justo debajo de ese árbol, una pequeña hormiga trabajaba como una peonza.",
+        "Caminaba en fila india con sus hermanas, transportando granos de trigo diez veces más pesados que ellas por un empinado sendero de tierra.",
+        "La hormiga estaba sudada, cansada y tenía las patas cubiertas de polvo, pero no se detenía ni un instante.",
+        "Una mañana, la cigarra la llamó desde lo alto de la rama con su voz argentina.",
+        "«¡Eh, amiga hormiga! ¿Por qué te cansas tanto? ¡Detente un momento a disfrutar de la vida! ¡El verano está hecho para cantar y bailar, no para acarrear piedras y semillas!»",
+        "La hormiga se detuvo un instante, dejó con cuidado su grano de trigo y alzó la mirada hacia la cigarra holgazana.",
+        "«Estoy reuniendo provisiones para el invierno», respondió la hormiga con voz amable pero firme. «Cuando haga frío y la nieve cubra los campos, no habrá comida por ninguna parte. Te aconsejo que hagas lo mismo».",
+        "La cigarra estalló en una carcajada agitando sus alas transparentes.",
+        "«¡El invierno está tan lejos!», canturreó. «Hay un sol espléndido ahora. Ya pensaremos en el frío cuando llegue». Y volvió a cantar su canción favorita.",
+        "Las semanas pasaron veloces como relámpagos. El verano dio paso al otoño con sus hojas rojas y vientos fríos.",
+        "Y entonces, una noche, el cielo se tiñó de gris oscuro y los primeros copos de nieve comenzaron a caer silenciosos sobre los campos.",
+        "El mundo verde y luminoso se transformó en un desierto blanco, helado y silencioso.",
+        "La cigarra, entumecida y hambrienta, buscaba refugio bajo las cortezas de los árboles, pero el viento helado soplaba con furia.",
+        "No había ni un solo tallo de hierba que comer, ni una semilla, ni una migaja.",
+        "Recordando a la hormiga, la cigarra voló trabajosamente hacia el hormiguero subterráneo y llamó débilmente a la puerta.",
+        "«¿Quién es?», preguntó la hormiga abriendo una rendija protegida del calor.",
+        "«Soy yo, la cigarra», respondió una voz temblorosa de frío. «Tengo mucha hambre y no tengo nada que comer. ¿Podrías prestarme un poco de trigo? Te lo devolveré con intereses en primavera».",
+        "La hormiga miró a la cigarra entumecida, luego se giró para mirar los pasillos llenos de provisiones que ella y sus compañeras habían acumulado con esfuerzo durante los calurosos días de verano.",
+        "«Tú cantabas mientras nosotras trabajábamos duro bajo el sol», dijo la hormiga con dulzura pero con firmeza.",
+        "«Ahora que es invierno, ¿qué vas a hacer?»",
+        "La cigarra bajó la cabeza, comprendiendo que cada estación exige su esfuerzo antes de poder disfrutar de sus frutos."
+      ],
+      "coverEmoji": "🐜",
+      "coverColors": [
+        "#4C3A1E",
+        "#8C7A4A"
+      ],
+      "study": {
+        "moralExplained": "Es hermoso disfrutar del tiempo libre y divertirse, pero también hay que pensar en las responsabilidades y prepararse con antelación para los momentos difíciles.",
+        "origin": "Una de las fábulas más antiguas de Esopo, difundida por toda Europa y reinterpretada por grandes escritores como Jean de La Fontaine.",
+        "didYouKnow": "Las hormigas son de los insectos más laboriosos de la Tierra: trabajan día y noche para la colonia y algunas especies incluso cultivan hongos en sus nidos subterráneos.",
+        "discussionQuestions": [
+          "¿Cuáles son las cosas importantes que hay que hacer antes de poder dedicarse por completo al juego?",
+          "¿Alguna vez te has encontrado en apuros por haber pospuesto una tarea importante?",
+          "¿Cómo podemos encontrar el equilibrio adecuado entre la diversión de hoy y los preparativos para mañana?"
+        ]
+      },
+      "coverImage": "ant-grasshopper"
+    },
+    {
+      "id": "lion-mouse",
+      "title": "El león y el ratón",
+      "moral": "Un acto de bondad nunca se desperdicia, por pequeño que sea.",
+      "body": [
+        "Bajo el sol abrasador de la sabana, un enorme león se había tumbado a la sombra de una acacia centenaria para echarse la siesta.",
+        "Su melena dorada rodeaba su cabeza como una corona real y su profundo respirar hacía mover la hierba a su alrededor.",
+        "Mientras dormía plácidamente soñando con gacelas y llanuras infinitas, un ratoncito curioso y despistado corría entre los arbustos.",
+        "El ratoncito correteaba de aquí para allá, hasta que por error fue a parar directo sobre la rugosa pata del león.",
+        "Sin darse cuenta, tomó la melena del león por una escalera de cuerda y comenzó a treparla para ver el paisaje desde arriba.",
+        "Con un rugido que hizo temblar las hojas de los árboles en un kilómetro a la redonda, el león abrió de golpe sus ojos dorados.",
+        "Con una pata enorme y pesada como una roca, atrapó al ratoncito contra el suelo.",
+        "El pobre ratoncito temblaba como una hoja al viento, incapaz de mover ni un solo bigote.",
+        "«¡Cómo te atreves a pisarme la melena y saltarme encima?», tronó el león con voz profunda y amenazante. «¡Te aplastaré como a un insecto!»",
+        "«¡Oh, majestad, por favor!», suplicó el ratoncito con un hilo de voz, juntando sus patitas delanteras. «¡No lo hagas! Por favor, perdóname la vida».",
+        "«¿Y por qué debería hacerlo?», preguntó el león, intrigado por aquel valiente tan pequeño.",
+        "«Porque algún día, tal vez, yo también pueda salvarte la vida», respondió el ratoncito con toda la convicción del mundo.",
+        "El león estalló en una carcajada estruendosa que sacudió toda su melena. La idea de que un diminuto ratón pudiera salvar al rey de la selva le parecía el chiste más gracioso del mundo.",
+        "«¿Tú? ¿Salvarme a mí?», sonrió el león mostrando enormes colmillos blancos. «Está bien, eres tan pequeño que ni siquiera harías un bocado. Te dejo marchar». Y levantó la pata.",
+        "El ratoncito se escurrió en un santiamén, murmurando mil agradecimientos antes de desaparecer en la hierba alta.",
+        "Unas semanas después, mientras el león cazaba en la espesura, pisó una cuerda tensa escondida entre las hojas.",
+        "¡Snap! Una pesada red de cuerda robusta se disparó al instante, levantando al león del suelo y colgándolo cabeza abajo de una rama gruesa.",
+        "El león rugió con toda su rabia, tirando de la cuerda e intentando morder las mallas, pero la red era demasiado fuerte y resistía a cada esfuerzo.",
+        "Sus rugidos de ira y desesperación resonaron por toda la sabana.",
+        "Por casualidad, el pequeño ratón pasaba justo por allí y reconoció la voz del majestuoso felino.",
+        "Corrió hacia el gran árbol y vio al león prisionero en la red.",
+        "«¡No te preocupes, yo te ayudo!», chilló el ratoncito trepando por el tronco.",
+        "Se puso manos a la obra con sus dientecitos afilados como navajas, mordisqueando la cuerda principal con una rapidez impresionante.",
+        "Gnaw, gnaw, gnaw... Un nudo tras otro, la gruesa cuerda se rompió.",
+        "De repente, la red cedió por completo y el león cayó pesadamente sobre la hierba blanda.",
+        "Se puso en pie, sacudió su melena y miró al ratoncito con ojos llenos de profunda gratitud.",
+        "«Tenías razón, pequeño amigo», murmuró el león inclinando la cabeza. «Incluso el más pequeño de todos puede hacer grandes cosas cuando hace falta»."
+      ],
+      "coverEmoji": "🦁",
+      "coverColors": [
+        "#5C2A1E",
+        "#8C6A4A"
+      ],
+      "study": {
+        "moralExplained": "Nunca hay que subestimar a nadie por su tamaño o su fuerza. Cualquiera puede demostrar ser valioso y de gran ayuda en el momento de necesidad.",
+        "origin": "Una clásica fábula de Esopo transmitida durante siglos en cientos de versiones ilustradas para niños en todo el mundo.",
+        "didYouKnow": "Los ratones tienen dientes incisivos que crecen durante toda su vida y que deben desgastar mordiendo materiales duros, lo que los convierte en extraordinarios cortadores de cuerdas.",
+        "discussionQuestions": [
+          "¿Alguna vez te ha ayudado alguien más pequeño o más joven que tú?",
+          "¿De qué manera podemos demostrar respeto hacia todos, sin importar cuán grandes o fuertes sean?",
+          "¿Por qué la amabilidad es una fuerza más grande que la violencia?"
+        ]
+      },
+      "coverImage": "lion-mouse"
+    },
+    {
+      "id": "crow-pitcher",
+      "title": "El cuervo y la jarra",
+      "moral": "El ingenio vence donde la fuerza no basta.",
+      "body": [
+        "Durante un verano cálido y seco, cuando el sol abrasaba los campos y los arroyos se reducían a tristes rastros de barro seco, un cuervo sediento buscaba desesperadamente un trago de agua.",
+        "Volando alto en el cielo azul, escrutaba la tierra en busca de un charco, una fuente o un cubo olvidado.",
+        "Su garganta estaba reseca, sus plumas parecían polvo y cada respiración le quemaba como fuego.",
+        "Finalmente, planeando en el patio de una vieja granja abandonada, el cuervo vislumbró un objeto cilíndrico cerca de un murete.",
+        "Era una jarra de arcilla alta y estrecha, con un asa elegante pero un cuello muy fino.",
+        "Con un batir de alas lleno de esperanza, el cuervo aterrizó en el borde de la jarra y miró hacia adentro.",
+        "«¡Agua!», graznó feliz. En el fondo de la jarra había agua fresca y cristalina.",
+        "El cuervo estiró enseguida el cuello y metió el pico en el cuello de la jarra, deseoso de beber.",
+        "Pero el cuello era demasiado estrecho y la jarra muy profunda: por mucho que se estiraba, su pico no alcanzaba el agua ni por un milímetro.",
+        "«¡Oh, no!», pensó desesperado. «Tanto esfuerzo para nada».",
+        "Intentó inclinar la jarra con todas sus fuerzas, empujándola con las alas y las patas.",
+        "La jarra era pesada como el plomo y no se movió ni un centímetro.",
+        "El cuervo se detuvo en el borde, jadeando, con la mente buscando una solución.",
+        "¿Podía rendirse y volar sediento? No, un cuervo inteligente nunca se rinde ante un problema.",
+        "Mirando a su alrededor en el patio, notó un montón de piedrecitas redondas y lisas dejadas por la lluvia cerca de un charco seco.",
+        "Cogió una con el pico, voló sobre la jarra y la dejó caer dentro.",
+        "¡Plop! La piedrecita cayó al fondo haciendo un pequeño chapoteo.",
+        "El cuervo miró dentro y notó que el agua había subido un diminuto trecho.",
+        "«¡Funciona!», graznó entusiasmado.",
+        "Cogió una segunda piedra, luego una tercera, luego una cuarta, volando de un lado a otro con esfuerzo pero sin parar.",
+        "Cada piedrecita que caía al fondo hacía subir el agua un poco más alto en el estrecho cuello de la jarra.",
+        "Piedra tras piedra, con paciencia e inteligencia, el agua subió cada vez más.",
+        "Hasta que, con la última piedra bien colocada, el agua llegó por fin al borde mismo.",
+        "El cuervo sediento bebió largo rato, refrescando su garganta y sintiendo las fuerzas volver a cada pluma.",
+        "Y comprendió que la mente aguda y la perseverancia valen mucho más que la fuerza bruta."
+      ],
+      "coverEmoji": "🐦",
+      "coverColors": [
+        "#1E2A4C",
+        "#4A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Cuando nos enfrentamos a un problema difícil que parece imposible de resolver, no debemos rendirnos enseguida. Con un poco de paciencia, ingenio y ensayos inteligentes podemos encontrar la solución.",
+        "origin": "Una fábula de Esopo que demuestra cómo la inteligencia y la física elemental ya eran observadas hace milenios.",
+        "didYouKnow": "Estudios modernos sobre cuervos han demostrado que son aves inteligentísimas, capaces de usar herramientas y resolver problemas lógicos complejos exactamente como se describe en la fábula.",
+        "discussionQuestions": [
+          "¿Alguna vez te ha tocado resolver un problema difícil pensando en una solución creativa?",
+          "¿Por qué es importante no rendirse cuando las cosas parecen demasiado difíciles?",
+          "¿Qué pequeños pasos puedes dar cuando te enfrentas a una tarea larga?"
+        ]
+      },
+      "coverImage": "crow-pitcher"
+    },
+    {
+      "id": "wind-sun",
+      "title": "El viento del norte y el sol",
+      "moral": "La gentileza consigue lo que la fuerza no puede.",
+      "body": [
+        "Un buen día, allá arriba en el cielo, el Viento del Norte y el Sol empezaron a discutir sobre cuál de los dos era el más fuerte.",
+        "El Viento del Norte soplaba con fuerza, hinchando las mejillas y levantando huracanes que arrancaban árboles y levantaban tejados.",
+        "«Yo soy el más fuerte», tronaba el Viento con voz de tempestad. «Cuando paso yo, la tierra tiembla y todos se inclinan».",
+        "El Sol sonreía dulcemente, calentando la tierra con rayos dorados y regalando vida a las flores.",
+        "«La fuerza no se mide con violencia», respondió el Sol con calma. «La verdadera fuerza sabe convencer sin herir».",
+        "Justo en ese momento, por el sendero al pie de la colina, caminaba un viajero envuelto en un pesado abrigo de lana oscura para protegerse del aire fresco.",
+        "«Aquí está la prueba perfecta», dijo el Viento del Norte frotándose las manos heladas. «¿Ves a ese caminante con el abrigo? Apuesto a que soy capaz de arrancárselo mucho más rápido de lo que tú podrías».",
+        "El Sol aceptó el reto, retirándose detrás de una ligera nube blanca para observar.",
+        "El Viento del Norte tomó aire profundamente, infló el pecho y desató una tormenta helada.",
+        "¡Whooooosh! Un viento cortante y furioso azotó al viajero, levantando polvo y sacudiendo los árboles.",
+        "Pero el viajero, al sentir ese frío repentino, apretó el abrigo aún más fuerte contra su cuerpo, abotonándoselo hasta el cuello y encogiéndose hacia adelante contra las ráfagas.",
+        "«¡Todavía más fuerte!», pensó el Viento, furioso.",
+        "Sopló ventiscas de nieve, aulló entre las ramas y desató remolinos helados, pero cuanto más soplaba furioso el viento, más se envolvía el viajero en su pesado abrigo, sujetándolo firmemente con ambas manos.",
+        "Al final, exhausto, con las mejillas desinfladas y sin aliento, el Viento del Norte tuvo que admitir su derrota. «No logro quitárselo de encima».",
+        "Ahora le tocaba al Sol.",
+        "El Sol salió de detrás de la nube y envió un rayo cálido, suave y dorado que acarició la tierra y el sendero.",
+        "El viajero dejó de inclinarse, alzó la cabeza y respiró el aire templado con alivio.",
+        "El Sol intensificó apenas su calor, enviando una caricia luminosa que hacía cantar a los pajaritos en los árboles.",
+        "Caminando bajo ese sol delicioso, el viajero comenzó a sudar.",
+        "«Qué calor tan repentino», se dijo a sí mismo, desabrochando los primeros botones del abrigo.",
+        "El Sol continuó luciendo con dulzura, calentando el aire alrededor sin prisa.",
+        "El viajero se quitó el sombrero, se secó la frente con la manga y, sonriendo por el hermoso día, se quitó por completo el pesado abrigo, apoyándolo en el brazo.",
+        "El Viento del Norte bajó la cabeza, comprendiendo que la amabilidad y la paciencia consiguen mucho más que la violencia y la prepotencia."
+      ],
+      "coverEmoji": "☀️",
+      "coverColors": [
+        "#4C3A1E",
+        "#C79A3A"
+      ],
+      "study": {
+        "moralExplained": "Si queremos convencer a alguien de hacer algo o resolver un conflicto, la amabilidad, la escucha y la persuasión funcionan siempre mucho mejor que las exigencias y la fuerza.",
+        "origin": "Una fábula clásica de Esopo muy querida en las escuelas de todo el mundo para enseñar empatía y comunicación pacífica.",
+        "didYouKnow": "En la antigua Grecia y en muchas culturas antiguas, los fenómenos meteorológicos como el viento y el sol se asociaban a menudo con deidades poderosas y competitivas.",
+        "discussionQuestions": [
+          "¿Alguna vez has conseguido más hablando con amabilidad en lugar de enfadarte?",
+          "¿Por qué cuando alguien nos grita tendemos a cerrarnos más en nosotros mismos?",
+          "¿En qué situaciones la dulzura es más eficaz que la severidad?"
+        ]
+      },
+      "coverImage": "wind-sun"
+    },
+    {
+      "id": "belling-cat",
+      "title": "Poner el cascabel al gato",
+      "moral": "Es fácil proponer ideas imposibles, pero llevarlas a cabo es otra cosa.",
+      "body": [
+        "En una vieja granja llena de estanterías polvorientas y cestas de mimbre, vivía una gran comunidad de ratones.",
+        "Los ratones llevaban una vida tranquila, pero tenían un problema enorme; es más, un problema peludo, con bigotes largos y garras afiladas.",
+        "Un gato negro llamado Rodolfo merodeaba sigiloso por las habitaciones día y noche, cazando a los ratones imprudentes antes de que pudieran decir hola.",
+        "Casi no se sentía caminar: sus patas aterciopeladas no hacían ningún ruido sobre el suelo de madera.",
+        "Los ratones vivían en terror constante. No podían salir de sus madrigueras a buscar un trozo de queso o un grano de trigo sin arriesgar la vida.",
+        "Así que, una noche, el viejo jefe de los ratones convocó una asamblea general en un agujero detrás de la despensa.",
+        "Todos los ratones del granero se reunieron en silencio, con los ojos abiertos de par en par por el miedo.",
+        "«Tenemos que encontrar una solución a esta amenaza», comenzó el viejo sabio con voz temblorosa. «No podemos seguir viviendo escondidos en la oscuridad mientras Rodolfo nos caza uno a uno».",
+        "Hubo un largo momento de silencio. Entonces un ratón joven y ambicioso dio un paso al frente.",
+        "«¡Tengo la solución perfecta!», chilló con entusiasmo, sacudiendo la cola. «El problema principal es que el gato se mueve a hurtadillas sin hacer ruido. Si supiéramos cuándo llega, podríamos escapar a tiempo».",
+        "«¡Es verdad! ¿Pero cómo hacerlo?», preguntaron los otros a coro.",
+        "«¡Debemos ponerle un cascabel ruidoso al cuello del gato!», exclamó el joven ratón. «Así, cada vez que Rodolfo dé un paso, el cascabel sonará *ding dong*, y tendremos tiempo de sobra para refugiarnos en nuestras madrigueras».",
+        "La idea pareció extraordinaria. Todos los ratones rompieron en un aplauso entusiasta, saltando de alegría y abrazándose.",
+        "«¡Qué idea tan genial!», exclamaban. «¡El joven ratón es un genio! ¡Problema resuelto!»",
+        "El viejo ratón sabio escuchó en silencio, dejando que el entusiasmo se calmara un poco.",
+        "Luego tomó la palabra, golpeando el suelo con la pata para pedir silencio.",
+        "«La idea del cascabel es excelente», dijo con calma. «Pero hay una pequeña pregunta que quisiera haceros a todos».",
+        "Los ratones se detuvieron, mirándolo con curiosidad.",
+        "«¿Cuál de nosotros... le pondrá el cascabel al gato?»",
+        "En la sala cayó un silencio de tumba. Ya nadie saltaba, ya nadie vitoreaba.",
+        "El ratón joven que había propuesto la idea bajó la mirada hacia sus propias patas, sonrojándose.",
+        "Ninguno de los ratones presentes tenía el valor de acercarse a Rodolfo, y mucho menos de ponerle un cascabel al cuello.",
+        "Y así comprendieron que proponer un buen plan es fácil, pero encontrar quién lo lleve a la práctica era otra historia muy distinta."
+      ],
+      "coverEmoji": "🐈",
+      "coverColors": [
+        "#2A2A4C",
+        "#5A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Decir lo que se debería hacer es muy fácil, pero encontrar el modo valiente y concreto de hacerlo es el verdadero desafío de la vida.",
+        "origin": "Una fábula de Esopo que nos enseña a evaluar la viabilidad de nuestras ideas antes de celebrarlas.",
+        "didYouKnow": "Los gatos son depredadores nocturnos extraordinarios dotados de almohadillas suaves bajo las patas que amortiguan cualquier ruido durante la caza.",
+        "discussionQuestions": [
+          "¿Alguna vez te ha pasado tener una gran idea pero no saber cómo llevarla a cabo?",
+          "¿Por qué a veces es más fácil hablar que actuar?",
+          "¿Cómo podemos transformar los buenos proyectos en acciones concretas?"
+        ]
+      },
+      "coverImage": "belling-cat"
+    },
+    {
+      "id": "wolf-crane",
+      "title": "El lobo y la grulla",
+      "moral": "No esperes recompensa cuando sirves al malvado.",
+      "body": [
+        "Había una vez un lobo codicioso y apresurado que, durante un banquete solitario con una presa recién cazada, comió tan rápido que tragó un hueso grande y puntiagudo.",
+        "El hueso se le clavó en medio de la garganta, bloqueándose hacia abajo.",
+        "El lobo no podía ni tragarlo ni escupirlo. Le dolía muchísimo con cada respiración y ni siquiera podía aullar.",
+        "Con los ojos llenos de lágrimas y la respiración agitada, el lobo corrió por el bosque en busca de alguien que pudiera ayudarlo.",
+        "Encontró a un zorro, pero este huyó asustado por sus extraños ruidos.",
+        "Encontró a un tejón, pero el tejón se metió en su madriguera sin escucharle.",
+        "Finalmente, al llegar cerca de las orillas de un río tranquilo, el lobo vio a una grulla de cuello largo y elegante que caminaba por el agua poco profunda buscando ranas.",
+        "El lobo se precipitó hacia ella, haciendo gestos desesperados con la cabeza y abriendo la boca todo lo posible.",
+        "«¡Por favor, amiga grulla!», graznó el lobo con voz estrangulada. «Tengo un hueso en la garganta que me está ahogando. Tu pico es tan largo y fino que, si me salvas la vida sacándolo, ¡te daré una recompensa fabulosa!»",
+        "La grulla se detuvo a mirarlo con sus ojos inteligentes y prudentes.",
+        "Sabía muy bien que los lobos no cumplen sus promesas y que confiar en un animal feroz es muy peligroso.",
+        "Pero al ver al pobre animal sufrir tanto, la compasión pudo más.",
+        "«De acuerdo», dijo la grulla con voz calmada. «Abrirás la boca todo lo que puedas y te quedarás completamente quieto».",
+        "El lobo abrió las fauces enormes mostrando colmillos amenazantes, pero intentó mantenerse rígido como el tronco de un árbol.",
+        "La grulla metió su largo pico fino directamente en la garganta profunda del lobo.",
+        "Con un golpe rápido y preciso, agarró el hueso puntiagudo y lo sacó, liberando al lobo al instante.",
+        "El lobo tosió un par de veces, sacudió la cabeza y notó que el dolor había desaparecido por completo.",
+        "Tomó una gran bocanada de aire y sonrió con aire astuto, haciendo chasquear los dientes.",
+        "La grulla, retirando el cuello, lo miró a la espera.",
+        "«¿Y mi recompensa?», preguntó la grulla con cortesía.",
+        "El lobo estalló en una risa ronca, mostrando los dientes afilados.",
+        "«¿Recompensa?», se burló el lobo impertinente. «Te has metido con la cabeza dentro de la boca de un lobo hambriento y has salido viva con la cabeza todavía unida a los hombros. ¿No te parece esa la mayor recompensa del mundo? ¡Ahora lárgate antes de que cambie de opinión!»",
+        "La grulla abrió las alas y alzó el vuelo, comprendiendo que ayudar a quien no tiene gratitud es esfuerzo perdido."
+      ],
+      "coverEmoji": "🦢",
+      "coverColors": [
+        "#2A3A2A",
+        "#4A6A4A"
+      ],
+      "study": {
+        "moralExplained": "Incluso cuando hacemos el bien, debemos ser conscientes de con quién tratamos. Ayudar a personas desleales o malvadas a menudo no trae ninguna gratitud.",
+        "origin": "Una fábula de Esopo que advierte contra la generosidad mal dirigida hacia quienes no conocen la lealtad.",
+        "didYouKnow": "Las grullas tienen cuellos larguísimos y flexibles que les permiten capturar peces y pequeños animales en aguas profundas.",
+        "discussionQuestions": [
+          "¿Es siempre correcto ayudar a todos, incluso a quien no se porta bien?",
+          "¿Cómo podemos saber si una persona merece nuestra confianza?",
+          "¿Alguna vez te ha pasado hacer un favor a alguien que ni siquiera te dio las gracias?"
+        ]
+      },
+      "coverImage": "wolf-crane"
+    },
+    {
+      "id": "town-country-mouse",
+      "title": "El ratón de campo y el ratón de ciudad",
+      "moral": "Una comida sencilla en paz es mejor que un banquete con miedo.",
+      "body": [
+        "Había una vez un ratón que vivía en una cómoda madriguera cavada bajo las raíces de un gran árbol en pleno campo.",
+        "Su casa olía a tierra mojada, heno dulce y raíces frescas.",
+        "El ratón de campo llevaba una vida sencilla pero serena: comía granos de trigo perfumados, bayas rojas y raíces tiernas, bebiendo agua fresca de un arroyo gorgoteante.",
+        "Un día, un viejo primo suyo que vivía en una gran ciudad fue a visitarlo.",
+        "El ratón de campo recibió a su primo con gran alegría, poniendo en la mesa las mejores provisiones de su despensa: granos de cebada seleccionados, nueces crujientes y un trocito de raíz dulce.",
+        "El ratón de ciudad miró la comida con aire disgustado y un tanto snob.",
+        "«Querido primo», dijo sacudiendo la cabeza con compasión. «¿Cómo puedes vivir en este lugar tan solitario y pobre? ¡Esta vida de hormiga no es para ti!»",
+        "El ratón de campo lo miró intrigado. «¿Qué quieres decir?»",
+        "«¡Ven a visitarme a la ciudad y verás lo que es la verdadera vida!», exclamó el ratón de ciudad. «Te haré probar quesos deliciosos, dulces refinados, chocolate y fruta confitada. ¿Acaso se puede comparar mi riqueza con tus raíces polvorientas?»",
+        "El ratón de campo, fascinado por los relatos de su primo, decidió aceptar la invitación.",
+        "Así, los dos ratones partieron juntos, caminando por los senderos hasta llegar a una magnífica villa de la ciudad.",
+        "La cocina de la villa era inmensa, suntuosa y olía a mantequilla, queso curado y miel.",
+        "Sobre la mesa del comedor estaban los restos de un banquete luculiano: rodajas de queso selecto, galletas doradas, higos secos y tartas de crema.",
+        "«¡Aquí está!», exclamó el ratón de ciudad. «¡Disfruta de la vida como los verdaderos señores!»",
+        "Los dos ratones subieron a la mesa y comenzaron a comer manjares deliciosos que el ratón de campo jamás había ni soñado.",
+        "Pero justo cuando saboreaban un trozo de tarta, la puerta del comedor se abrió de golpe con un estrépito.",
+        "¡Bang! Un enorme gato negro entró en la habitación maullando ferozmente.",
+        "Los dos ratones saltaron de la mesa aterrorizados y huyeron corriendo, buscando desesperadamente un agujero donde esconderse en la oscuridad.",
+        "El corazón latía tan fuerte en el pecho del ratón de campo que parecía que iba a estallar.",
+        "Tras largos minutos de miedo silencioso, el gato se fue y los ratones emergieron de su escondite.",
+        "«Ven, volvamos a comer», dijo el ratón de ciudad con total nonchalance. «Solo ha sido un pequeño susto».",
+        "«No, gracias», respondió el ratón de campo recogiendo rápidamente su pequeño equipaje. «Prefiero mis raíces tranquilas y mi casita subterránea a tu riqueza llena de miedo».",
+        "Y esa misma noche regresó a su campo, feliz y sereno."
+      ],
+      "coverEmoji": "🐁",
+      "coverColors": [
+        "#3A2A4C",
+        "#7A5A8C"
+      ],
+      "study": {
+        "moralExplained": "La riqueza y el lujo no valen nada si se vive con miedo constante. Una vida sencilla vivida en paz y seguridad es mucho más valiosa que un banquete aterrador.",
+        "origin": "Una célebre fábula de Esopo reinterpretada por escritores de todo el mundo, incluido el fabulista francés La Fontaine.",
+        "didYouKnow": "Los ratones de campo viven al aire libre alimentándose de semillas y plantas silvestres, mientras que los ratones domésticos encuentran refugio en las casas donde abunda la comida pero también hay muchos más peligros.",
+        "discussionQuestions": [
+          "¿Prefieres tener muchas cosas pero vivir con ansiedad, o tener lo esencial pero sentirte tranquilo?",
+          "¿Qué significa para ti sentirte realmente en casa y a salvo?",
+          "¿Por qué la tranquilidad mental vale más que los bienes materiales?"
+        ]
+      },
+      "coverImage": "town-country-mouse"
+    }
+  ]
+}

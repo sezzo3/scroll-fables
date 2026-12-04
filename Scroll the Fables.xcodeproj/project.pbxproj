@@ -1,0 +1,697 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03363DC72763646B441CDA7A /* lion-mouse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0EE2D0B05C525CAF8C382AA3 /* lion-mouse.jpg */; };
+		0B6188AE96EB66B29CACDE71 /* policies.en.json in Resources */ = {isa = PBXBuildFile; fileRef = 1C40F84E1E22323D4C8B8CF1 /* policies.en.json */; };
+		0F5B8AAFD806BAC5E4DD9315 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9268B6510398D152A209385 /* PaywallView.swift */; };
+		117DE1D8ECCF026A8295E677 /* ScrollFablesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4CA99F8B345491F35D6F95 /* ScrollFablesApp.swift */; };
+		1F2905608AB43F39E4FCF667 /* PurchaseRestore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AA1152F2BBD2A75A0A11969 /* PurchaseRestore.swift */; };
+		218263A5CE007B5BA98484E9 /* ui-strings.zh-Hans.json in Resources */ = {isa = PBXBuildFile; fileRef = CF27AA289A57C64062A66951 /* ui-strings.zh-Hans.json */; };
+		22C60CA81689380D5DBBDD5D /* SleepBrightnessController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1C0E02D3DCC9350F8A0CA81 /* SleepBrightnessController.swift */; };
+		2CC063B592F45C02AF97CEA8 /* fox-grapes.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 02395F2B08B01CAB9A6FA59D /* fox-grapes.jpg */; };
+		2CFE0E6B99345D5018D57B76 /* tortoise-hare.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E4CCBB58451408DC73F789D0 /* tortoise-hare.jpg */; };
+		3019A3C0215D3C53EA51FE55 /* belling-cat.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2FD77EB854B7C60AB2FC5E59 /* belling-cat.jpg */; };
+		3040AA21782CD508DB51F034 /* fables.es.json in Resources */ = {isa = PBXBuildFile; fileRef = 2B81CFBDC4AFE32612287E18 /* fables.es.json */; };
+		35C418E9CC83F1FE76938DD8 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EDEE6561EC23CD845934879 /* SpeechService.swift */; };
+		369F9110A8533551F5946B36 /* crow-pitcher.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D00AB7D9B59748C2E9A0C01B /* crow-pitcher.jpg */; };
+		38600D37FC59E0808CFD4463 /* ui-strings.it.json in Resources */ = {isa = PBXBuildFile; fileRef = 51947E437190FDF6C8AEB5B1 /* ui-strings.it.json */; };
+		39404269E21DACC8AC8F2828 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061271A185A9C11595963D48 /* L10n.swift */; };
+		3E0140D8C96AB4873AE1ABBD /* LandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B861312066DE718D6B2F25 /* LandingView.swift */; };
+		412F703C70AEC56EAA467FC8 /* town-country-mouse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E22CF0EC858D9B7B03FE693A /* town-country-mouse.jpg */; };
+		43FD50E961807289304B5B5B /* policies.fr.json in Resources */ = {isa = PBXBuildFile; fileRef = EAFD932E77309F4BB08ABA40 /* policies.fr.json */; };
+		4827CE1DC70E598C69DE1F24 /* policies.es.json in Resources */ = {isa = PBXBuildFile; fileRef = 321D2F44707422D60573722A /* policies.es.json */; };
+		4D8D9CAE65F0A6D1317B1F3D /* music in Resources */ = {isa = PBXBuildFile; fileRef = C673B0FF5338010150F5D819 /* music */; };
+		4FB858E1D04F1BFE624E94EC /* ui-strings.en.json in Resources */ = {isa = PBXBuildFile; fileRef = 2B39896D85473A6403BB7E90 /* ui-strings.en.json */; };
+		52E41FFAB08F688B2F635953 /* CloudCatalogue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6225D9B1AEB7CCDA7BAEA440 /* CloudCatalogue.swift */; };
+		52F2ED455F4FA87584C7D109 /* narration in Resources */ = {isa = PBXBuildFile; fileRef = D977918B193E37394315FDD7 /* narration */; };
+		562155D6D34441A72D61B7D3 /* ant-grasshopper.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EB9E5DA31D30C31E63D80D35 /* ant-grasshopper.jpg */; };
+		566E3651A9581DC6666037CF /* ui-strings.es.json in Resources */ = {isa = PBXBuildFile; fileRef = 2C429D59DB6B34B36C945CB9 /* ui-strings.es.json */; };
+		58EE95E38AA5E2D15B96DB35 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463BEB0416A0E1CDD30F482 /* LibraryView.swift */; };
+		5A7A5A0ECB7C275E19BA9AAC /* wind-sun.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63C118FFACA82918FC4734AA /* wind-sun.jpg */; };
+		61BB853B47AEB17225B1C237 /* policies.zh-Hans.json in Resources */ = {isa = PBXBuildFile; fileRef = 954BF37463EBED6E2B9970B8 /* policies.zh-Hans.json */; };
+		646BEAA22F5DAB02269C21A0 /* ParentalGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7BBE1A0EE867C9A773C73ED /* ParentalGateView.swift */; };
+		64CB87D4CC72C014ED68EAFF /* Fable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58BC87478D688732AE4AE452 /* Fable.swift */; };
+		6DF2243BD1FF17D1A8BC7088 /* SleepTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F58696E234D37A089BF54D21 /* SleepTimerStore.swift */; };
+		6E05784F8E37DA47EBD6617A /* policies.ar.json in Resources */ = {isa = PBXBuildFile; fileRef = FDC55CA7DA5A8F4D56306453 /* policies.ar.json */; };
+		78E1C51590BAB57B2E787936 /* fables.zh-Hans.json in Resources */ = {isa = PBXBuildFile; fileRef = BB6CE81053A831E67C25FA54 /* fables.zh-Hans.json */; };
+		7B268C1AB750C5936417122A /* PolicyReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859D7A18DB6D24E9D854049D /* PolicyReaderView.swift */; };
+		7C5E3465A4E086D972400F8B /* ui-strings.de.json in Resources */ = {isa = PBXBuildFile; fileRef = 9627E647E7AF09A59098B1A1 /* ui-strings.de.json */; };
+		8443C82C52B71A34CD28AFEA /* FableStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF1C06A828260A5EB7D416F /* FableStore.swift */; };
+		8719E45A080F05435CC5AD7E /* boy-wolf.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A6520BD63D4F1593B222D602 /* boy-wolf.jpg */; };
+		899A23DFA55FA8F5CF5A60ED /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F86997C54FC8F711B58D1A5 /* StoreManager.swift */; };
+		8A5163B77382547E8612D58C /* FeedScrollTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBC6D57F80B29CB07F4FF2E /* FeedScrollTests.swift */; };
+		92FEF0E01D8151B94701C190 /* ReminderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC87415330811DF23DA3F0B /* ReminderStore.swift */; };
+		945A13A6710C62EBB0C53F37 /* fables.ar.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A935A54D543619D96A22670 /* fables.ar.json */; };
+		A0A38A79DF7822AE0B22AAB3 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B0FA0B82FB6EDD2C4C2F8A /* FeedView.swift */; };
+		A15353D79AD2DB708C397E4F /* ui-strings.fr.json in Resources */ = {isa = PBXBuildFile; fileRef = 0FCDA74E168F802C66FC15A8 /* ui-strings.fr.json */; };
+		A824908E1ACD0A5649673DB1 /* CloudContentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3833D43B761B995F2A34B14B /* CloudContentService.swift */; };
+		B3B1380EC1E92C0B3C1A4F28 /* policies.it.json in Resources */ = {isa = PBXBuildFile; fileRef = EBD666BC329F46237A85BA55 /* policies.it.json */; };
+		BD01CC126D69062EE81C8B14 /* policies.de.json in Resources */ = {isa = PBXBuildFile; fileRef = 0CB166F9D3A172DF9D8E5936 /* policies.de.json */; };
+		C012960DADE20B4123C2711A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E97EB63C7D82C8D7CA236B1F /* Assets.xcassets */; };
+		C44F34DCD2E598985F5F3229 /* fables.fr.json in Resources */ = {isa = PBXBuildFile; fileRef = 759FBC294857BA3130728A3B /* fables.fr.json */; };
+		C4FDA40A22E8D2F6AD80E0AD /* AuditLocalisationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00599A8729C4B7280F5EA4C8 /* AuditLocalisationTests.swift */; };
+		C89699AFCCBF58053CAFCECE /* BedtimeSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100E63E7A65DE70E120DCDB2 /* BedtimeSheetView.swift */; };
+		CD4F1EB40763E441E2C392D9 /* MenuDrawerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEFDF58473FAC448CB49DB1B /* MenuDrawerView.swift */; };
+		CF760B017E264CCF7ED524AB /* wolf-crane.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A44D124B3D231DE5264961B7 /* wolf-crane.jpg */; };
+		D3D51CF6B47CAD2E0E87342F /* HelpSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF3F8EEB9FEBD692DA5D4D85 /* HelpSupportView.swift */; };
+		DF8817C3F2BE029ED19F91EB /* ui-strings.ar.json in Resources */ = {isa = PBXBuildFile; fileRef = 37A108E2ED6E50691E25F0F5 /* ui-strings.ar.json */; };
+		E7EADD62EEAD614E984235FE /* StudySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD68A8204B793BDEEE3B503 /* StudySheet.swift */; };
+		E94CF8A1EC8A3EE8628DA8E4 /* BadgeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56E57E9F707DFA9147DD0C1 /* BadgeStore.swift */; };
+		F0C86BFEC9F431BE654A48F0 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6463F03A58FD1D35A6ADCB80 /* AboutView.swift */; };
+		F0ED0145A3D0DF1CD171F026 /* fables.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A3A7847FE704215F6BF9D9C /* fables.json */; };
+		F3368C7B708735226E0C4005 /* FableCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338664227612ABB94EBB07A7 /* FableCard.swift */; };
+		F5F270296BD911A2E436AD62 /* fables.de.json in Resources */ = {isa = PBXBuildFile; fileRef = 4CD4626654AC11DB2F54C5F1 /* fables.de.json */; };
+		F8E9160A2A1D891BBBEA22DC /* fables.it.json in Resources */ = {isa = PBXBuildFile; fileRef = 6765C5575D5B8A9DFA5F41BB /* fables.it.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		14B6B53AD6AA401D10B1AA69 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B88B97A3185AAB8E4C6F0B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 75957EACE9C8B2445F504B5E;
+			remoteInfo = ScrollFables;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00599A8729C4B7280F5EA4C8 /* AuditLocalisationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuditLocalisationTests.swift; sourceTree = "<group>"; };
+		02395F2B08B01CAB9A6FA59D /* fox-grapes.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "fox-grapes.jpg"; sourceTree = "<group>"; };
+		061271A185A9C11595963D48 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		0AA1152F2BBD2A75A0A11969 /* PurchaseRestore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseRestore.swift; sourceTree = "<group>"; };
+		0CB166F9D3A172DF9D8E5936 /* policies.de.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = policies.de.json; sourceTree = "<group>"; };
+		0EE2D0B05C525CAF8C382AA3 /* lion-mouse.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "lion-mouse.jpg"; sourceTree = "<group>"; };
+		0FCDA74E168F802C66FC15A8 /* ui-strings.fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.fr.json"; sourceTree = "<group>"; };
+		100E63E7A65DE70E120DCDB2 /* BedtimeSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BedtimeSheetView.swift; sourceTree = "<group>"; };
+		13B861312066DE718D6B2F25 /* LandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingView.swift; sourceTree = "<group>"; };
+		1C40F84E1E22323D4C8B8CF1 /* policies.en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = policies.en.json; sourceTree = "<group>"; };
+		1FF1C06A828260A5EB7D416F /* FableStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FableStore.swift; sourceTree = "<group>"; };
+		2B39896D85473A6403BB7E90 /* ui-strings.en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.en.json"; sourceTree = "<group>"; };
+		2B81CFBDC4AFE32612287E18 /* fables.es.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fables.es.json; sourceTree = "<group>"; };
+		2C429D59DB6B34B36C945CB9 /* ui-strings.es.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.es.json"; sourceTree = "<group>"; };
+		2CD68A8204B793BDEEE3B503 /* StudySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySheet.swift; sourceTree = "<group>"; };
+		2FD77EB854B7C60AB2FC5E59 /* belling-cat.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "belling-cat.jpg"; sourceTree = "<group>"; };
+		321D2F44707422D60573722A /* policies.es.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = policies.es.json; sourceTree = "<group>"; };
+		338664227612ABB94EBB07A7 /* FableCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FableCard.swift; sourceTree = "<group>"; };
+		37A108E2ED6E50691E25F0F5 /* ui-strings.ar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.ar.json"; sourceTree = "<group>"; };
+		3833D43B761B995F2A34B14B /* CloudContentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudContentService.swift; sourceTree = "<group>"; };
+		4CD4626654AC11DB2F54C5F1 /* fables.de.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fables.de.json; sourceTree = "<group>"; };
+		51947E437190FDF6C8AEB5B1 /* ui-strings.it.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.it.json"; sourceTree = "<group>"; };
+		58BC87478D688732AE4AE452 /* Fable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fable.swift; sourceTree = "<group>"; };
+		6225D9B1AEB7CCDA7BAEA440 /* CloudCatalogue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudCatalogue.swift; sourceTree = "<group>"; };
+		63C118FFACA82918FC4734AA /* wind-sun.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "wind-sun.jpg"; sourceTree = "<group>"; };
+		6463F03A58FD1D35A6ADCB80 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		6765C5575D5B8A9DFA5F41BB /* fables.it.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fables.it.json; sourceTree = "<group>"; };
+		757138BD122304881EBCA5CE /* ScrollFablesUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ScrollFablesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		759FBC294857BA3130728A3B /* fables.fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fables.fr.json; sourceTree = "<group>"; };
+		7A3A7847FE704215F6BF9D9C /* fables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fables.json; sourceTree = "<group>"; };
+		859D7A18DB6D24E9D854049D /* PolicyReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolicyReaderView.swift; sourceTree = "<group>"; };
+		8A935A54D543619D96A22670 /* fables.ar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fables.ar.json; sourceTree = "<group>"; };
+		8E4CA99F8B345491F35D6F95 /* ScrollFablesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollFablesApp.swift; sourceTree = "<group>"; };
+		8EDEE6561EC23CD845934879 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		8F86997C54FC8F711B58D1A5 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		954BF37463EBED6E2B9970B8 /* policies.zh-Hans.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "policies.zh-Hans.json"; sourceTree = "<group>"; };
+		9627E647E7AF09A59098B1A1 /* ui-strings.de.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.de.json"; sourceTree = "<group>"; };
+		A11C39D7BFB3F9C444A497B7 /* ScrollFables.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ScrollFables.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A44D124B3D231DE5264961B7 /* wolf-crane.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "wolf-crane.jpg"; sourceTree = "<group>"; };
+		A6520BD63D4F1593B222D602 /* boy-wolf.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "boy-wolf.jpg"; sourceTree = "<group>"; };
+		B56E57E9F707DFA9147DD0C1 /* BadgeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeStore.swift; sourceTree = "<group>"; };
+		BB6CE81053A831E67C25FA54 /* fables.zh-Hans.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "fables.zh-Hans.json"; sourceTree = "<group>"; };
+		BFBC6D57F80B29CB07F4FF2E /* FeedScrollTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedScrollTests.swift; sourceTree = "<group>"; };
+		C2B0FA0B82FB6EDD2C4C2F8A /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		C673B0FF5338010150F5D819 /* music */ = {isa = PBXFileReference; lastKnownFileType = folder; path = music; sourceTree = SOURCE_ROOT; };
+		C9268B6510398D152A209385 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		CF27AA289A57C64062A66951 /* ui-strings.zh-Hans.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-strings.zh-Hans.json"; sourceTree = "<group>"; };
+		D00AB7D9B59748C2E9A0C01B /* crow-pitcher.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "crow-pitcher.jpg"; sourceTree = "<group>"; };
+		D977918B193E37394315FDD7 /* narration */ = {isa = PBXFileReference; lastKnownFileType = folder; path = narration; sourceTree = SOURCE_ROOT; };
+		DF3F8EEB9FEBD692DA5D4D85 /* HelpSupportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpSupportView.swift; sourceTree = "<group>"; };
+		DF99170F816A6C45E59938C8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E22CF0EC858D9B7B03FE693A /* town-country-mouse.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "town-country-mouse.jpg"; sourceTree = "<group>"; };
+		E463BEB0416A0E1CDD30F482 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		E4CCBB58451408DC73F789D0 /* tortoise-hare.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tortoise-hare.jpg"; sourceTree = "<group>"; };
+		E7BBE1A0EE867C9A773C73ED /* ParentalGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalGateView.swift; sourceTree = "<group>"; };
+		E97EB63C7D82C8D7CA236B1F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EAC87415330811DF23DA3F0B /* ReminderStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderStore.swift; sourceTree = "<group>"; };
+		EAFD932E77309F4BB08ABA40 /* policies.fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = policies.fr.json; sourceTree = "<group>"; };
+		EB9E5DA31D30C31E63D80D35 /* ant-grasshopper.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "ant-grasshopper.jpg"; sourceTree = "<group>"; };
+		EBD666BC329F46237A85BA55 /* policies.it.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = policies.it.json; sourceTree = "<group>"; };
+		EEFDF58473FAC448CB49DB1B /* MenuDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuDrawerView.swift; sourceTree = "<group>"; };
+		F1C0E02D3DCC9350F8A0CA81 /* SleepBrightnessController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepBrightnessController.swift; sourceTree = "<group>"; };
+		F58696E234D37A089BF54D21 /* SleepTimerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepTimerStore.swift; sourceTree = "<group>"; };
+		FDC55CA7DA5A8F4D56306453 /* policies.ar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = policies.ar.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D72240345FC0962D1D95697 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				58BC87478D688732AE4AE452 /* Fable.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		11345D38A4C0C987799D6847 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A11C39D7BFB3F9C444A497B7 /* ScrollFables.app */,
+				757138BD122304881EBCA5CE /* ScrollFablesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A30F045943FF136E1192188 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6463F03A58FD1D35A6ADCB80 /* AboutView.swift */,
+				100E63E7A65DE70E120DCDB2 /* BedtimeSheetView.swift */,
+				338664227612ABB94EBB07A7 /* FableCard.swift */,
+				C2B0FA0B82FB6EDD2C4C2F8A /* FeedView.swift */,
+				DF3F8EEB9FEBD692DA5D4D85 /* HelpSupportView.swift */,
+				13B861312066DE718D6B2F25 /* LandingView.swift */,
+				E463BEB0416A0E1CDD30F482 /* LibraryView.swift */,
+				EEFDF58473FAC448CB49DB1B /* MenuDrawerView.swift */,
+				E7BBE1A0EE867C9A773C73ED /* ParentalGateView.swift */,
+				C9268B6510398D152A209385 /* PaywallView.swift */,
+				859D7A18DB6D24E9D854049D /* PolicyReaderView.swift */,
+				2CD68A8204B793BDEEE3B503 /* StudySheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		235C70DEF903E091B00B3A38 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B56E57E9F707DFA9147DD0C1 /* BadgeStore.swift */,
+				6225D9B1AEB7CCDA7BAEA440 /* CloudCatalogue.swift */,
+				3833D43B761B995F2A34B14B /* CloudContentService.swift */,
+				061271A185A9C11595963D48 /* L10n.swift */,
+				0AA1152F2BBD2A75A0A11969 /* PurchaseRestore.swift */,
+				EAC87415330811DF23DA3F0B /* ReminderStore.swift */,
+				F1C0E02D3DCC9350F8A0CA81 /* SleepBrightnessController.swift */,
+				F58696E234D37A089BF54D21 /* SleepTimerStore.swift */,
+				8EDEE6561EC23CD845934879 /* SpeechService.swift */,
+				8F86997C54FC8F711B58D1A5 /* StoreManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2E3287491C42A717C54BFFC5 = {
+			isa = PBXGroup;
+			children = (
+				E97EB63C7D82C8D7CA236B1F /* Assets.xcassets */,
+				C673B0FF5338010150F5D819 /* music */,
+				D977918B193E37394315FDD7 /* narration */,
+				7B06416E2C2657A1EDB8FD1C /* App */,
+				8427E789B88B13F0DED0D8F0 /* art */,
+				32AE9753E3BDF2811707A089 /* Data */,
+				0D72240345FC0962D1D95697 /* Models */,
+				BCBF3EF897426BB54B1F70E8 /* Resources */,
+				235C70DEF903E091B00B3A38 /* Services */,
+				B72A97D93F085CA275A86030 /* UITests */,
+				1A30F045943FF136E1192188 /* Views */,
+				11345D38A4C0C987799D6847 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		32AE9753E3BDF2811707A089 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				1FF1C06A828260A5EB7D416F /* FableStore.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		7B06416E2C2657A1EDB8FD1C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DF99170F816A6C45E59938C8 /* Info.plist */,
+				8E4CA99F8B345491F35D6F95 /* ScrollFablesApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8427E789B88B13F0DED0D8F0 /* art */ = {
+			isa = PBXGroup;
+			children = (
+				EB9E5DA31D30C31E63D80D35 /* ant-grasshopper.jpg */,
+				2FD77EB854B7C60AB2FC5E59 /* belling-cat.jpg */,
+				A6520BD63D4F1593B222D602 /* boy-wolf.jpg */,
+				D00AB7D9B59748C2E9A0C01B /* crow-pitcher.jpg */,
+				02395F2B08B01CAB9A6FA59D /* fox-grapes.jpg */,
+				0EE2D0B05C525CAF8C382AA3 /* lion-mouse.jpg */,
+				E4CCBB58451408DC73F789D0 /* tortoise-hare.jpg */,
+				E22CF0EC858D9B7B03FE693A /* town-country-mouse.jpg */,
+				63C118FFACA82918FC4734AA /* wind-sun.jpg */,
+				A44D124B3D231DE5264961B7 /* wolf-crane.jpg */,
+			);
+			path = art;
+			sourceTree = "<group>";
+		};
+		B72A97D93F085CA275A86030 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				00599A8729C4B7280F5EA4C8 /* AuditLocalisationTests.swift */,
+				BFBC6D57F80B29CB07F4FF2E /* FeedScrollTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		BCBF3EF897426BB54B1F70E8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8A935A54D543619D96A22670 /* fables.ar.json */,
+				4CD4626654AC11DB2F54C5F1 /* fables.de.json */,
+				2B81CFBDC4AFE32612287E18 /* fables.es.json */,
+				759FBC294857BA3130728A3B /* fables.fr.json */,
+				6765C5575D5B8A9DFA5F41BB /* fables.it.json */,
+				7A3A7847FE704215F6BF9D9C /* fables.json */,
+				BB6CE81053A831E67C25FA54 /* fables.zh-Hans.json */,
+				FDC55CA7DA5A8F4D56306453 /* policies.ar.json */,
+				0CB166F9D3A172DF9D8E5936 /* policies.de.json */,
+				1C40F84E1E22323D4C8B8CF1 /* policies.en.json */,
+				321D2F44707422D60573722A /* policies.es.json */,
+				EAFD932E77309F4BB08ABA40 /* policies.fr.json */,
+				EBD666BC329F46237A85BA55 /* policies.it.json */,
+				954BF37463EBED6E2B9970B8 /* policies.zh-Hans.json */,
+				37A108E2ED6E50691E25F0F5 /* ui-strings.ar.json */,
+				9627E647E7AF09A59098B1A1 /* ui-strings.de.json */,
+				2B39896D85473A6403BB7E90 /* ui-strings.en.json */,
+				2C429D59DB6B34B36C945CB9 /* ui-strings.es.json */,
+				0FCDA74E168F802C66FC15A8 /* ui-strings.fr.json */,
+				51947E437190FDF6C8AEB5B1 /* ui-strings.it.json */,
+				CF27AA289A57C64062A66951 /* ui-strings.zh-Hans.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		75957EACE9C8B2445F504B5E /* ScrollFables */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C1FB4A70F2BF08044ACC2ED /* Build configuration list for PBXNativeTarget "ScrollFables" */;
+			buildPhases = (
+				F979DFCF29EEB0FDB4CC4720 /* Sources */,
+				00D4F6449FD0B7E83895F45F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScrollFables;
+			packageProductDependencies = (
+			);
+			productName = ScrollFables;
+			productReference = A11C39D7BFB3F9C444A497B7 /* ScrollFables.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C6E178EAA95ABD5587DE95A9 /* ScrollFablesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A48C9D8A0401DB0F6D34A915 /* Build configuration list for PBXNativeTarget "ScrollFablesUITests" */;
+			buildPhases = (
+				EF8A891B332DA14942002FC4 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46D707955C977E03D84B541A /* PBXTargetDependency */,
+			);
+			name = ScrollFablesUITests;
+			packageProductDependencies = (
+			);
+			productName = ScrollFablesUITests;
+			productReference = 757138BD122304881EBCA5CE /* ScrollFablesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3B88B97A3185AAB8E4C6F0B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					75957EACE9C8B2445F504B5E = {
+						DevelopmentTeam = AB4SRH5758;
+						ProvisioningStyle = Automatic;
+					};
+					C6E178EAA95ABD5587DE95A9 = {
+						TestTargetID = 75957EACE9C8B2445F504B5E;
+					};
+				};
+			};
+			buildConfigurationList = 5FF6D5817E34698BBD74D543 /* Build configuration list for PBXProject "Scroll the Fables" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2E3287491C42A717C54BFFC5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 11345D38A4C0C987799D6847 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				75957EACE9C8B2445F504B5E /* ScrollFables */,
+				C6E178EAA95ABD5587DE95A9 /* ScrollFablesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00D4F6449FD0B7E83895F45F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C012960DADE20B4123C2711A /* Assets.xcassets in Resources */,
+				562155D6D34441A72D61B7D3 /* ant-grasshopper.jpg in Resources */,
+				3019A3C0215D3C53EA51FE55 /* belling-cat.jpg in Resources */,
+				8719E45A080F05435CC5AD7E /* boy-wolf.jpg in Resources */,
+				369F9110A8533551F5946B36 /* crow-pitcher.jpg in Resources */,
+				945A13A6710C62EBB0C53F37 /* fables.ar.json in Resources */,
+				F5F270296BD911A2E436AD62 /* fables.de.json in Resources */,
+				3040AA21782CD508DB51F034 /* fables.es.json in Resources */,
+				C44F34DCD2E598985F5F3229 /* fables.fr.json in Resources */,
+				F8E9160A2A1D891BBBEA22DC /* fables.it.json in Resources */,
+				F0ED0145A3D0DF1CD171F026 /* fables.json in Resources */,
+				78E1C51590BAB57B2E787936 /* fables.zh-Hans.json in Resources */,
+				2CC063B592F45C02AF97CEA8 /* fox-grapes.jpg in Resources */,
+				03363DC72763646B441CDA7A /* lion-mouse.jpg in Resources */,
+				4D8D9CAE65F0A6D1317B1F3D /* music in Resources */,
+				52F2ED455F4FA87584C7D109 /* narration in Resources */,
+				6E05784F8E37DA47EBD6617A /* policies.ar.json in Resources */,
+				BD01CC126D69062EE81C8B14 /* policies.de.json in Resources */,
+				0B6188AE96EB66B29CACDE71 /* policies.en.json in Resources */,
+				4827CE1DC70E598C69DE1F24 /* policies.es.json in Resources */,
+				43FD50E961807289304B5B5B /* policies.fr.json in Resources */,
+				B3B1380EC1E92C0B3C1A4F28 /* policies.it.json in Resources */,
+				61BB853B47AEB17225B1C237 /* policies.zh-Hans.json in Resources */,
+				2CFE0E6B99345D5018D57B76 /* tortoise-hare.jpg in Resources */,
+				412F703C70AEC56EAA467FC8 /* town-country-mouse.jpg in Resources */,
+				DF8817C3F2BE029ED19F91EB /* ui-strings.ar.json in Resources */,
+				7C5E3465A4E086D972400F8B /* ui-strings.de.json in Resources */,
+				4FB858E1D04F1BFE624E94EC /* ui-strings.en.json in Resources */,
+				566E3651A9581DC6666037CF /* ui-strings.es.json in Resources */,
+				A15353D79AD2DB708C397E4F /* ui-strings.fr.json in Resources */,
+				38600D37FC59E0808CFD4463 /* ui-strings.it.json in Resources */,
+				218263A5CE007B5BA98484E9 /* ui-strings.zh-Hans.json in Resources */,
+				5A7A5A0ECB7C275E19BA9AAC /* wind-sun.jpg in Resources */,
+				CF760B017E264CCF7ED524AB /* wolf-crane.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EF8A891B332DA14942002FC4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4FDA40A22E8D2F6AD80E0AD /* AuditLocalisationTests.swift in Sources */,
+				8A5163B77382547E8612D58C /* FeedScrollTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F979DFCF29EEB0FDB4CC4720 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0C86BFEC9F431BE654A48F0 /* AboutView.swift in Sources */,
+				E94CF8A1EC8A3EE8628DA8E4 /* BadgeStore.swift in Sources */,
+				C89699AFCCBF58053CAFCECE /* BedtimeSheetView.swift in Sources */,
+				52E41FFAB08F688B2F635953 /* CloudCatalogue.swift in Sources */,
+				A824908E1ACD0A5649673DB1 /* CloudContentService.swift in Sources */,
+				64CB87D4CC72C014ED68EAFF /* Fable.swift in Sources */,
+				F3368C7B708735226E0C4005 /* FableCard.swift in Sources */,
+				8443C82C52B71A34CD28AFEA /* FableStore.swift in Sources */,
+				A0A38A79DF7822AE0B22AAB3 /* FeedView.swift in Sources */,
+				D3D51CF6B47CAD2E0E87342F /* HelpSupportView.swift in Sources */,
+				39404269E21DACC8AC8F2828 /* L10n.swift in Sources */,
+				3E0140D8C96AB4873AE1ABBD /* LandingView.swift in Sources */,
+				58EE95E38AA5E2D15B96DB35 /* LibraryView.swift in Sources */,
+				CD4F1EB40763E441E2C392D9 /* MenuDrawerView.swift in Sources */,
+				646BEAA22F5DAB02269C21A0 /* ParentalGateView.swift in Sources */,
+				0F5B8AAFD806BAC5E4DD9315 /* PaywallView.swift in Sources */,
+				7B268C1AB750C5936417122A /* PolicyReaderView.swift in Sources */,
+				1F2905608AB43F39E4FCF667 /* PurchaseRestore.swift in Sources */,
+				92FEF0E01D8151B94701C190 /* ReminderStore.swift in Sources */,
+				117DE1D8ECCF026A8295E677 /* ScrollFablesApp.swift in Sources */,
+				22C60CA81689380D5DBBDD5D /* SleepBrightnessController.swift in Sources */,
+				6DF2243BD1FF17D1A8BC7088 /* SleepTimerStore.swift in Sources */,
+				35C418E9CC83F1FE76938DD8 /* SpeechService.swift in Sources */,
+				899A23DFA55FA8F5CF5A60ED /* StoreManager.swift in Sources */,
+				E7EADD62EEAD614E984235FE /* StudySheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		46D707955C977E03D84B541A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 75957EACE9C8B2445F504B5E /* ScrollFables */;
+			targetProxy = 14B6B53AD6AA401D10B1AA69 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05EB2EA8BAF171F76FFAAC66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sezginb.ScrollFablesUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ScrollFables;
+			};
+			name = Debug;
+		};
+		126DB56C5C09BD45DE576928 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ScrollFables.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEVELOPMENT_TEAM = AB4SRH5758;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sezginb.scrollfables;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		373435C8F535E78173770267 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ScrollFables.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEVELOPMENT_TEAM = AB4SRH5758;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sezginb.scrollfables;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3E0A92682DEC0DBB9059097F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sezginb.ScrollFablesUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ScrollFables;
+			};
+			name = Release;
+		};
+		56EC6CE8F2E63D2B7B74641B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A93D5E8BED9480EC79A3D320 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5C1FB4A70F2BF08044ACC2ED /* Build configuration list for PBXNativeTarget "ScrollFables" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				126DB56C5C09BD45DE576928 /* Debug */,
+				373435C8F535E78173770267 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5FF6D5817E34698BBD74D543 /* Build configuration list for PBXProject "Scroll the Fables" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A93D5E8BED9480EC79A3D320 /* Debug */,
+				56EC6CE8F2E63D2B7B74641B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A48C9D8A0401DB0F6D34A915 /* Build configuration list for PBXNativeTarget "ScrollFablesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05EB2EA8BAF171F76FFAAC66 /* Debug */,
+				3E0A92682DEC0DBB9059097F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3B88B97A3185AAB8E4C6F0B4 /* Project object */;
+}

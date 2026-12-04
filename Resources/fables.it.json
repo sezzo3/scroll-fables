@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "source": "Adapted from public-domain translations of Aesop's Fables, incl. 'The Aesop for Children' (Rand McNally, 1919), illustrations by Milo Winter (public domain, USA).",
+    "note": "Italian translation (warm informal bedtime prose)."
+  },
+  "fables": [
+    {
+      "id": "fox-grapes",
+      "title": "La volpe e l'uva",
+      "moral": "È facile disprezzare ciò che non si può avere.",
+      "body": [
+        "Un bel pomeriggio dorato, una giovane volpe con la pancia vuota e tanta fiducia in se stessa trotterellava lungo la siepe ai margini di un vigneto.",
+        "Camminava fin dal mattino, e la sua pancina brontolava così forte che i conigli più avanti la sentirono arrivare.",
+        "I filari di vite si estendevano in ordinate file verdi, e appesi alla struttura di legno in alto — grandi, viola e splendenti al sole — c'erano i grappoli d'uva più grandi che avesse mai visto in tutta la sua vita.",
+        "La volpe si fermò. Annusò. La sua bocca cominciò a bagnarsi così tanto che dovette deglutire due volte. «Beh, beh» disse tra sé e sé.",
+        "«Il pranzo si è gentilmente sistemato sopra la mia testa. Che gentilezza da parte del mondo». Si leccò i labbri e iniziò a fare piani, perché una volpe astuta pianifica sempre per prima.",
+        "O così diceva a se stessa. Aveva anche pronto un intero discorso, nel caso qualcuno le avesse chiesto come avesse fatto a trovare un tale banchetto.",
+        "Fece un passo indietro, prese la rincorsa e saltò con tutta la forza delle sue zampe posteriori.",
+        "Woooosh! Volò alta nell'aria aria fresca, con le zampe protese in avanti per afferrare i grappoli succosi.",
+        "Ma le sue zampe afferrarono soltanto un soffio di vento. Pluff! Atterrò morbidamente sull'erba soffice, con un ciuffo di trifoglio conficcato dietro l'orecchio.",
+        "«Mh» mormorò, scrollandosi la polvere di dosso con una zampa. «Un piccolo calcolo errato nella forza del vento, nient'altro».",
+        "Si voltò, prese una rincorsa più lunga, saltò ancora più in alto e allungò le zampe con quanta più grazia possibile.",
+        "Splash! Questa volta mancò i grappoli di un intero palmo, atterrando di pancia in una macchia di margherite.",
+        "Si rimise in piedi, si lisciò la pelliccia rossa e fece finta di niente, guardandosi intorno per vedere se qualcuno l'avesse vista.",
+        "Nessuno c'era, solo un vecchio passero assonnato su un ramo che la guardava con un occhio solo.",
+        "La volpe fece un terzo tentativo, poi un quarto, poi un quinto. Corse, saltò, si slanciò e planò, finché le sue zampe divennero pesanti come pietre e il respiro le usciva dal muso in nuvolette bianche.",
+        "I grappoli continuavano a dondolare lassù, fuori portata, dolci e perfetti, come se ridessero in silenzio.",
+        "Alla fine, la volpe si fermò sotto il pergolato. Si sedette sulle zampe posteriori, si lisciò la coda e guardò l'uva con un'aria improvvisamente molto fredda e distaccata.",
+        "Alzò il muso al cielo, socchiuse gli occhi e sbuffò.",
+        "«Sciocca che sono» disse a voce alta, affinché il passero potesse sentire bene. «Perché mi sono data tanto da fare? Guardandoli meglio, quei grappoli sono ancora acerbi».",
+        "Il passero inclinò la testa da un lato, incuriosito.",
+        "«Sì, acerbi e pieni di agro» continuò la volpe, allontanandosi con la coda alta e fiera. «Non li tocch ઇre nemmeno se me li regalassero su un vassoio d'argento. A chi piace l'uva acerba, in fondo? Che sapore amaro».",
+        "Mentre si allontanava lungo il sentiero, la sua pancia continuava a brontolare un motivetto molto chiaro.",
+        "Ma la volpe camminava a testa alta, dicendosi che aveva appena evitato un pessimo pasto.",
+        "Nel bosco, le volpi sagge sanno che saltare richiede fatica, ma ammettere una sconfitta richiede ancora più coraggio.",
+        "E i grappoli rimasero lassù, a splendere al sole del pomeriggio, aspettando qualcuno che sapesse ridere dei propri saltelli a vuoto."
+      ],
+      "coverEmoji": "🦊",
+      "coverColors": [
+        "#3E2A5C",
+        "#7A4A8F"
+      ],
+      "study": {
+        "moralExplained": "Quando non riusciamo a ottenere qualcosa che desideriamo molto, a volte fingiamo che non ci importi affatto o diciamo che non era poi così bello. È un modo facile per proteggere il nostro orgoglio, ma la verità è che ci piacerebbe molto averlo.",
+        "origin": "Una delle favole più celebri di Esopo, tramandata nell'antica Grecia. Ha dato origine all'espressione inglese \"sour grapes\" (uva acerba) per indicare chi svaluta ciò che non può raggiungere.",
+        "didYouKnow": "Le volpi sono ottime saltatrici e possono balzare in alto oltre un metro e mezzo, soprattutto quando cacciano piccoli roditori nell'erba alta.",
+        "discussionQuestions": [
+          "Ti è mai capitato di dire che qualcosa non ti piaceva solo perché non potevi averlo?",
+          "Perché è così difficile ammettere quando non riusciamo a fare qualcosa al primo tentativo?",
+          "Come possiamo fare pace con noi stessi quando falliamo in un gioco o in un compito?"
+        ]
+      },
+      "coverImage": "fox-grapes"
+    },
+    {
+      "id": "boy-wolf",
+      "title": "Il pastorello e il lupo",
+      "moral": "Nessuno crede a un bugiardo, nemmeno quando dice la verità.",
+      "body": [
+        "C'era una volta, su una collina verde che profumava di timo selvatico, un giovane pastore di nome Tito.",
+        "Tito aveva il compito di sorvegliare il gregge del villaggio: cento pecore soffici come nuvole che brucavano l'erba tenera dall'alba al tramonto.",
+        "Il lavoro non era difficile, ma col passare delle ore diventava incredibilmente noioso.",
+        "Le pecore facevano solo due cose: belavano e mangiavano l'erba. Mangiavano e belavano. Per ore e ore.",
+        "Un pomeriggio, mentre sedeva su una roccia piatta a intagliare un pezzetto di legno con un coltellino, a Tito venne un'idea che gli sembrò divertentissima.",
+        "Sapeva che i contadini stavano lavorando nei campi ai piedi della collina, pronti a correre in aiuto se ci fosse stato pericolo.",
+        "Fece un respiro profondo e urlò a squarciagola verso la valle: «Al lupo! Al lupo! Il lupo sta attaccando le pecore!»",
+        "Ai piedi della collina, i contadini lasciarono cadere zappe e pale. Afferrarono bastoni robusti e forconi e corsero su per il sentiero come bufali infuriati.",
+        "Arrivati in cima con il fiatone, trovarono Tito sdraiato sull'erba che rideva così forte da tenersi la pancia.",
+        "«Dovreste vedere le vostre facce!» gridava Tito tra le risate. «Non c'è nessun lupo! Vi ho fatto proprio fessi!»",
+        "I contadini si scambiarono sguardi cupi. Asciugarono il sudore dalla fronte con le maniche e tornarono ai loro campi bofonchiando.",
+        "Qualche giorno dopo, a Tito la noia tornò a pizzicare le dita. Si arrampicò sulla roccia più alta e gridò di nuovo: «Al lupo! Al lupo! Il lupo si sta portando via un agnello!»",
+        "Ancora una volta, i contadini mollarono il lavoro e corsero su per la collina di corsa, trafelati e preoccupati.",
+        "E ancora una volta, trovarono Tito che sghignazzava appoggiato a un tronco, divertito dal suo stesso scherzo.",
+        "«Non farlo mai più, Tito» lo ammonì un vecchio contadino con la barba grigia, scuotendo la testa severamente. «Il lupo non è uno scherzo e la fiducia si guadagna goccia a goccia ma si perde in un secondo».",
+        "Tito scrollò le spalle e rise. Non aveva ascoltato una sola parola.",
+        "Ma la settimana successiva, mentre il sole tramontava e le ombre si facevano lunghe e blu, accadde qualcosa di reale.",
+        "Dalle fratte scure del bosco emerse una forma grigia, grande e silenziosa. Aveva occhi gialli come braci e unghie affilate.",
+        "Era un vero lupo, affamato e affiorato in cerca della sua cena.",
+        "Il lupo scattò verso il gregge. Le pecore scapparono in tutte le direzioni belando terrorizzate.",
+        "Tito, pietrificato dalla paura, saltò giù dalla roccia e urlò con tutta la voce che aveva nei polmoni: «Al lupo! Al lupo! Vi prego, aiutatemi! È quello vero!»",
+        "Dalla valle laggiù, i contadini sentirono le sue grida. Si guardarono l'un l'altro, scossero la testa e tornarono alle loro occupazioni.",
+        "«Ci è cascato di nuovo quel monello» disse uno di loro. «Non ci cascheremo un'altra volta».",
+        "Nessuno si mosse. Nessuno salì sulla collina. E quando la notte calò densa e scura, il gregge era disperso e Tito pianse da solo nel buio, capendo troppo tardi che la bugia più grande è quella che ci isola quando abbiamo più bisogno degli altri."
+      ],
+      "coverEmoji": "🐺",
+      "coverColors": [
+        "#1E3A4C",
+        "#3E7A8C"
+      ],
+      "study": {
+        "moralExplained": "Quando diciamo bugie per gioco o per attenzione, le persone smettono di crederci. Anche se poi diciamo la verità, nessuno ci ascolterà perché penseranno a uno scherzo.",
+        "origin": "Una delle favole più antiche e universali di Esopo, conosciuta in quasi ogni lingua del mondo per insegnare il valore della sincerità.",
+        "didYouKnow": "Nell'antichità i lupi vivevano vicino ai villaggi di tutta Europa e rappresentavano un pericolo reale per le greggi, rendendo il lavoro dei pastori molto rischioso.",
+        "discussionQuestions": [
+          "Perché diciamo le bugie a volte? Ci fanno sentire più al sicuro o più soli?",
+          "Quanto tempo ci vuole per ricostruire la fiducia dopo averla persa?",
+          "Ti è mai capitato di non essere creduto quando dicevi la verità?"
+        ]
+      },
+      "coverImage": "boy-wolf"
+    },
+    {
+      "id": "tortoise-hare",
+      "title": "La tartaruga e la lepre",
+      "moral": "Chi va piano e va sano, va lontano.",
+      "body": [
+        "C'era una volta una lepre che aveva le zampe lunghe come molle e una velocità pari a quella del vento.",
+        "Quando correva attraverso il prato, i fili d'erba si inchinavano al suo passaggio e le margherite perdevano i petali per lo spostamento d'aria.",
+        "La lepre lo sapeva bene, e passava le sue giornate a vantarsene con chiunque volesse ascoltarla — e anche con chi non voleva.",
+        "«Nessuno in questo bosco può battermi» diceva saltellando in tondo. «Sono il vento che soffia, sono il fulmine che brilla!»",
+        "Un giorno, stanca di sentire sempre le stessevanterie, una tartaruga che stava masticando una foglia di lattuga sollevò lentamente il capo.",
+        "La tartaruga aveva zampe corte, un pesante guscio a cupola sul dorso e un passo cadenzato che misurava il tempo con infinita pazienza.",
+        "«Io ti sfido a una corsa» disse la tartaruga con voce calma e tranquilla.",
+        "La lepre si bloccò di colpo, spalancò gli occhi e poi scoppiò in una risata così forte che quasi cadde all'indietro.",
+        "«Tu? Che sfidi me? Questa è la barzelletta del secolo!» gridava la lepre tenendosi la pancia. «Cammini così lentamente che potresti addormentarti tra un passo e l'altro!»",
+        "«Accetti o no?» chiese la tartaruga, senza scomporsi di un millimetro.",
+        "«Accetto, accetto!» ridacchiava la lepre. «Sarà la passeggiata più divertente della mia vita».",
+        "La vecchia volpe del bosco fu scelta come giudice. Tracciò una linea di partenza sul sentiero di terra battuta e segnò il traguardo ai piedi della grande quercia secolare, lontana un intero chilometro.",
+        "«Pronti... attenti... Via!» gridò la volpe agitando la coda.",
+        "La lepre partì come un razzo, scomparendo in una nuvola di polvere in meno di tre secondi. Era già lontanissima.",
+        "La tartaruga, invece, mise avanti la prima zampa. Poi la seconda. Poi tirò avanti il guscio con un sospiro costante e regolare.",
+        "Dopo poche centinaia di metri, la lepre si voltò e vide che la tartaruga non si vedeva nemmeno all'orizzonte.",
+        "«Poverina» sbadigliò la lepre. «Fa una pena immensa. C'è così tanto sole e l'erba qui è così fresca... Farò un sonnellino veloce e poi la aspetterò al traguardo».",
+        "Si sdraiò all'ombra di un cespuglio profumato di menta, chiuse gli occhi e si addormentò profondamente.",
+        "Il tempo passava. Il sole girava nel cielo. E la tartaruga continuava a camminare.",
+        "Un passo dopo l'altro. Senza fermarsi mai. Un ritmo costante, come il battito di un cuore o lo scorrere di un ruscello.",
+        "Superò la lepre che russava dolcemente sotto il cespuglio, senza neppure voltarsi a guardarla.",
+        "Quando la lepre finalmente si svegliò, sbadigliando e stiracchiandosi le lunghe zampe, il sole era già basso sull'orizzonte.",
+        "Sgranò gli occhi, guardò verso il traguardo e vide una macchia verde e marrone che tagliava la linea d'arrivo tra gli applausi di tutti gli animali del bosco.",
+        "La tartaruga aveva vinto. E la lepre imparò che la costanza vale più del talento quando ci si dimentica di arrivare in fondo."
+      ],
+      "coverEmoji": "🐢",
+      "coverColors": [
+        "#234C2A",
+        "#5C8F4A"
+      ],
+      "study": {
+        "moralExplained": "Non serve essere i più veloci o i più forti per vincere. L'impegno costante, il lavoro quotidiano e il non arrendersi mai ci portano sempre lontano.",
+        "origin": "Una delle favole più famose al mondo, citata in innumerevoli libri per bambini e prove sportive per ricordare che la costanza batte il talento svogliato.",
+        "didYouKnow": "Le tartarughe terrestri possono sembrare lentissime, ma in realtà camminano senza sosta per ore alla ricerca di cibo, coprendo molta più distanza di quanto si pensi.",
+        "discussionQuestions": [
+          "Ti è mai capitato di voler mollare un lavoro difficile perché sembrava troppo lungo?",
+          "In quali momenti della giornata o della scuola essere costanti è più importante che fare le cose in fretta?",
+          "Hai mai visto qualcuno che lavora con calma superare chi corre troppo?"
+        ]
+      },
+      "coverImage": "tortoise-hare"
+    },
+    {
+      "id": "ant-grasshopper",
+      "title": "La formica e la cicala",
+      "moral": "Prepara oggi ciò che ti servirà domani.",
+      "body": [
+        "Mentre l'estate bagnava i campi di luce dorata e il grano ondeggiava felice al vento, una cicala trascorreva le giornate cantando a squarciagola.",
+        "Su un ramo alto di un ulivo, cantava canzoni allegre per il sole, per le nuvole e per la bellezza della vita.",
+        "Non aveva pensieri, né preoccupazioni, né un tetto da riparare. Perché preoccuparsi del domani quando oggi c'è così tanto sole?",
+        "Nel frattempo, proprio sotto quell'albero, una piccola formica lavorava come una trottola.",
+        "Camminava in fila indiana con le sue sorelle, trasportando chicchi di grano pesanti dieci volte più di loro lungo un ripido sentiero di terra.",
+        "La formica era sudata, stanca e aveva le zampe coperte di polvere, ma non si fermava un attimo.",
+        "Un mattino, la cicala la chiamò dall'alto del ramo, facendole eco con la sua voce argentina.",
+        "«Ehi, amica formica! Perché ti stanchi così tanto? Fermati un momento a goderti la vita! L'estate è fatta per cantare e ballare, non per trasportare pietre e semi!»",
+        "La formica si fermò un istante, posò con cura il suo chicco di grano e alzò lo sguardo verso la cicala sfaticata.",
+        "«Sto accumulando provviste per l'inverno» rispose la formica con voce gentile ma ferma. «Quando farà freddo e la neve coprirà i campi, non ci sarà cibo in giro. Ti consiglio di fare altrettanto».",
+        "La cicala scoppiò a ridere battendo le ali trasparenti.",
+        "«L'inverno è così lontano!» cantüchtellò. «C'è un sole splendido adesso. Penseremo al freddo quando arriverà». E riprese a cantare la sua canzone preferita.",
+        "Le settimane passarono veloci come lampi. L'estate lasciò il posto all'autunno con le sue foglie rosse e i venti freddi.",
+        "E poi, una notte, il cielo si tinse di grigio scuro e i primi fiocchi di neve iniziarono a cadere silenziosi sui campi.",
+        "Il mondo verde e luminoso si trasformò in un deserto bianco, gelato e silenzioso.",
+        "La cicala, infreddolita e affamata, cercava un riparo sotto le cortecce degli alberi, ma il vento gelido passava da parte a parte.",
+        "Non c'era un solo filo d'erba da mangiare, né un seme, né una briciola.",
+        "Ricordandosi della formica, la cicala volò faticosamente verso il formichiere sotterraneo e bussò debolmente alla porta.",
+        "«Chi è?» chiese la formica aprendo uno spiraglio protetto dal calore.",
+        "«Sono io, la cicala» rispose una voce tremante dal freddo. «Ho molta fame e non ho nulla da mangiare. Potresti prestarmi un po' di grano? Te lo restituirò con gli interessi in primavera».",
+        "La formica guardò la cicala infreddolita, poi si voltò a guardare i corridoi pieni di provviste che lei e le sue compagne avevano accumulato con fatica durante le calde giornate estive.",
+        "«Tu cantavi mentre noi lavoravamo sodo sotto il sole» disse la formica con dolcezza ma con fermezza.",
+        "«Ora che è inverno, che cosa farai?»",
+        "La cicala chinò il capo, capendo che ogni stagione richiede il suo impegno prima di poter godere dei suoi frutti."
+      ],
+      "coverEmoji": "🐜",
+      "coverColors": [
+        "#4C3A1E",
+        "#8C7A4A"
+      ],
+      "study": {
+        "moralExplained": "È bello godersi il tempo libero e divertirsi, ma bisogna anche pensare alle responsabilità e prepararsi in anticipo per i momenti difficili.",
+        "origin": "Una delle favole più antiche di Esopo, diffusa in tutta Europa e reinterpretata da grandi scrittori come Jean de La Fontaine.",
+        "didYouKnow": "Le formiche sono tra gli insetti più operosi della Terra: lavorano giorno e notte per la colonia e alcune specie colturano persino funghi nei loro nidi sotterranei.",
+        "discussionQuestions": [
+          "Quali sono le cose importanti da fare prima di potersi dedicare interamente al gioco?",
+          "Ti è mai capitato di trovarti in difficoltà perché avevi rimandato un compito importante?",
+          "Come possiamo trovare il giusto equilibrio tra il divertimento di oggi e i preparativi per domani?"
+        ]
+      },
+      "coverImage": "ant-grasshopper"
+    },
+    {
+      "id": "lion-mouse",
+      "title": "Il leone e il topo",
+      "moral": "Un atto di gentilezza non è mai sprecato, per quanto piccolo sia.",
+      "body": [
+        "Sotto il sole cocente della savana, un enorme leone si era sdraiato all'ombra di un'acacia secolare per fare un sonnellino pomeridiano.",
+        "La sua criniera dorata circondava la testa come una corona regale e il suo respiro profondo faceva muovere i fili d'erba intorno a lui.",
+        "Mentre dormiva beatamente sognando gazzelle e praterie sconfinate, un topolino curioso e distratto stava correndo tra i cespugli.",
+        "Il topolino saltellava di qua e di là, finché per sbaglio finì dritto sulla zampa rugosa del leone.",
+        "Senza accorgersene, prese la criniera del leone per una scala di corda e cominciò a scalarla per vedere il panorama dall'alto.",
+        "Con un ruggito che fece tremare le foglie degli alberi nel raggio di un chilometro, il leone spalancò gli occhi dorati.",
+        "Con una zampa enorme e pesante come un masso, bloccò il topolino a terra.",
+        "Il povero topolino tremava come una foglia al vento, incapace di muovere nemmeno un baffo.",
+        "«Come ti sei permesso di calpestarmi la criniera e di saltarmi addosso?» tuonò il leone con voce profonda e minacciosa. «Ti schiaccerò come un insetto!»",
+        "«Oh, maestà, per favore!» pigolò il topolino con un filo di voce, giungendo le zampine anteriori. «Non farlo! Ti prego, risparmiami la vita!»",
+        "«E perché dovrei farlo?» chiese il leone, incuriosito da quel piccolo coraggioso.",
+        "«Perché un giorno, forse, potrei salvarti la vita anch'io» rispose il topolino con tutta la convinzione che aveva in corpo.",
+        "Il leone scoppiò in una risata fragorosa che scosse tutta la criniera. L'idea che un minuscolo topolino potesse salvare il re della foresta gli sembrava la barzelletta più buffa del mondo.",
+        "«Tu? Salvare me?» sorrise il leone mostrando enormi zanne bianche. «E va bene, sei così piccolo che non faresti nemmeno un boccone. Ti lascio andare». E sollevò la zampa.",
+        "Il topolino sgusciò via in un lampo, mormorando mille ringraziamenti prima di sparire nell'erba alta.",
+        "Qualche settimana dopo, mentre il leone cacciava nella boscaglia, calpestò una fune tesa nascosta tra le foglie.",
+        "Snap! Una pesante rete di corda robusta scattò all'istante, sollevando il leone da terra e appendendolo a testa in giù a un ramo robusto.",
+        "Il leone ruggì con tutta la sua rabbia, tirando la corda e cercando di mordere le maglie, ma la rete era troppo forte e resisteva a ogni sforzo.",
+        "I suoi ruggiti di rabbia e disperazione risuonarono per tutta la savana.",
+        "Per caso, il piccolo topolino passava proprio da quelle parti e riconobbe la voce del maestoso felino.",
+        "Corse verso il grande albero e vide il leone prigioniero nella rete.",
+        "«Non ti preoccupare, ci penso io!» squittì il topolino correndo su per il tronco.",
+        "Si mise subito all'opera con i suoi dentini aguzzi come rasoi, rosicchiando la corda principale con una rapidità impressionante.",
+        "Gnaw, gnaw, gnaw... Un nodo dopo l'altro, la corda spessa si spezzò.",
+        "All'improvviso, la rete cedette di colpo e il leone cadde pesantemente sull'erba morbida.",
+        "Si rimise in piedi, scosse la criniera e guardò il topolino con occhi pieni di profonda gratitudine.",
+        "«Avevi ragione, piccolo amico» mormorò il leone inchinando la testa. «Anche il più piccolo di tutti può fare grandi cose quando c'è bisogno»."
+      ],
+      "coverEmoji": "🦁",
+      "coverColors": [
+        "#5C2A1E",
+        "#8C6A4A"
+      ],
+      "study": {
+        "moralExplained": "Non bisogna mai sottovalutare nessuno in base alle sue dimensioni o alla sua forza. Chiunque può dimostrarsi prezioso e di grande aiuto nel momento del bisogno.",
+        "origin": "Una classica favola di Esopo tramandata nei secoli in centinaia di versioni illustrate per bambini in tutto il mondo.",
+        "didYouKnow": "I topi hanno denti incisivi che crescono per tutta la vita e che devono consumare rosicchiando materiali duri, il che li rende straordinari tagliatori di corde.",
+        "discussionQuestions": [
+          "Ti è mai capitato di essere aiutato da qualcuno più piccolo o più giovane di te?",
+          "In che modo possiamo dimostrare rispetto per tutti, indipendentemente da quanto grandi o forti siano?",
+          "Perché la gentilezza è una forza più grande della violenza?"
+        ]
+      },
+      "coverImage": "lion-mouse"
+    },
+    {
+      "id": "crow-pitcher",
+      "title": "Il corvo e la brocca",
+      "moral": "L'ingegno vince dove la forza non basta.",
+      "body": [
+        "Durante una calda e secca estate, quando il sole bruciava i campi e i ruscelli erano ridotti a tristi strisce di fango secco, un corvo assetato cercava disperatamente un goccio d'acqua.",
+        "Voli alti nel cielo blu, scrutava la terra alla ricerca di una pozza, di una fontana o di un secchio dimenticato.",
+        "La sua gola era riarsa, le piume sembravano polvere e ogni respiro gli bruciava come fuoco.",
+        "Finalmente, planando nel cortile di una vecchia fattoria abbandonata, il corvo scorse un oggetto cilindrico vicino a un muretto.",
+        "Era una brocca d'argilla alta e stretta, con un manico elegante ma un collo molto sottile.",
+        "Con un battito d'ali pieno di speranza, il corvo atterrò sul bordo della brocca e sbirciò dentro.",
+        "«Acqua!» gracidò felice. Sul fondo della brocca c'era dell'acqua fresca e limpida.",
+        "Il corvo allungò subito il collo e spinse il becco giù nel collo della brocca, desideroso di bere.",
+        "Ma il collo era troppo stretto e la brocca troppo profonda: per quanto si allungasse, il suo becco non riusciva ad arrivare all'acqua neanche di un millimetro.",
+        "«Oh no!» pensò disperato. «Tanta fatica per nulla».",
+        "Provò a inclinare la brocca con tutte le sue forze, spingendola con le ali e con le zampe.",
+        "La brocca era pesante come il piombo e non si mosse neppure di un centimetro.",
+        "Il corvo si fermò sul bordo, ansimando, con la mente che cercava una soluzione.",
+        "Poteva arrendersi e volare via assetato? No, un corvo intelligente non si arrende mai davanti a un problema.",
+        "Guardandosi intorno nel cortile, notò un mucchietto di sassolini rotondi e lisci lasciati dalla pioggia vicino a una pozzanghera asciutta.",
+        "Ne prese uno con il becco, volò sopra la brocca e lo lasciò cadere dentro.",
+        "Plop! Il sassolino cadde sul fondo facendo un piccolo spruzzo.",
+        "Il corvo sbirciò dentro e notò che l'acqua era salita di un minuscolo pezzetto.",
+        "«Funziona!» gracchiò entusiasta.",
+        "Prese un secondo sassolino, poi un terzo, poi un quarto, volando avanti e indietro con fatica ma senza fermarsi.",
+        "Ogni sassolino che cadeva sul fondo faceva salire l'acqua un po' più in alto nel collo stretto della brocca.",
+        "Pietra dopo pietra, con pazienza e intelligenza, l'acqua salì sempre più su.",
+        "Finché, con l'ultimo sassolino ben sistemato, l'acqua arrivò finalmente proprio all'orlo.",
+        "Il corvo assetato bevve a lungo, rinfrescandosi la gola e sentendo le forze tornare in ogni piuma.",
+        "E capì che la mente acuta e la perseveranza valgono molto più della forza bruta."
+      ],
+      "coverEmoji": "🐦",
+      "coverColors": [
+        "#1E2A4C",
+        "#4A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Quando ci troviamo di fronte a un problema difficile che sembra impossibile da risolvere, non dobbiamo arrenderci subito. Con un po' di pazienza, ingegno e tentativi intelligenti possiamo trovare la soluzione.",
+        "origin": "Una favola di Esopo che dimostra come l'intelligenza e la fisica elementare fossero osservate già millenni fa.",
+        "didYouKnow": "Studi moderni sui corvi hanno dimostrato che sono uccelli intelligentissimi, capaci di usare strumenti e risolvere problemi logici complessi esattamente come descritto nella favola.",
+        "discussionQuestions": [
+          "Ti è mai capitato di risolvere un problema difficile pensando a una soluzione creativa?",
+          "Perché è importante non arrendersi quando le cose sembrano troppo difficili?",
+          "Quali piccoli passi puoi fare quando ti trovi di fronte a un compito lungo?"
+        ]
+      },
+      "coverImage": "crow-pitcher"
+    },
+    {
+      "id": "wind-sun",
+      "title": "Il vento del nord e il sole",
+      "moral": "La gentilezza ottiene ciò che la forza non può.",
+      "body": [
+        "Un bel giorno, lassù in cielo, il Vento del Nord e il Sole iniziarono a discutere su chi dei due fosse il più forte.",
+        "Il Vento del Nord soffiava forte, gonfiando le guance e sollevando uragani che sradicavano gli alberi e sollevavano tetti.",
+        "«Io sono il più forte» tuonava il Vento con voce di tempesta. «Quando passo io, la terra trema e tutti si inchinano».",
+        "Il Sole sorrideva dolcemente, riscaldando la terra con raggi dorati e regalando vita ai fiori.",
+        "«La forza non si misura con la violenza» rispose il Sole con calma. «La vera forza sa convincere senza ferire».",
+        "Proprio in quel momento, lungo il sentiero ai piedi della collina, camminava un viaggiatore avvolto in un pesante mantello di lana scura per ripararsi dall'aria frizzante.",
+        "«Ecco la prova perfetta» disse il Vento del Nord fregandosi le mani gelide. «Vedi quel viandante con il mantello? Scommetto che sarò capace di strapparglialdosso molto più velocemente di quanto potresti fare tu».",
+        "Il Sole accettò la sfida, ritirandosi dietro una leggera nuvola bianca per osservare.",
+        "Il Vento del Nord prese un respiro immenso, gonfiò il petto e scatenò una bufera gelida.",
+        "Whooooosh! Un vento tagliente e furioso investì il viaggiatore, sollevando polvere e sferzando gli alberi.",
+        "Ma il viaggiatore, sentendo quel freddo improvviso, strinse il mantello ancora più forte intorno al corpo, abbottonandolo fino al collo e piegandosi in avanti contro le raffiche.",
+        "«Ancora più forte!» pensò il Vento, infuriato.",
+        "Soffiò bufere di neve, ululò tra i rami e scatenò gelidi mulinelli, ma più il vento soffiava furioso, più il viaggiatore si avvolgeva stretto nel suo mantello pesante, tenendolo fermo con entrambe le mani.",
+        "Alla fine, esausto, con le guance sgonfie e senza fiato, il Vento del Nord dovette ammettere la sconfitta. «Non riesco a toglierglielo di dosso».",
+        "Ora toccava al Sole.",
+        "Il Sole uscì da dietro la nuvola e mandò giù un raggio caldo, dolce e dorato che accarezzò la terra e il sentiero.",
+        "Il viaggiatore smise di chinarsi, sollevò il capo e respirò l'aria tiepida con sollievo.",
+        "Il Sole intensificò appena il suo calore, mandando una carezza luminosa che faceva cantare gli uccellini sugli alberi.",
+        "Camminando sotto quel sole delizioso, il viaggiatore cominciò a sudare.",
+        "«Che caldo improvviso» disse tra sé e sé, slacciando i primi bottoni del mantello.",
+        "Il Sole continuò a splendere con dolcezza, riscaldando l'aria intorno senza fretta.",
+        "Il viaggiatore si tolse il cappello, si asciugò la fronte con la manica e, sorridendo per la bella giornata, si tolse del tutto il pesante mantello, appoggiandolo sul braccio.",
+        "Il Vento del Nord chinò la testa, comprendendo che la gentilezza e la pazienza ottengono molto più della violenza e della prepotenza."
+      ],
+      "coverEmoji": "☀️",
+      "coverColors": [
+        "#4C3A1E",
+        "#C79A3A"
+      ],
+      "study": {
+        "moralExplained": "Se vogliamo convincere qualcuno a fare qualcosa o risolvere un conflitto, la gentilezza, l'ascolto e la persuasione funzionano sempre molto meglio delle urgenze e della forza.",
+        "origin": "Una favola classica di Esopo molto amata nelle scuole di tutto il mondo per insegnare l'empatia e la comunicazione pacifica.",
+        "didYouKnow": "Nell'antica Grecia e in molte culture antiche, i fenomeni meteorologici come il vento e il sole venivano spesso associati a divinità potenti e competitive.",
+        "discussionQuestions": [
+          "Ti è mai capitato di ottenere di più parlando con gentilezza anziché arrabbiandoti?",
+          "Perché quando qualcuno ci urla contro tendiamo a chiuderci di più in noi stessi?",
+          "In quali situazioni la dolcezza è più efficace della severità?"
+        ]
+      },
+      "coverImage": "wind-sun"
+    },
+    {
+      "id": "belling-cat",
+      "title": "Appendere il campanello al gatto",
+      "moral": "È facile proporre idee impossibili, ma realizzarle è un'altra cosa.",
+      "body": [
+        "In una vecchia casa colonica piena di scaffali polverosi e ceste di vimini, viveva una grande comunità di topi.",
+        "I topi vivevano una vita tranquilla, ma avevano un problema enorme, anzi, un problema peloso, con baffi lunghi e artigli affilati.",
+        "Un gatto nero di nome Rodolfo si aggirava furtivo per le stanze giorno e notte, catturando i topi imprudenti prima che potessero dire ciao.",
+        "Non si sentiva quasi camminare: le sue zampe vellutate non facevano alcun rumore sul pavimento di legno.",
+        "I topi vivevano nel terrore costante. Non potevano uscire dalle loro tane per cercare un pezzo di formaggio o un chicco di grano senza rischiare la vita.",
+        "Così, una notte, il vecchio capo dei topi convocò un'assemblea generale in un buco dietro la dispensa.",
+        "Tutti i topi del granaio si riunirono in silenzio, con gli occhi sbarrati dalla paura.",
+        "«Dobbiamo trovare una soluzione a questa minaccia» esordì il vecchio saggio con voce tremante. «Non possiamo continuare a vivere nascosti nel buio mentre Rodolfo ci dà la caccia uno a uno».",
+        "Ci fu un lungo momento di silenzio. Poi un topo giovane e ambizioso fece un passo avanti.",
+        "«Ho io la soluzione perfetta!» squittì con entusiasmo, scuotendo la coda. «Il problema principale è che il gatto si muove di soppiatto senza fare rumore. Se sapessimo quando arriva, potremmo scappare in tempo».",
+        "«È vero! Ma come fare?» chiesero gli altri in coro.",
+        "«Dobbiamo appendere un campanello rumoroso al collo del gatto!» esclamò il giovane topo. «Così, ogni volta che Rodolfo farà un passo, il campanello suonerà *din don*, e noi avremo tutto il tempo per rifugiarci nelle nostre tane!»",
+        "L'idea sembrò straordinaria. Tutti i topi scoppiarono in un applauso entusiasta, saltando di gioia e abbracciandosi.",
+        "«Che idea geniale!» esclamavano. «Il giovane topo è un genio! Problema risolto!»",
+        "Il vecchio topo saggio ascoltò in silenzio, lasciando che l'entusiasmo si attenuasse un poco.",
+        "Poi prese la parola, battendo la zampa per fare silenzio.",
+        "«L'idea del campanello è eccellente» disse con calma. «Ma c'è una piccola domanda che vorrei fare a tutti voi».",
+        "I topi si fermarono, guardandolo con curiosità.",
+        "«Chi di noi... metterà il campanello al collo del gatto?»",
+        "Nella sala calò un silenzio di tomba. Più nessuno saltava, più nessuno esultava.",
+        "Il topo giovane che aveva proposto l'idea abbassò lo sguardo sulle proprie zampe, arrossendo.",
+        "Nessuno dei topi presenti aveva il coraggio di avvicinarsi a Rodolfo, figurarsi ad appendergli un campanello al collo.",
+        "E così capirono che inventare un bel piano è facile, ma trovare chi lo mettesse in pratica era tutta un'altra storia."
+      ],
+      "coverEmoji": "🐈",
+      "coverColors": [
+        "#2A2A4C",
+        "#5A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Dire cosa bisognerebbe fare è molto facile, ma trovare il modo coraggioso e concreto per farlo è la vera sfida della vita.",
+        "origin": "Una favola di Esopo che ci insegna a valutare la fattibilità delle nostre idee prima di celebrarle.",
+        "didYouKnow": "I gatti sono predatori notturni straordinari dotati di cuscinetti morbidi sotto le zampe che attutiscono ogni rumore durante la caccia.",
+        "discussionQuestions": [
+          "Ti è mai capitato di avere una grande idea ma di non sapere come realizzarla?",
+          "Perché a volte è più facile parlare che agire?",
+          "Come possiamo trasformare i bei progetti in azioni concrete?"
+        ]
+      },
+      "coverImage": "belling-cat"
+    },
+    {
+      "id": "wolf-crane",
+      "title": "Il lupo e la gru",
+      "moral": "Non aspettarti ricompense quando aiuti chi non ha cuore.",
+      "body": [
+        "C'era una volta un lupo ingordo e sbrigativo che, durante un banchetto solitario con una preda appena catturata, mangiò così in fretta da ingoiare un grosso osso appuntito.",
+        "L'osso gli si conficcò in mezzo alla gola, bloccandosi per lungo verso il basso.",
+        "Il lupo non riusciva né a ingoiarlo né a sputarlo fuori. Gli faceva malissimo a ogni respiro e non poteva nemmeno ululare.",
+        "Con gli occhi pieni di lacrime e il respiro affannato, il lupo corse per il bosco alla ricerca di qualcuno che potesse aiutarlo.",
+        "Incontrò una volpe, ma questa scappò via spaventata dai suoi versi strani.",
+        "Incontrò un tasso, ma il tasso si rintanò nella sua tana senza ascoltarlo.",
+        "Alla fine, arrivato vicino alle rive di un fiume tranquillo, il lupo vide una gru dal collo lungo ed elegante che camminava nell'acqua bassa alla ricerca di rane.",
+        "Il lupo si precipitò da lei, facendo cenni disperati con la testa e aprendo la bocca il più possibile.",
+        "«Per favore, amica gru!» gracchiò il lupo con voce strozzata. «Ho un osso in gola che mi sta soffocando. Il tuo becco è così lungo e sottile: se mi salvi la vita estraendolo, ti darò una ricompensa favolosa!»",
+        "La gru si fermò a guardarlo con i suoi occhi intelligenti e prudenti.",
+        "Sapeva bene che i lupi non mantengono le promesse e che fidarsi di un animale feroce è molto pericoloso.",
+        "Ma vedendo il povero animale soffrire così tanto, la compassione ebbe la meglio.",
+        "«Va bene» disse la gru con voce calma. «Aprirai la bocca più che puoi e starai fermo immobile».",
+        "Il lupo spalancò le fauci enormi mostrando zanne minacciose, ma cercò di rimanere rigido come un tronco d'albero.",
+        "La gru infilò il suo lungo becco sottile direttamente nella gola profonda del lupo.",
+        "Con un colpo rapido e preciso, afferrò l'osso appuntito e lo tirò fuori, liberando il lupo all'istante.",
+        "Il lupo tossì un paio di volte, scosse la testa e si accorse che il dolore era completamente scomparso.",
+        "Fece un grande respiro e sorrise con aria furba, facendo schioccare i denti.",
+        "La gru, ritirando il collo, lo guardò in attesa.",
+        "«E la mia ricompensa?» chiese la gru con garbo.",
+        "Il lupo scoppił in una risata roca, mostrando i denti aguzzi.",
+        "«Ricompensa?» ghignò il lupo impertinente. «Ti sei infilata con la testa dentro la bocca di un lupo affamato e ne sei uscita viva con la testa ancora attaccata alle spalle. Questa non ti sembra la più grande ricompensa del mondo? Adesso sparisci prima che cambi idea!»",
+        "La gru aprì le ali e spiccò il volo, capendo che aiutare chi non ha gratitudine è fatica sprecata."
+      ],
+      "coverEmoji": "🦢",
+      "coverColors": [
+        "#2A3A2A",
+        "#4A6A4A"
+      ],
+      "study": {
+        "moralExplained": "Anche quando facciamo del bene, dobbiamo essere consapevoli di con chi abbiamo a che fare. Aiutare le persone sleali o malvagie spesso non porta alcuna gratitudine.",
+        "origin": "Una favola di Esopo che mette in guardia contro la generosità mal riposta verso chi non conosce la lealtà.",
+        "didYouKnow": "Le gru hanno colli lunghissimi e flessibili che permettono loro di catturare pesci e piccoli animali nell'acqua profonda.",
+        "discussionQuestions": [
+          "È sempre giusto aiutare tutti, anche chi non si comporta bene?",
+          "Come possiamo capire se una persona merita la nostra fiducia?",
+          "Ti è mai capitato di fare un favore a qualcuno che non ti ha nemmeno detto grazie?"
+        ]
+      },
+      "coverImage": "wolf-crane"
+    },
+    {
+      "id": "town-country-mouse",
+      "title": "Il topo di città e il topo di campagna",
+      "moral": "Un pasto semplice in pace è meglio di un banchetto nella paura.",
+      "body": [
+        "C'era una volta un topo che viveva in una comoda tana scavata sotto le radici di un grande albero in aperta campagna.",
+        "La sua casa profumava di terra bagnata, fieno dolce e radici fresche.",
+        "Il topo di campagna conduceva una vita semplice ma serena: mangiava semi di grano profumati, bacche rosse e radici tenere, bevendo acqua fresca da un ruscello gorgogliante.",
+        "Un giorno, un suo vecchio cugino che viveva in una grande città andò a trovarlo.",
+        "Il topo di campagna accolse il cugino con grande gioia, imbandendo la tavola con le migliori provviste della sua dispensa: chicchi d'orzo scelti, noci croccanti e un pezzetto di radice dolce.",
+        "Il topo di città guardò il cibo con aria disgustata e un po' snob.",
+        "«Caro cugino» disse scuotendo la testa con compatimento. «Come fai a vivere in questo posto così solitario e povero? Questa vita da formica non fa per te!»",
+        "Il topo di campagna lo guardò incuriosito. «Cosa intendi dire?»",
+        "«Vieni a trovarmi in città e vedrai che cos'è la vera vita!» esclamò il topo di città. «Ti farò assaggiare formaggi deliziosi, dolci raffinati, cioccolata e frutta candita. Vogliamo mettere la mia ricchezza con queste tue radici polverose?»",
+        "Il topo di campagna, affascinato dai racconti del cugino, decise di accettare l'invito.",
+        "Così, i due topi partirono insieme, camminando lungo i sentieri fino a raggiungere una magnifica villa di città.",
+        "La cucina della villa era immensa, sfarzosa e profumava di burro, formaggio stagionato e miele.",
+        "Sul tavolo della sala da pranzo c'erano i resti di un banchetto luculliano: fette di formaggio pregiato, biscotti dorati, fichi secchi e torte alla crema.",
+        "«Ecco qua!» esclamò il topo di città. «Goditi la vita come i veri signori!»",
+        "I due topi salirono sulla tavola e iniziarono a mangiare leccornie deliziose che il topo di campagna non aveva mai neppure sognato.",
+        "Ma proprio mentre stavano gustando un pezzo di torta, la porta della sala si aprì di scatto con un tonfo.",
+        "Bang! Un enorme gatto nero entrò nella stanza miagolando ferocemente.",
+        "I due topi saltarono giù dalla tavola terrorizzati e fuggirono di corsa, cercando disperatamente un buco dove nascondersi nel buio.",
+        "Il cuore batteva così forte nel petto del topo di campagna che sembrava volesse scoppiare.",
+        "Dopo lunghi minuti di paura silenziosa, il gatto se ne andò e i topi riemersero dal loro nascondiglio.",
+        "«Vieni, torniamo a mangiare» disse il topo di città con nonchalance. «È stato solo un piccolo spavento».",
+        "«No, grazie» rispose il topo di campagna raccogliendo in fretta i suoi piccoli bagagli. «Preferisco le mie radici tranquille e la mia casetta sotterranea alla tua ricchezza piena di paura».",
+        "E quella stessa notte tornò nella sua campagna, felice e sereno."
+      ],
+      "coverEmoji": "🐁",
+      "coverColors": [
+        "#3A2A4C",
+        "#7A5A8C"
+      ],
+      "study": {
+        "moralExplained": "La ricchezza e il lusso non valgono nulla se si vive nella paura costante. Una vita semplice vissuta in pace e sicurezza è molto più preziosa di un banchetto spaventoso.",
+        "origin": "Una celebre favola di Esopo reinterpretata da scrittori di tutto il mondo, tra cui il favolista francese La Fontaine.",
+        "didYouKnow": "I topi di campagna vivono all'aperto nutrendosi di semi e piante selvatiche, mentre i topi domestici trovano rifugio nelle case dove c'è cibo abbondante ma anche molti più pericoli.",
+        "discussionQuestions": [
+          "Preferisci avere molte cose ma vivere con l'ansia, oppure avere l'essenziale ma sentirti tranquillo?",
+          "Cosa significa per te sentirti davvero a casa e al sicuro?",
+          "Perché la tranquillità della mente vale più dei beni materiali?"
+        ]
+      },
+      "coverImage": "town-country-mouse"
+    }
+  ]
+}

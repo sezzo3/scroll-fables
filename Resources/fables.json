@@ -1,0 +1,486 @@
+{
+  "meta": {
+    "source": "Adapted from public-domain translations of Aesop's Fables, incl. 'The Aesop for Children' (Rand McNally, 1919), illustrations by Milo Winter (public domain, USA).",
+    "note": "Extended bedtime-length retellings (v1.1). Public-domain source material; study facts human-verified 2026-11-22."
+  },
+  "fables": [
+    {
+      "id": "fox-grapes",
+      "title": "The Fox and the Grapes",
+      "moral": "It is easy to despise what you cannot get.",
+      "body": [
+        "One golden afternoon, a young fox with an empty belly and a very full head of confidence came trotting along the hedge at the edge of a vineyard.",
+        "He had been walking since morning, and his tummy was rumbling so loudly that the rabbits ahead of him heard him coming.",
+        "The vines stretched away in tidy green rows, and hanging from the wooden frame overhead — plump, purple and shining in the sunshine was the biggest bunch of grapes he had ever seen in his whole life.",
+        "The fox stopped. He sniffed. His mouth began to water so much he had to swallow twice. “Well, well,” he said to himself.",
+        "“Lunch has kindly arranged itself above my head. How thoughtful of the world.” He licked his lips and began to plan, because a clever fox always plans first.",
+        "Or so he told himself. He had a whole speech ready, too, in case anyone asked how he intended to reach them.",
+        "Foxes often do.",
+        "He backed up two little steps, wiggled his haunches, and took a running leap. Up he went — and his paws snapped shut on nothing but warm afternoon air.",
+        "The lowest bunch of grapes hung a full nose-length above his very best jump. He landed in the dust with a thump, and sat there blinking, with a leaf on one ear.",
+        "“That hardly counts,” he muttered, shaking the dust from his coat. “I wasn’t properly warmed up.” He trotted twenty paces back this time, took a longer run, and sprang with all his might.",
+        "He scattered leaves. He bent a low branch. He even scrambled up the frame post and leapt from the very top of it and came down in a tangle of vines with a grape-leaf stuck on each ear, looking like a very embarrassed salad.",
+        "Somewhere behind the hedge, a blackbird made a small snuffly noise that might have been a sneeze.",
+        "On the fence post nearby, the blackbird had been watching the whole performance with her head tipped to one side.",
+        "“Lovely dancing,” she said politely. “Are the grapes heavy, or are you heavy?” “I am resting,” snapped the fox, with as much dignity as a fox can manage while lying flat in a hedge.",
+        "“Very wise,” said the blackbird. “Resting is important work.”",
+        "But he got up, and he tried again. He jumped until his legs wobbled. He jumped until his tongue hung out, dry as a biscuit.",
+        "He stood on his tiptoes and stretched until every muscle trembled — and still the grapes hung above him, cool and purple and calm, not one inch closer.",
+        "Grapes, of course, cannot laugh. But if grapes could laugh, those grapes would have been giggling. A bee went by, busy and unimpressed, and the sun slipped a little lower.",
+        "Still the fox jumped.",
+        "At last the fox stopped. He sat down in the dust, caught his breath, and did something far easier than jumping: he decided he had never wanted the grapes at all.",
+        "He straightened his whiskers. He smoothed his tail. Then he turned away — slowly at first, and then with his nose lifted so high he nearly toppled over backwards.",
+        "The blackbird, watching, said nothing at all — which, from a blackbird, said quite a lot.",
+        "“Sour!” he announced loudly, so the whole vineyard could hear. “Sharp, shrivelled, unpleasant things. Sour as a bucket of nettles.",
+        "I wouldn’t eat one to save my life. I never wanted them — not for a single moment.” And off he trotted, hungry still, telling himself he had won the day",
+        "While behind him the grapes hung in the sunshine, sweeter than anything he would taste all day, sour only in the story the fox told on the way home."
+      ],
+      "coverEmoji": "🦊",
+      "coverColors": [
+        "#3E2A5C",
+        "#7A4A8F"
+      ],
+      "study": {
+        "moralExplained": "When we fail at something, it stings less to decide we never wanted it. Psychologists call this 'sour grapes' — pretending to dislike what we couldn't have. Spotting this habit in ourselves is the first step to honestly trying again.",
+        "origin": "One of Aesop's best-known fables, told in Greece over 2,500 years ago. The phrase 'sour grapes' in English comes straight from this story.",
+        "didYouKnow": "The French writer La Fontaine retold this fable in 1668 — in his version the fox declares the grapes 'too green' and not worth having.",
+        "discussionQuestions": [
+          "Have you ever said you didn't want something after finding out you couldn't have it?",
+          "What could the fox have done differently instead of giving up?",
+          "Why is it hard to say 'that was too tricky for me' out loud?"
+        ]
+      },
+      "coverImage": "fox-grapes"
+    },
+    {
+      "id": "boy-wolf",
+      "title": "The Boy Who Cried Wolf",
+      "moral": "Nobody believes a liar, even when he tells the truth.",
+      "body": [
+        "On a green hill above a little village lived a shepherd boy, whose job it was to watch the sheep — all day, every day, while the grown-ups worked in the fields below.",
+        "It was a good job for someone who loved the sky, because there was plenty of sky, and plenty of grass, and plenty of time to think.",
+        "The boy knew every sheep by name. There was old Cloud, who always walked last; Parsley, who ate anything green, including things that were not really food; and the twins, who never once agreed about anything.",
+        "He counted them a hundred times a day, and they always came to the same number, and nothing else ever, ever happened.",
+        "It was, everyone agreed, the safest hill in the whole valley — which is exactly why nobody worried about wolves there.",
+        "And that was the trouble. Watching sheep is quiet work, and quiet work can make an itchy sort of boredom.",
+        "One bright morning the boy lay on his back, watched a cloud shaped exactly like nothing at all, and had an idea that seemed terribly funny at the time.",
+        "He cupped his hands around his mouth and shouted with all his might: “Wolf! Wolf! A wolf among the sheep!”",
+        "Down in the village, hammers dropped. Rakes clattered. Up the hill came the farmers, running and puffing, pitchforks swinging, one of them with his boots on the wrong feet.",
+        "And what did they find? The boy folded double with laughter, and thirty sheep calmly chewing grass, and not one wolf anywhere at all.",
+        "The boy laughed until the tears came, and the sheep, who had seen it all before, went on chewing.",
+        "“There’s no wolf!” they grumbled. “It isn’t funny,” they warned. But the boy wiped his eyes and promised, hand on heart, that it had only been a joke and would only ever happen once.",
+        "The farmers tramped grumbling back down the hill. And the very next morning — bored again — the boy took an enormous breath: “Wolf!",
+        "WOLF!” And up they came again, hot and bothered and cross, and again there was no wolf, and again the hillside rang with his laughing.",
+        "The villagers had a name for the trick now, and they went back to their work twice as fast.",
+        "On the third day, the boy was dozing under his favourite tree when all the sheep stopped chewing at once.",
+        "A grey shadow slipped out of the woods — a real wolf this time, thin and quick, with hungry eyes.",
+        "The boy leapt up and screamed louder than he had ever screamed in his life: “Wolf! WOLF! Please — a REAL wolf this time!",
+        "Help me, help the sheep, help!”",
+        "The villagers heard him from the fields below. They looked up at the hill. They shook their heads and carried on working.",
+        "“Playing his trick again,” they said. “Twice was plenty; three times is a habit.” “We have crops to bring in.” And not one of them came",
+        "Which was exactly what the boy’s jokes had taught them to do. Even the old shepherd who had given him the job stayed where he was, shaking his head slowly.",
+        "What happened on the hill that afternoon, the boy never said, and no one ever asked. When evening fell he walked down alone, small and slow, and he never told a lie about a wolf again.",
+        "He had learnt, in the hardest way there is, what it costs to lose the trust of the people who count on you",
+        "For words are like coins: spend them on tricks, and you will have none left when you truly need them."
+      ],
+      "coverEmoji": "🐺",
+      "coverColors": [
+        "#1E3A4C",
+        "#3E7A8C"
+      ],
+      "study": {
+        "moralExplained": "Trust is built slowly, in small moments of honesty, and one lie can spend it all. When people stop believing your words, even your true warnings go unheard.",
+        "origin": "Told in ancient Greece and collected with Aesop's fables. It has been a staple of classrooms for over two thousand years.",
+        "didYouKnow": "This fable has been told in English since Caxton's translation of 1484, but the idiom \"cry wolf\" is only recorded from the early 1800s.",
+        "discussionQuestions": [
+          "Why didn't the villagers come the third time?",
+          "Has a joke ever gone too far and upset someone? What happened?",
+          "How do you rebuild trust after it has been broken?"
+        ]
+      },
+      "coverImage": "boy-wolf"
+    },
+    {
+      "id": "tortoise-hare",
+      "title": "The Tortoise and the Hare",
+      "moral": "Slow and steady wins the race.",
+      "body": [
+        "There was once a hare who was fast and knew it. He zoomed across the meadow every morning just to show off, scattering the chickens, skimming over the dew, and boasting to anyone who would listen — and quite a few who wouldn’t.",
+        "“Fastest ears in the valley!” he would cry. “Fastest tail, fastest whiskers, fastest everything. Born in a blink, me.”",
+        "One bright morning he found a tortoise plodding along the lane, carrying her house on her back, going about her business at exactly one speed.",
+        "The hare sat down in the grass and laughed until he had to hold his sides. “You’re the slowest creature I know!” he gasped.",
+        "“A snail could beat you. A cloud is beating you. Why bother moving at all?”",
+        "The tortoise stopped. She thought for a long moment — tortoises never rush a good thought. At last she said, quietly and clearly: “Then race me.",
+        "This afternoon. From the great oak to the millpond.” The hare’s ears stood straight up. “You? Race ME?” “Every creature in the meadow may watch,” said the tortoise.",
+        "“We start when the owl calls.”",
+        "By afternoon the whole meadow had come to watch. The fox marked out the course with pine cones.",
+        "Old friends gathered all along the route — the duck at the stile, the frogs at the ditch, the field mice in a row on the fence",
+        "And the owl fluffed herself up on the highest branch to be the judge. At “Go!” the hare was gone in a streak of brown fur — round the bend, over the stile, out of sight before the echo of the word had finished.",
+        "The tortoise put one foot forward. Then the other. Then the first one again. On she went, the same steady step, past the daisies, past the surprised frogs, past her own front door (it was on her back, so she passed it rather often).",
+        "She did not look up. She did not slow down. She simply kept her little legs moving, one after the other, like a story that will not be hurried to its end.",
+        "Far ahead, the hare looked back and saw nobody coming at all. The sun was warm. The grass was soft.",
+        "A butterfly drifted past, in no hurry either. “I could nap for an hour,” he yawned, “and still win by a mile.",
+        "Perhaps two.” And he curled up under an oak tree in a patch of sunshine, asleep almost before he had finished the sentence.",
+        "His ears flopped over his eyes, and his dreams were full of cheering.",
+        "Step by step, the tortoise came up the lane. Step by step she passed the great oak, where a brown shape lay sleeping in the clover — and the sleeping hare never stirred.",
+        "Step by step she went down the hill, through the gate, past the duck, past the frogs Across the finish line at the millpond, where the whole meadow was waiting to cheer her",
+        "And cheer they did, loud enough to wobble the pond.",
+        "The cheering woke the hare with a jolt. He tore down the hill faster than he had ever run in his life, his ears flat, his feet barely touching the grass",
+        "But he arrived only in time to see the tortoise pull her head slowly into her shell, warm and victorious, and to hear the owl say what everyone was already thinking",
+        "That going fast means nothing at all if somewhere along the way, you simply stop."
+      ],
+      "coverEmoji": "🐢",
+      "coverColors": [
+        "#234C2A",
+        "#5C8F4A"
+      ],
+      "study": {
+        "moralExplained": "Consistent effort beats bursts of talent that quit halfway. The hare was faster, but the tortoise kept moving while the hare stopped — showing up every day is a superpower.",
+        "origin": "From the ancient Greek collection of Aesop's fables, and one of the most retold stories in the world — from Aesop to cartoons.",
+        "didYouKnow": "A real tortoise named Bertie holds the Guinness World Record as the fastest tortoise — in 2014 he sprinted at 0.28 metres per second, still far slower than a hare.",
+        "discussionQuestions": [
+          "What is something you got better at by practising a little every day?",
+          "Why do you think the hare stopped for a nap?",
+          "When is it smart to go slowly instead of fast?"
+        ]
+      },
+      "coverImage": "tortoise-hare"
+    },
+    {
+      "id": "ant-grasshopper",
+      "title": "The Ant and the Grasshopper",
+      "moral": "Prepare today for the needs of tomorrow.",
+      "body": [
+        "All through the long green summer, the ants of the meadow marched in a busy line. Out to the wheat fields in the morning, home to the storehouse by evening, each one carrying a grain of wheat heavier than herself.",
+        "They followed a little dusty road of their own making, past the clover, under the daisy leaves, and not one of them ever seemed tired.",
+        "Busy, perhaps. Tired, never. In the storehouse, the grain rose steadily up the walls, sack by sack, like a slow golden tide.",
+        "In the shade of a briar bush nearby lived a grasshopper with a fiddle. He was long-legged, easygoing, and magnificently musical, and he played from breakfast until the stars came out.",
+        "His favourite audience was the ants — he liked to imagine them humming along as they marched.",
+        "“Why work so hard?” he called one blazing afternoon, leaning back on a tall stem between tunes. “The sun is shining, the corn is sweet, and the whole meadow is a dance floor!",
+        "Put down that great heavy grain and dance with me. There — one, two, three!” And he danced a little jig, just to show how easy it was.",
+        "Two ants politely said no thank-you. One ant tapped a foot in time with the music, then remembered herself and carried on.",
+        "“We are storing food for winter,” said the lead ant, without stopping — though she did smile. “When the cold comes, the fields will be empty, and the snow will close the roads.",
+        "You should store some too, neighbour. There is still time.”",
+        "“Winter!” The grasshopper laughed so much he fell off his stem. “Winter is ages away, and summer is NOW.",
+        "The meadow is my storehouse and the sunshine is my supper!” And he fiddled louder than ever, while the ants marched on below him, grain by patient grain.",
+        "The ants did not answer, because ants answer with work — though a very small ant at the back of the line did look up and wave.",
+        "The summer ended, as summers do, the way a song ends. First the wind turned cool, then the leaves turned gold, then one grey morning the fields stood frost-covered and bare, and the little roads of the meadow filled with snow.",
+        "The grasshopper played his best tune to an empty field, and it sounded different, somehow, without the sunshine.",
+        "Indoors, the ants heard the wind changing its voice and nodded to one another: everything they had carried was about to earn its keep.",
+        "He searched for food all day — under leaves, along hedges, in every hollow he knew — and found nothing but cold.",
+        "Shivering, hungry, and very sorry for himself, he shuffled through the snow to the ants’ snug door and knocked, with his fiddle under his arm and his chin tucked into his chest.",
+        "The snow squeaked under his feet, and the wind kept stealing what little warmth he had.",
+        "The ants opened the door. They were kind — kinder than he deserved, they said, but ants are practical about second chances.",
+        "They brought him in from the cold, shared their storehouse supper. Let him sit close to the fire, where it was warm and smelled of grain and summer, while the wind howled politely outside, where wind belongs.",
+        "Nobody mentioned the fiddle; the fiddle had come indoors, and that was enough.",
+        "And the grasshopper, watching the grain on the shelves and feeling the warmth creep back into his toes, made a promise to himself about next summer",
+        "A little work between the tunes — some carrying, some storing, some helping. So that when the music stopped next winter, it would only ever be because he wanted it to.",
+        "And that is how the meadow came to have two things every winter after: a full storehouse, and a fiddle playing softly above it."
+      ],
+      "coverEmoji": "🐜",
+      "coverColors": [
+        "#4C3A1E",
+        "#8C7A4A"
+      ],
+      "study": {
+        "moralExplained": "Small efforts saved up today protect us from hard times tomorrow. The ants weren't working because they loved labour — they were trading summer comfort for winter safety.",
+        "origin": "One of Aesop's oldest fables, told across Greece, and famously retold by Jean de la Fontaine in France and Ivan Krylov in Russia.",
+        "didYouKnow": "Older Greek versions of this fable were even harsher — the ants told the grasshopper to dance all winter, since he fiddled all summer. The kinder ending was added later.",
+        "discussionQuestions": [
+          "What does 'saving for winter' mean in our family?",
+          "Can you think of a time preparing early made something easier?",
+          "Is it wrong to play, or is it about balancing play and work?"
+        ]
+      },
+      "coverImage": "ant-grasshopper"
+    },
+    {
+      "id": "lion-mouse",
+      "title": "The Lion and the Mouse",
+      "moral": "A kindness is never wasted.",
+      "body": [
+        "Deep in the golden savannah, where the wind combs the tall grass into long silver waves, the lion — king of everything he could see had found a shady rock and fallen into a royal sleep. His paws twitched with dreams. His great mane rose and fell like a sun-warmed cloud.",
+        "When the lion slept, the whole land seemed to sleep with him. A beetle tiptoed past his ear, and even the beetle tiptoed quietly, out of respect.",
+        "Along came a mouse, hurrying home with a mouthful of seeds for her family, taking the shortest path she knew — which happened to run straight over the lion’s great paw.",
+        "She skittered across it in three heartbeats, and the last heartbeat woke him up. The lion’s ear flicked.",
+        "The lion’s nose wrinkled. The world, as the mouse knew it, was about to become very large indeed.",
+        "One amber eye snapped open. Before the mouse could squeak, a paw the size of a door came down — and pinned her tail, quite gently, to the ground.",
+        "“Well, little one,” rumbled the lion, in a voice like faraway thunder, “you have chosen a strange sort of bridge to cross.”",
+        "“Please!” squeaked the mouse, as ferociously as a mouse can squeak. “Forgive me — it was an accident, I promise.",
+        "I was hurrying home to my babies. Let me go — and one day, I promise you, I will help you.",
+        "Somehow. I will!” It is a terrible thing, being small at the wrong moment.",
+        "The lion roared with laughter that shook the leaves off the trees. “You? Help ME? Little one, I am the king of the savannah.",
+        "I have a hundred helpers, teeth like daggers, and a roar that tidies the whole plain at suppertime.",
+        "What could a mouse ever do for a lion?” But he was in a good mood that morning, and it amused him to be generous",
+        "So he lifted his great paw, and away shot the mouse, faster than she had ever run in her life.",
+        "Weeks passed, warm and uneventful. Then one morning, deep roars echoed across the grass — not hunting roars, not kingly roars.",
+        "Frightened, trapped roars. The lion had wandered a little too close to a hunters’ camp while chasing his breakfast, and now lay tangled in a net of heavy ropes.",
+        "The more he struggled, the tighter the ropes pulled, until the king of everything he could see could not move so much as a whisker.",
+        "The mouse heard him from far away — for a lion’s trapped roar carries, and a friend’s ear carries further.",
+        "She raced across the plain with her heart going like a drum, found the great cat tied down like a parcel",
+        "Got straight to work with the only tools she had: two sharp teeth and endless patience. Other animals had heard the roars too, but they had all found important things to look at elsewhere.",
+        "The mouse had not.",
+        "One strand. Then another. Then a whole knot gave way with a snap. She gnawed and gnawed, pausing only to say “hold still, Your Majesty,” until at last the net fell open all at once, and the lion stepped out into the sunshine, free.",
+        "All down the plain the grass seemed to stand a little taller, and the wind carried the news along",
+        "The king was free, and the smallest creature in the savannah had set him loose.",
+        "“You laughed at me once,” said the mouse, wiping her whiskers. “You asked what a mouse could ever do for a lion.",
+        "Now you know.” And the lion, king of everything he could see, bowed his great head low to say thank you",
+        "For he had learnt something no king expects to learn: that the size of a friend has nothing to do with the size of the help they bring."
+      ],
+      "coverEmoji": "🦁",
+      "coverColors": [
+        "#5C2A1E",
+        "#8C6A4A"
+      ],
+      "study": {
+        "moralExplained": "No act of kindness is too small to matter, and no friend is too small to help. Strength and size are not the same as importance — everyone has something to give.",
+        "origin": "An ancient Greek fable from Aesop's collection — one of the most famous of all, retold for over 2,000 years.",
+        "didYouKnow": "A version of this fable was written down in ancient Egypt on a papyrus nearly 2,000 years ago — one of the oldest storybooks we know.",
+        "discussionQuestions": [
+          "When has someone small or young helped you in a big way?",
+          "Why did the lion laugh at the mouse's promise?",
+          "What is one kind thing you could do this week with no reward expected?"
+        ]
+      },
+      "coverImage": "lion-mouse"
+    },
+    {
+      "id": "crow-pitcher",
+      "title": "The Crow and the Pitcher",
+      "moral": "Little by little does the trick.",
+      "body": [
+        "A crow had been flying since dawn — over hills, over rivers, over the whole baked-brown countryside — following her nose wherever the wind smelled of water.",
+        "By midday her wings ached, her feathers drooped, and her throat was as dry as a stone left in the sun.",
+        "She wanted one thing in all the world, and that thing was a long drink of cool, clear water.",
+        "She had tried the river (too far), the stream (too crowded with frogs), and the water butt at the farm (empty since spring).",
+        "Then she spotted it, glinting on a garden wall: a tall pitcher, with something dark and cool shining at the bottom.",
+        "Water! She landed on the rim at once, stretched her neck down, down, down — and stopped. The water sat far below, barely a cupful, deep in the shadow at the bottom.",
+        "Her beak could not reach it — not nearly, not with stretching, not even with hoping.",
+        "She tried everything a thirsty bird could think of. She tipped the pitcher an inch — but it was far too heavy to tip further.",
+        "She flapped one wing over the top, stirring up nothing but warm, dry air. She stuck her head in as far as it would go and came out sneezing, with a drop of water on her nose that she could not reach to taste.",
+        "Thirsty work, all this trying; and with every idea she used up, she grew thirstier still. A fat pigeon watching from the roof suggested flying lower.",
+        "The crow thanked her politely, and did not.",
+        "She was just about to give up and fly on, thirstier and sadder than before, when her eye caught something on the ground below: a little heap of pebbles beside the wall",
+        "Smooth, round, and exactly the right size for a crow’s beak. She looked at the pebbles. She looked at the pitcher.",
+        "She looked at her own tired feet. And then, slowly, a clever thought began to hatch inside her quick head.",
+        "The idea sat up, looked around, and stretched its wings.",
+        "She picked up one pebble and dropped it into the pitcher. Plip. She fetched another. Plip. Another. Plip.",
+        "It seemed such a small thing to do about such a big thirst, and nothing appeared to happen at all.",
+        "It would have been so easy to stop — to decide the whole idea was silly, and fly away thirsty.",
+        "But she did not stop. Crows are famous for sticking at things, and this crow was famous for it even among crows.",
+        "“One more pebble,” she told herself firmly, whenever the thought of giving up came tapping. “Then one more after that.”",
+        "And then — slowly at first, so slowly you might almost miss it — the water began to rise. First an inch, hiding the shoulders of the pebbles.",
+        "Then deep enough to catch the reflection of the sky. Then, with one more plip, high enough to drink at last.",
+        "Up came the water, patient as morning.",
+        "The crow drank slowly and deeply, coolness washing the whole dusty day away. Then she looked at the great pile of pebbles she had moved, one single pebble at a time",
+        "At the water sitting politely at the top where she could reach it, and she felt extremely pleased with herself, proofe had been nothing. A whole pitcher of pebbles had been everything. She flew off on the cooling evening air, leaving behind a strange little tower of stones",
+        "And proof, for anyone who cares to notice, that where strength fails and reach falls short, patience and a clever idea can carry the day."
+      ],
+      "coverEmoji": "🐦",
+      "coverColors": [
+        "#1E2A4C",
+        "#4A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Big problems are solved by small steps repeated patiently. When one tool doesn't work, look around — a different approach may be lying right beside you.",
+        "origin": "One of Aesop's fables from ancient Greece — and one of the few fables science has proved true: crows really do solve problems like this.",
+        "didYouKnow": "In experiments, real crows and rooks drop stones into tubes of water to reach floating food — exactly like the fable, choosing heavy sinking objects over light floating ones.",
+        "discussionQuestions": [
+          "What is a problem you solved one small step at a time?",
+          "Why didn't the crow give up after the first pebble?",
+          "Can you think of a time trying a different idea worked better than trying harder?"
+        ]
+      },
+      "coverImage": "crow-pitcher"
+    },
+    {
+      "id": "wind-sun",
+      "title": "The North Wind and the Sun",
+      "moral": "Gentleness wins where force fails.",
+      "body": [
+        "High above the world, where the clouds drift past like lazy sheep, the North Wind and the Sun were having one of their arguments.",
+        "They had argued about fog, about dew, about the best colour for sunsets, and about who should get the morning.",
+        "This time, as usual, the argument was about which of the two was stronger.",
+        "“I am stronger, obviously,” boomed the North Wind, puffing himself up until the clouds scurried away. “I blow roofs off houses!",
+        "I bend great trees double! I send ships racing across the sea with their sails full of me!",
+        "Everything runs and hides when I arrive.”",
+        "“And I ripen every field of corn from here to the mountains,” said the Sun calmly, in his warm, slow voice.",
+        "“I wake the birds, I colour the fruit, I dry the morning dew from every spider’s web.",
+        "Force is loud, friend Wind. Warmth is quiet. And quiet is stronger than you think.”",
+        "They might have argued all year. But just then, far below, a traveller came walking down a long road, whistling as he went. His big warm coat was buttoned up to his chin, for there was a sparkle of autumn in the air and he had dressed for it.",
+        "“There is our contest,” said the Sun. “Whoever can make that man take off his coat is the stronger.",
+        "You first, Wind — and try not to break anything.”",
+        "The North Wind drew himself up, gathered every gust he owned, and BLEW — a howling, freezing blast that rattled the fences, flattened the grass, and sent the leaves flying like startled birds.",
+        "The traveller staggered, grabbed his hat, gasped — and wrapped the coat tighter than ever, hunching his shoulders against the cold.",
+        "“Brrr! What a day!” he shouted into the wind, and buttoned up another button.",
+        "The Wind blew harder. Harder still. He blew until his cheeks ached and the dust ran along the road in little racing rivers.",
+        "He put his whole stormy self into one enormous final gust. And the traveller only bent double, tucked his chin down, gripped his coat with both hands, and pushed stubbornly on into the weather.",
+        "At last the Wind ran out of breath entirely and sat wheezing at the edge of the sky, and the coat was still firmly on.",
+        "In fact, it was fastened more firmly than it had been all day.",
+        "Then the Sun stepped out from behind a small cloud. He did not shout. He did not blow.",
+        "He simply shone — gently at first, like morning, then warmer, like noon, until the whole road glowed and the sparrows came out to sing.",
+        "The chill melted out of the air, and the road began to smell of warm dust and clover.",
+        "The traveller stopped. He mopped his brow. He loosened his scarf. Before long he was wiping his face again, and unbuttoning the coat one button at a time",
+        "And at last he slipped it off altogether, folded it neatly over his arm, and walked on whistling, cooler and happier than he had been all day.",
+        "The coat had come off without a single push.",
+        "“Warmth,” said the Sun, settling back behind his cloud with a smile that stretched from one end of the sky to the other.",
+        "And the North Wind, still catching his breath, agreed quietly from his corner of the heavens: it is surprising how often gentleness succeeds where all the force in the world falls short."
+      ],
+      "coverEmoji": "☀️",
+      "coverColors": [
+        "#4C3A1E",
+        "#C79A3A"
+      ],
+      "study": {
+        "moralExplained": "Pushing people usually makes them hold on tighter; warmth and patience let them change their own minds.",
+        "origin": "An ancient Greek fable from Aesop. Teachers have used it for centuries to explain persuasion versus force.",
+        "didYouKnow": "The story is so old that the Greek playwright Sophocles mentioned it in a poem nearly 2,500 years ago.",
+        "discussionQuestions": [
+          "When has being gentle worked better than being forceful?",
+          "Why did the traveller keep his coat on when the Wind blew harder?",
+          "How could you use the Sun's trick on someone stubborn?"
+        ]
+      },
+      "coverImage": "wind-sun"
+    },
+    {
+      "id": "belling-cat",
+      "title": "Belling the Cat",
+      "moral": "It is one thing to suggest a plan, another to carry it out.",
+      "body": [
+        "In the wall of an old farmhouse lived a colony of mice — a whole village of them, with passages and pantries and a nursery behind the flour sacks.",
+        "And every single mouse in that wall lived in fear of the same large shadow: the house cat.",
+        "In summer the mice were rich in crumbs; in winter they were careful; and every night of the year, they listened.",
+        "She was quiet as a falling leaf and quick as a wink. She never growled, never rattled, never gave the smallest hint of coming — and every few days, another mouse simply vanished.",
+        "Twice, the eldest mouse had escaped her by a single whisker. At last the survivors called the bravest meeting the wall had ever seen, in the safest crack behind the flour sacks, and posted two guards at the skirting board, just in case.",
+        "Her name was never spoken indoors, in case she heard it and came.",
+        "“She catches us because we never hear her coming,” said the eldest mouse gravely, from the top of an acorn cap.",
+        "“Her paws are soft as snowfall. Someone must think of something. Think, everyone. Think hard!” And the meeting erupted: Run faster!",
+        "Move house! Hide in the bread bin! Take turns standing guard! Teach the cat to like mice! (The eldest closed her eyes at that one.) Someone suggested making friends with the dog next door.",
+        "(The dog next door was deaf, and enormous, and no use to anybody.)",
+        "Then a young mouse leapt onto the acorn cap, eyes shining like two drops of dew. “I have it!",
+        "A BELL! We hang a little bell on a ribbon around the cat’s neck. Wherever she goes — ting-a-ling!",
+        "We hear her every step, and we are always safely away. We would never, ever be caught again!”",
+        "The wall went wild. The mice danced and squeaked and shook their whiskers with joy. The plan was clever!",
+        "The plan was beautiful! The plan would save every mouse in the house! They cheered the young inventor until he bowed twice and fell off the acorn cap.",
+        "Ribbon was discussed. So was string. So was the correct sort of knot. Somebody’s grandmother fainted with happiness.",
+        "The two guards abandoned their post to join in, which the eldest pretended not to notice.",
+        "Then, from a quiet corner, an old grey mouse who had outlived four cats — and out-thought every one of them — raised one slow paw, and the room fell silent.",
+        "Four cats, mind you — and she still had all her whiskers.",
+        "“The plan is wonderful,” she said, in her creaky, careful voice. “It may be the finest plan ever thought of inside this wall.",
+        "There is only one small question left. WHO — will put the bell — on the cat?”",
+        "And the silence that followed was louder than all the cheering put together, for a plan that needs someone brave is only words until that someone steps up.",
+        "The mice looked at their paws. The young inventor looked at his. The grandmother, who had fainted so happily, found something fascinating to study on the floor.",
+        "Not one mouse — not even the cleverest, not even the biggest, not even the one who had thought of it — volunteered.",
+        "Somewhere above them, the cat purred in her sleep, about as innocent as a thunderstorm.",
+        "They still live in that wall today, patient and careful, listening always for the softest of soft paws.",
+        "The cat still prowls. And every mouse from that meeting now teaches its children the difference between having a good idea and doing the brave thing the idea needs",
+        "For their wonderful bell is still only a dream, waiting for a courage nobody has grown yet."
+      ],
+      "coverEmoji": "🐈",
+      "coverColors": [
+        "#2A2A4C",
+        "#5A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Ideas are easy; doing the risky part is hard. A plan only counts when someone is willing to act on it — so praise those who do, not just those who talk.",
+        "origin": "A medieval European fable, around 800 years old — first recorded around 1200 in Odo of Cheriton's Parabolae, first recorded around 1200 in Odo of Cheriton's Parabolae, later attached to Aesop's collection. 'Bell the cat' became an English phrase for taking on a dangerous task for everyone's good.",
+        "didYouKnow": "In 1482, the Scottish nobleman Archibald Douglas earned the nickname 'Bell-the-Cat' after daring to seize King James III's favourites — a real person named after the fable.",
+        "discussionQuestions": [
+          "Why did nobody want to bell the cat?",
+          "What's the difference between a good idea and a good plan?",
+          "When is it worth taking a risk to help everyone?"
+        ]
+      },
+      "coverImage": "belling-cat"
+    },
+    {
+      "id": "wolf-crane",
+      "title": "The Wolf and the Crane",
+      "moral": "Expect no reward for serving the wicked.",
+      "body": [
+        "A wolf had found himself a fine supper in a farmyard — a bone here, a scrap there, a whole heel of cheese",
+        "And he swallowed it the way wolves do: in enormous, unthinking gulps, hardly chewing at all, because chewing is for creatures with time to spare.",
+        "One gulp went down wrong. A sharp bone jammed crossways in his throat and stuck fast. Imagine the misery.",
+        "He could not swallow. He could not spit it out. Every breath scraped painfully past it. He howled, he coughed, he pawed at his throat, he drank half a pond — nothing helped at all.",
+        "Soon the whole countryside knew about it, because a howling wolf is very hard to keep secret Somewhere in the fields, a wolf in great pain was offering GOLD — a whole pile of shining gold",
+        "To whoever could pull the bone out of his throat. He could not speak clearly, so he stamped the promise in the dust with one great paw, and howled it at the moon until every creature had heard.",
+        "A crane by the river heard the promise. She was tall, cautious, and hungry — and gold buys a very great deal of fish.",
+        "So she preened, and she thought, and she studied the problem carefully. Her beak was long and slim and clever, exactly the right instrument for reaching down a wolf’s throat and turning a stuck bone.",
+        "Danger, of course, there was — but she told herself she would be quick, and careful, and paid handsomely.",
+        "“Very well,” she said, stalking up to the miserable wolf. “Open wide. Two conditions: you must hold perfectly still, and you must pay me the moment it is done.” The wolf, eyes watering, nodded as best as a wolf with a bone in his throat can nod. the crane stepped up to those huge jaws, past the great white teeth — so she held her breath, and was quick, and very careful",
+        "And slid her long beak down the wolf’s hot, raw throat. She eased the beak around the bone, gripped it just so, and drew it slowly, steadily, gently out.",
+        "Then she hopped back three quick steps, just in case.",
+        "The wolf gulped a huge gulp of sweet evening air. He swallowed once, twice — everything worked. He felt his throat.",
+        "He felt wonderful. And then he turned and began to trot away across the meadow as if nothing had happened, as if nobody had done anything, and as if nobody at all was owed anything.",
+        "“My reward!” the crane called after him. “You promised gold — a whole pile of it! You stamped it in the dust!",
+        "I heard you howl it to the moon!” The wolf looked back over his shoulder, and his growl was as easy as you like: “Reward?",
+        "You put your head between a wolf’s teeth and pulled it out again alive. Be glad I didn’t snap.",
+        "That is thanks enough for serving a wolf.” And he vanished into the dark woods without so much as a backward bow.",
+        "The crane stood a long while on the riverbank, sorting out that strange evening: danger swallowed, kindness spent, and not a fish — not a scale",
+        "Not a single coin of gold to show for it. Then she flew back to the river and told every bird she met, and every bird told every bird, and that is why cranes keep their beaks for fish to this day",
+        "Help the wicked, and the only payment you can count on is escaping them whole."
+      ],
+      "coverEmoji": "🦢",
+      "coverColors": [
+        "#2A3A2A",
+        "#4A6A4A"
+      ],
+      "study": {
+        "moralExplained": "Helping someone dangerous or dishonest rarely brings the reward they promise — their gratitude lasts exactly as long as their need. Kindness is best spent on those who value it.",
+        "origin": "An ancient Greek fable from Aesop's collection, over 2,000 years old, retold across Europe for centuries.",
+        "didYouKnow": "The oldest Greek versions of this fable feature a heron instead of a crane — the story's warning has outlived all its retellings.",
+        "discussionQuestions": [
+          "Should the crane have helped the wolf at all? Why or why not?",
+          "Why did the wolf feel no gratitude?",
+          "How can you tell if a promise will really be kept?"
+        ]
+      },
+      "coverImage": "wolf-crane"
+    },
+    {
+      "id": "town-country-mouse",
+      "title": "The Town Mouse and the Country Mouse",
+      "moral": "A simple meal in peace is better than a feast in fear.",
+      "body": [
+        "Once upon a time, two mice who were cousins wrote to each other across the miles. One lived in a snug hole under a honeysuckle hedge in the quiet countryside, where the evenings smelled of hay and the noisiest neighbour was a cricket.",
+        "The other lived in a crack behind the pantry of a grand town house, where the evenings smelled of cheese and the noisiest neighbour was everyone.",
+        "The country mouse invited his town cousin for a visit, and served the very best he had. Plain barley, a sweet root or two, a husk of wheat, and a drop of clear well-water, all laid out carefully on a clean green leaf.",
+        "He had swept his hole twice and saved up for a whole week.",
+        "The town mouse looked at the simple supper, and smirked. “Cousin, how CAN you live like this? Barley and roots, in the mud, with only crickets for music!",
+        "Where is the cheese? Where is the cake? Come to town, cousin. Real food. Soft floors. Real living.",
+        "You’ll never look back — you’ll be too busy eating.”",
+        "So the country mouse packed his little bag — one bag, mostly for the look of it. And off they went: past the hedgerows, down the lanes, along a wide road that frightened him with every cart and every footstep, until at last they slipped through the servants’ door of the grand house, quick as two whispers.",
+        "And oh — the dining room! The long table was still spread with the remains of a feast: cakes and cheeses, honey in its comb, candied fruits glistening like jewels, and sweet wine in a golden cup.",
+        "The country mouse’s eyes went as round as plates. “Is — is all this left over?” he whispered.",
+        "“Told you,” said the town mouse, waving a paw at it all. “Eat, cousin. This is LIVING.”",
+        "They climbed onto the table, and they began — really began, for the first taste of honeycomb was like nothing the country mouse had ever eaten in his life",
+        "When the doors burst open and IN rushed the cat. Two mice exploded off the table and flew into the nearest crack in the wall, hearts hammering like little drums, until the soft paws padded slowly away again.",
+        "They crept back out. They reached for the honey — and a hand swept down from nowhere. They fled.",
+        "They crept out again; somewhere a dog boomed; they fled again. A servant slammed a door; a broom swished the floor; the cat came back twice more on velvet feet.",
+        "Time after time they tried, and time after time they ran, until the country mouse’s whiskers trembled and his tail hung limp.",
+        "At last he caught his cousin’s paw in the dark of the wall. “Cousin,” he said, “keep your feast and your dangers, with my blessing.",
+        "I am going home — to my barley, and my roots, and my crickets, and my quiet lane, where the only thing that pounces is moonlight on the grass.",
+        "A simple meal eaten in peace is worth more to me than all the honey in the world eaten in fear.”",
+        "And that very night he set off through the safe dark country lanes, past the sleeping farms, under the wide and friendly stars, until he reached his own hedge, slipped into his own hole",
+        "Slept the whole night through — full, and unafraid, and perfectly, peacefully at home."
+      ],
+      "coverEmoji": "🐁",
+      "coverColors": [
+        "#3A2A4C",
+        "#7A5A8C"
+      ],
+      "study": {
+        "moralExplained": "Luxury that comes with fear and danger can be worth less than simple comfort that comes with peace. Know what 'enough' looks like for you before you trade it away.",
+        "origin": "One of Aesop's oldest fables — the Roman poet Horace retold it in Latin around 30 BC, and the Scottish poet Robert Henryson retold it in medieval Scotland.",
+        "didYouKnow": "Beatrix Potter drew on this exact fable in 'The Tale of Johnny Town-Mouse' (1918), dedicating it 'to Aesop in the shadows'.",
+        "discussionQuestions": [
+          "Would you rather have plain food in peace or fancy food in danger? Why?",
+          "Why did the comforts of town impress the country mouse at first?",
+          "What is something simple that makes you happy, that you wouldn't swap for anything fancy?"
+        ]
+      },
+      "coverImage": "town-country-mouse"
+    }
+  ]
+}
